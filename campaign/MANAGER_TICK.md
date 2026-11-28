@@ -14,6 +14,7 @@ Company sessions need nothing but add-vee. They follow add-vee's `docs/campaign/
 6. Create the **weekly handoff reminder** bound to this session: `create_trigger` cron `CRON_TZ=America/New_York 47 18 * * 0` (Sundays 18:47 ET), prompt "Weekly manager handoff: follow MANAGER_TICK.md → Weekly handoff." Record its id as `manager.handoff_trigger_id`.
 
 ## Weekly handoff (Sunday evening)
+**Changed (sponsor, 2026-11-28: "why do I need to deal with it"):** the manager does NOT ask the sponsor to open a new session each week. It stays the manager and relies on automatic compaction; on Sundays it only refreshes `MANAGER_HANDOFF.md` so a new manager could take over in one step if this session ever breaks. Ask the sponsor to open a new session only when the manager session is actually broken. The steps below are for that case.
 A session started by automation can't be the manager (no Gmail, no session tools), so the sponsor opens the new one; everything else is automatic.
 1. Rewrite `campaign/MANAGER_HANDOFF.md` from the files (state.json, log.md, send_queue, open questions): state right now, scheduled sends with their reminder ids, rules set this week, lessons. Commit and push.
 2. Send the sponsor one line plus the prompt, as a push notification and in chat: `Weekly manager handoff ready. Open a new session in the Claude app with add-vee and add-vee-runs and paste: "You are the add-vee campaign manager. Read add-vee-runs/campaign/MANAGER_TICK.md and set yourself up."`

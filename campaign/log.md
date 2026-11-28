@@ -240,3 +240,4 @@ Queue: 400 longlist + 36 hand leads added or merged.
 - 2026-11-28T19:11:40Z sponsor approved Gate 1-2 for kraken and cosuno (Kraken first). Kraken approval file pushed; Cosuno approved_waiting.
 - 2026-11-28T19:19:02Z sponsor: a fresh manager every week. Weekly handoff task trig_01Hw13bG55goExJFPFqEoCv9 (Sun 18:47 ET); MANAGER_TICK Setup 5-6 + Weekly handoff; MANAGER_HANDOFF.md rewritten (this session at 87% context).
 - 2026-11-28T19:32:50Z tick.py sessions now includes released/paused companies (Kraken was missed after its gate release).
+- 2026-11-28T19:49:31Z sponsor doesn't want to open a new manager session weekly. Weekly task trig_01Hw13bG55goExJFPFqEoCv9 now only refreshes MANAGER_HANDOFF.md; this session stays manager with auto-compaction.
