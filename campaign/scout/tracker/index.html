@@ -68,7 +68,7 @@ header p { margin: 0; color: var(--muted); max-width: 65ch }
 <div class="wrap">
   <header>
     <h1>SEO Job Applications</h1>
-    <p>Startups tab: every startup hiring for SEO, with where its add-vee audit and email stand. Other tabs: roles the daily scout found for you, newest first. Tick a role once you've applied. If you won't apply, mark why: the scout reads those marks and shows you fewer roles like it.</p>
+    <p>Startups tab: every startup hiring for SEO, with where its add-vee audit and email stand, and at the bottom the startup roles still waiting for your decision. Other tabs: roles the daily scout found for you, newest first. Tick a role once you've applied. If you won't apply, mark why: the scout reads those marks and shows you fewer roles like it.</p>
   </header>
   <div class="bar" role="toolbar" aria-label="Filter">
     <button class="tab" id="tab-startups" data-f="startups" aria-pressed="true">Startups<span class="n" id="n-startups">0</span></button>
@@ -93,7 +93,22 @@ header p { margin: 0; color: var(--muted); max-width: 65ch }
 
   function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
   function safe(u) { return typeof u === "string" && u.startsWith("https://") ? u : null; }
-  function bucket(r) { return r.applied ? "applied" : r.hidden ? "hidden" : r.lean === "maybe" ? "maybe" : "todo"; }
+  function norm(n) { return (n || "").toLowerCase().replace(/[^a-z0-9]+/g, ""); }
+  // Startup roles live on the Startups tab only (sponsor, 2026-11-28): open ones at a startup outside the add-vee
+  // pipeline go under "Pending decision"; ones whose company is in the pipeline are covered by its pipeline row.
+  // A company matches a known name exactly, or starts with it ("Chainguard (via Haystack)" -> chainguard).
+  function match(r) {
+    const m = (startups && startups.startup_companies) || {}, n = norm(r.company);
+    if (!n) return null; if (Object.prototype.hasOwnProperty.call(m, n)) return n;
+    return Object.keys(m).filter(k => k.length >= 4 && n.startsWith(k)).sort((x, y) => y.length - x.length)[0] || null;
+  }
+  function startupNote(r) { const k = match(r); return k === null ? null : startups.startup_companies[k]; }
+  function inPipeline(r) { const k = match(r); return k !== null && startups.startup_companies[k] === "In the add-vee pipeline"; }
+  function bucket(r) {
+    if (r.applied) return "applied"; if (r.hidden) return "hidden";
+    if (startupNote(r) !== null) return inPipeline(r) ? "pipeline" : "pending";
+    return r.lean === "maybe" ? "maybe" : "todo";
+  }
 
   let startups = null;
   const GROUPS = [
@@ -130,16 +145,24 @@ header p { margin: 0; color: var(--muted); max-width: 65ch }
       });
       sec.append(list); out.append(sec);
     });
+    const pend = rows.filter(r => bucket(r) === "pending" && (!ql || ((r.role || "") + " " + (r.company || "")).toLowerCase().includes(ql)));
+    if (pend.length) {
+      const sec = el("section", "sgroup"); sec.append(el("h2", null, "Pending decision (" + pend.length + ")"));
+      sec.append(el("p", "sub", "Startups hiring for SEO that aren't in the add-vee pipeline yet. Decide: apply (tick it), mark why not, or ask in the campaign chat to audit one."));
+      const list = el("div", "list");
+      pend.forEach(r => { const e = rowEl(r); const n = startupNote(r); if (n) { const body = e.children[1]; body.insertBefore(el("p", "note", "Scout: " + n), body.children[2] || null); } list.append(e); });
+      sec.append(list); out.append(sec);
+    }
   }
 
   function render() {
-    document.getElementById("n-startups").textContent = startups ? startups.rows.filter(r => r.group !== "outreach" && r.group !== "other").length : 0;
+    document.getElementById("n-startups").textContent = startups ? startups.rows.filter(r => r.group !== "outreach" && r.group !== "other").length + rows.filter(r => bucket(r) === "pending").length : 0;
     if (filter === "startups") {
       document.querySelectorAll(".tab").forEach(t => t.setAttribute("aria-pressed", String(t.dataset.f === filter)));
       out.replaceChildren(); renderStartups(q.toLowerCase()); return;
     }
     const counts = { todo: 0, maybe: 0, applied: 0, hidden: 0 };
-    rows.forEach(r => counts[bucket(r)]++);
+    rows.forEach(r => { const b = bucket(r); if (b in counts) counts[b]++; });
     for (const k in counts) document.getElementById("n-" + k).textContent = counts[k];
     document.querySelectorAll(".tab").forEach(t => t.setAttribute("aria-pressed", String(t.dataset.f === filter)));
     const ql = q.toLowerCase();

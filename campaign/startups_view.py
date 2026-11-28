@@ -13,6 +13,7 @@ outreach brief. Writes campaign/scout/tracker/startups.json, published next to t
 import datetime as dt
 import json
 import os
+import re
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
@@ -51,6 +52,31 @@ def queue_order(state):
     key = lambda p: (p.get("queue_rank") or 999, 0 if p.get("status") == "approved_waiting" else 1, -int(p.get("priority") or 0),
                      (p.get("gate_approval") or {}).get("ts") or "9", (p.get("gate_approval") or {}).get("order", 0))
     return [p["slug"] for p in sorted(ps, key=key)]
+
+
+# Other names a pipeline company posts under (the page matches on these too).
+ALIASES = {"kraken": ["Payward", "Payward, Inc."]}
+
+
+def norm(name):
+    return re.sub(r"[^a-z0-9]+", "", (name or "").lower())
+
+
+def startup_companies(rows):
+    """Every company the jobs route classed as a startup (jobs_companies.json), plus the pipeline's own companies:
+    {normalized name: scout's note}. The page keeps their roles out of the To apply / Maybe tabs and lists the ones
+    not in the add-vee pipeline under "Pending decision" on the Startups tab (sponsor, 2026-11-28)."""
+    p = os.path.join(HERE, "scout", "jobs_companies.json")
+    cos = json.load(open(p)) if os.path.exists(p) else {}
+    out = {}
+    for v in cos.values():
+        if v.get("class") == "startup" and norm(v.get("name")):
+            out[norm(v["name"])] = v.get("recon_note") or v.get("why") or ""
+    for r in rows:
+        for n in (r["company"], r["slug"], (r.get("domain") or "").split(".")[0], *ALIASES.get(r["slug"], [])):
+            if norm(n):
+                out[norm(n)] = "In the add-vee pipeline"
+    return out
 
 
 def main():
@@ -104,7 +130,8 @@ def main():
         })
     gorder = {"email_ready": 0, "running": 1, "queue": 2, "release": 3, "outreach": 4, "other": 5}
     rows.sort(key=lambda r: (gorder.get(r["group"], 9), r["queue_position"] or 99, r["company"].lower()))
-    data = {"updated_at": now.isoformat(timespec="seconds"), "hold_until": hold if held else None, "rows": rows}
+    data = {"updated_at": now.isoformat(timespec="seconds"), "hold_until": hold if held else None, "rows": rows,
+            "startup_companies": startup_companies(rows)}
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     json.dump(data, open(OUT, "w"), indent=1)
     c = {}
