@@ -1,0 +1,183 @@
+{
+  "scout_version": 5,
+  "company": "H Company",
+  "domain": "hcompany.ai",
+  "slug": "h-company",
+  "scouted": "2026-11-28",
+  "b2b": true,
+  "track": "seo_job",
+  "jd_qualifies_as_seo_opening": false,
+  "jd_qualifies_note": "No, not by the route's rule. The JD has four equal pillars: website redesign with a web agency (platform, CMS, multi-market FR/UK/US, tracking/HubSpot), conversion (journeys, A/B tests, demo flow), organic visibility (technical + strategic SEO, international SEO, GEO share of voice in ChatGPT/Perplexity/Gemini/AI Overviews) and paid (steer the paid agency on LinkedIn/Google/Reddit). SEO/GEO is roughly a quarter to a third of the work (more if you count the redesign's information architecture and international setup), and the role is judged on pipeline. It is a digital/growth generalist role that owns SEO/GEO, not a mostly-SEO role. It is also hybrid Paris/London, 3 days a week in the office, and French is a strong plus.",
+  "not_proposed_reason": "Recorded, not proposed on the jobs route: the post is not mostly SEO/GEO (SCOUT.md growth-title rule) and is office-based hybrid in Paris/London. As a general audit prospect it is interesting (website redesign + GEO named in the JD, enterprise category contested by vendor listicles), so it could go to the weekly scout's queue instead.",
+  "job": {
+    "title": "Digital Manager",
+    "url": "https://jobs.ashbyhq.com/hcompany/0fd11d37-abc8-4d67-85b4-30cb54f6e463",
+    "linkedin_url": "https://fr.linkedin.com/jobs/view/digital-manager-at-h-company-4477721596",
+    "linkedin_url_2": "https://fr.linkedin.com/jobs/view/digital-manager-at-h-company-4477719654",
+    "posted": "2026-10-16",
+    "posted_note": "Ashby publishedAt 2026-10-16; both LinkedIn posts dated 2026-11-28 (reposts). Welcome to the Jungle lists it as 'Digital Manager' (one search title showed 'Online Engine Lead').",
+    "location": "Hybrid Paris (secondary: Hybrid London); 'Paris, London hybrid: 3 days a week on average in our office. Occasional travel.' Ashby flags isRemote true but workplaceType Hybrid; the JD text is the binding term.",
+    "open_checked": "2026-11-28T14:48:24+00:00",
+    "seniority": "senior IC (6+ years digital marketing/growth/web, B2B selling to large enterprises), Growth pillar",
+    "reports_to": "not stated in the JD ('direct line to leadership'); inferred head of marketing (the sibling Content Manager JD reports to 'the head of marketing')"
+  },
+  "source_of_lead": "LinkedIn FR posts 4477721596 and 4477719654 (2026-11-28), handed over by the jobs route; confirmed on H Company's own Ashby board (hcompany) on 2026-11-28",
+  "reason": "Paris agentic-AI company (>EUR 200M raised 2024, 75-100+ people, enterprise computer-use agents) is hiring a senior Digital Manager to rebuild its website with an agency and own SEO, GEO, conversion and paid. Real organic/AI-search need, but the role is a four-pillar digital generalist, hybrid Paris/London, not a mostly-SEO opening: recorded, not proposed on this route.",
+  "gating_rating": "seo_job_opening",
+  "gating_note": "No SEO person or team found: the JD makes this hire the first owner of organic visibility. Marketing is being built in 2026: a Global CMO post (Mar 2026), a Head of Marketing post (Jun-Jul 2026, no longer on the board), and open Content Manager, PMM Enterprise, Social Content Manager and Executive Speaking & Events roles. External web and paid agencies are named in the JD. Not blocked.",
+  "marketing_leadership": {
+    "status": "couldn't verify",
+    "who": [
+      {"name": "(not identified)", "role": "Head of marketing (named as the Content Manager's manager in the Ashby JD, 2026-10-16)", "kind": "couldn't verify"},
+      {"name": "Gautier Cloix", "role": "Chief Executive Officer (ex-Palantir)", "kind": "direct (hcompany.ai/team, 2026-11-28)"},
+      {"name": "Géraldine Lafontaine", "role": "Chief Operating Officer", "kind": "direct (hcompany.ai/team, 2026-11-28)"}
+    ],
+    "evidence": [
+      "Ashby Content Manager JD (2026-10-16): 'reporting to the head of marketing'",
+      "Aggregators: Head of Marketing posting Paris, Jun-Jul 2026 (ziprecruiter, growthtalent, builtin), now gone from Ashby: possibly filled (inferred)",
+      "Aggregators: Global Chief Marketing Officer posting, Mar 2026 (firstmark/accel Getro, tealhq); not on Ashby now; whether filled couldn't verify",
+      "hcompany.ai/team leadership list (2026-11-28) shows no marketing leader",
+      "WebSearch site:linkedin.com/in snippets (2026-11-28): no marketing titles in results"
+    ]
+  },
+  "seo_team": {
+    "status": "not found",
+    "evidence": [
+      "Digital Manager JD (2026-10-16): the hire will 'lead technical and strategic SEO' and 'build our presence in AI answers' from scratch; no SEO colleague named",
+      "Content Manager JD: 'Work with Demand Generation on SEO/GEO' (no SEO role named)"
+    ]
+  },
+  "situation": {
+    "estimate": "Founded 2023 in Paris by ex-DeepMind researchers; raised more than EUR 200M in 2024 (Accel, UiPath, Bpifrance, Bernard Arnault, Eric Schmidt and others). Gautier Cloix (ex-Palantir) became CEO in 2025. In 2026 it moved from models (Holo1-Holo4, open-weight computer-use VLMs) to products (H Platform, Models API, Agents API, HoloTab) and first enterprise deployments, with an AWS European Sovereign Cloud launch, offices in London and hubs in New York/San Francisco, and a US launch. The marketing function is being built around a new brand platform; the JD says the website 'converts too little, and we can't fully measure it'.",
+    "confidence": "medium",
+    "kind": "direct (about page, JDs) + inferred"
+  },
+  "trigger": {
+    "type": "seo_job_post",
+    "detail": "Digital Manager (website redesign, conversion, SEO & GEO, paid), Paris/London hybrid",
+    "date": "2026-10-16 (Ashby); LinkedIn reposts 2026-11-28",
+    "source": "https://jobs.ashbyhq.com/hcompany/0fd11d37-abc8-4d67-85b4-30cb54f6e463"
+  },
+  "fit_evidence": [
+    {"claim": "B2B enterprise: C-level and IT decision-makers in large accounts, demo requests, long cycles with Sales and FDE teams (buying committee)", "kind": "direct", "url": "https://jobs.ashbyhq.com/hcompany/0fd11d37-abc8-4d67-85b4-30cb54f6e463", "date": "2026-10-16"},
+    {"claim": "More than EUR 200M raised (2024)", "kind": "direct", "url": "https://hcompany.ai/about", "date": "accessed 2026-11-28"},
+    {"claim": "Website and organic visibility to be rebuilt; H should 'rank and be cited, on search engines and in AI answers' within 6 months", "kind": "direct", "url": "https://jobs.ashbyhq.com/hcompany/0fd11d37-abc8-4d67-85b4-30cb54f6e463", "date": "2026-10-16"}
+  ],
+  "site_and_content": {
+    "domain_note": "h.company is a parked GoDaddy for-sale domain (redirects to /lander, SPF -all); the real site is hcompany.ai (Next.js, HubSpot + Brevo + Google SPF/verification in DNS TXT).",
+    "sitemap": "71 URLs: product pages (H Platform, Agents API, Models API, HoloTab, Enterprise, Pricing), one solution page (SolidWorks), lead magnets (bot-estate-audit, bot-run-cost-calculator, exception-queue scorecard/sprint), 33 posts under /newsroom/",
+    "newsroom": "33 posts 2025-06 to 2026-11-25; mix of model launches, press releases and recent RPA-replacement articles (rpa-maintenance-cost, keep-the-bots-add-agents, before-you-renew-automation-questions, ciso-questions-computer-use-agents)",
+    "comparison_pages": "none on the site found in the sitemap; only SourceForge/Slashdot auto-comparison pages (Holo vs cua/Lux/Simular)"
+  },
+  "blog_signal": {
+    "impression": "partly planned",
+    "reading": [
+      "developed blog: 33 posts under /newsroom/ (add-vee's blog audit runs above 20)",
+      "internal linking looks weak: 1.1 in-body links to other posts on average",
+      "33% of posts sit in the 6 main topics (scattered)",
+      "blog taxonomy pages: none in the sitemap",
+      "2 hub-like posts (linked from 2+ sampled posts)",
+      "26 posts with lastmod in the last 12 months, median 910 words"
+    ],
+    "tool": "python campaign/scout/blog_sample.py hcompany.ai --prefix /newsroom/ (2026-11-28, plain HTTPS)"
+  },
+  "jobs": {
+    "board": "https://jobs.ashbyhq.com/hcompany (27 listed roles, 2026-11-28)",
+    "marketing_roles_open": ["Digital Manager (2026-10-16)", "Content Manager (2026-10-16, first content hire, reports to head of marketing)", "Executive Speaking & Events Specialist (2026-10-28)", "Product Marketing Manager - Enterprise (2026-11-10)", "Social Content Manager - Brand & Community (2026-11-13)"],
+    "note": "Heavy GTM/deployment hiring in Paris, London, New York, Austin, SF"
+  },
+  "contacts": [
+    {"name": "Head of marketing (name not found)", "role": "Likely manager of the Digital Manager (inferred from the Content Manager JD)", "email": null, "email_verified": false, "source": "Ashby Content Manager JD 2026-10-16", "recipient_rank": 1},
+    {"name": "Gautier Cloix", "role": "Chief Executive Officer", "email": null, "email_verified": false, "source": "https://hcompany.ai/team (2026-11-28)", "recipient_rank": 2}
+  ],
+  "outreach_angle": {
+    "hook": "Their own words: 'Large enterprises find H through a referral, an event or a headline, and then they land on our website. Today that moment converts too little' and the 6-month goal 'H ranks and is cited, on search engines and in AI answers'. Show how AI answers to 'best computer-use agents for enterprise' and 'RPA alternatives' list Manus, UiPath, Skyvern, Claude and listicles but not H, before the redesign locks in the architecture.",
+    "source": "https://jobs.ashbyhq.com/hcompany/0fd11d37-abc8-4d67-85b4-30cb54f6e463",
+    "date": "2026-10-16"
+  },
+  "seo_need": {
+    "rating": "high",
+    "buyer_research": "Enterprise buying committee (C-level, IT, business leaders), long cycles. Discovery is partly relationship/event/press-led (the JD says so), but the category (computer-use agents, AI agents vs RPA) is researched heavily online: SourceForge/Slashdot CUA categories, vendor 'best of' listicles, TechTarget/Zapier explainers. The JD itself targets AI-answer share of voice.",
+    "competitors": [
+      {"name": "UiPath", "seo_investment": "large blog and agentic-automation content; appears in enterprise agent listicles", "evidence_url": "https://www.manus.im/blog/best-ai-agents-enterprise"},
+      {"name": "Automation Anywhere", "seo_investment": "thought-leadership blog ranking for legacy-systems / RPA queries", "evidence_url": "https://www.automationanywhere.com/company/blog/rpa-thought-leadership/why-use-rpa-to-integrate-legacy-systems"},
+      {"name": "Skyvern", "seo_investment": "dated buyer's-guide listicles on API-less automation for legacy systems (May 2026)", "evidence_url": "https://www.skyvern.com/blog/api-less-system-automation-tools-legacy-enterprise/"},
+      {"name": "Manus (Meta)", "seo_investment": "'best AI agents for enterprise' guide in 10+ languages", "evidence_url": "https://www.manus.im/blog/best-ai-agents-enterprise"},
+      {"name": "Simular / cua / Anthropic Claude computer use", "seo_investment": "listed in CUA comparisons and listicles (fast.io, SourceForge)", "evidence_url": "https://www.fast.io/resources/best-computer-use-ai-agents-2026.md"}
+    ],
+    "serp_checks": [
+      {"query": "best computer use agents for enterprise automation 2026", "top_results": ["slashdot.org CUA category", "manus.im/blog/best-ai-agents-enterprise", "sourceforge CUA category", "zapier best AI agents", "fast.io 7 best computer-use agents"], "date": "2026-11-28 (WebSearch, not Google via Bright Data)"},
+      {"query": "RPA alternatives AI agents legacy systems no API", "top_results": ["techtarget AI agents vs RPA", "zoho RPA blog", "zapier agentic AI vs RPA", "aimultiple RPA alternatives", "automationanywhere blog", "skyvern API-less tools listicle"], "date": "2026-11-28 (WebSearch)"},
+      {"query": "H Company Holo alternatives OR vs computer-use agent", "top_results": ["sourceforge/slashdot Holo vs cua/Lux/Simular auto-comparisons", "thenewstack HoloTab", "mindstudio Holo4"], "date": "2026-11-28 (WebSearch)"}
+    ],
+    "cost_of_absence": "H is absent from the category queries that define 'computer-use agents' and 'RPA alternatives' for enterprise buyers, where vendor listicles (Manus, Skyvern) and incumbents (UiPath, Automation Anywhere) set the shortlist; its own story ('we own our models, we are not a wrapper', #1 on OSWorld-Verified) doesn't reach those answers. A website redesign without an SEO/GEO-led architecture across FR/UK/US would lock that in during the US launch.",
+    "why_not_yet": "never_prioritized: research-first company known for founders, funding and press (Content Manager JD: 'Today, H is known for its story ... We want it to be known for its value'); marketing function only being built in 2026.",
+    "evidence": ["Ashby Digital Manager and Content Manager JDs 2026-10-16 (direct)", "hcompany.ai sitemap + blog_sample 2026-11-28 (direct)", "WebSearch results 2026-11-28 (direct, not Google)"]
+  },
+  "reply_odds": {
+    "rating": "medium",
+    "why": "High need, growing fast and can pay (>EUR 200M raised, many GTM hires), but no named marketing leader to write to (head of marketing couldn't verify; CEO fallback at a 100+ person company), and the role is a hybrid Paris/London generalist post with French a plus, so the application route is weak; an audit framed as input to the redesign is the better ask."
+  },
+  "moment_read": {
+    "stage": "close_to_needing",
+    "why_now": "They're about to rebuild the website with an agency and have written SEO/GEO into a broad digital role; the content and organic engine is being set up right now, while category listicles from rivals define computer-use agents without them.",
+    "signals": [
+      {"signal": "Growth role listing SEO/GEO among four duties (redesign, conversion, organic, paid)", "source": "https://jobs.ashbyhq.com/hcompany/0fd11d37-abc8-4d67-85b4-30cb54f6e463", "date": "2026-10-16"},
+      {"signal": "Website redesign with a web agency, multi-market FR/UK/US, coming", "source": "https://jobs.ashbyhq.com/hcompany/0fd11d37-abc8-4d67-85b4-30cb54f6e463", "date": "2026-10-16"},
+      {"signal": "First Content Manager hire with a new brand platform; shift from founders/funding story to value", "source": "https://jobs.ashbyhq.com/hcompany/43dbeefc-4b1c-42eb-bb99-392d2b7b1b28", "date": "2026-10-16"},
+      {"signal": "Competitors' listicles and buyer's guides own 'best computer-use agents' and 'RPA alternatives' results; H absent", "source": "WebSearch serp_checks", "date": "2026-11-28"}
+    ],
+    "help_kind": "AI-search visibility and SEO architecture input for the website redesign (an audit as the redesign brief), possibly a fractional SEO/GEO lead alongside the Digital Manager",
+    "confidence": "medium"
+  },
+  "brightdata_requests": 0,
+  "features": {
+    "industry": "data_ai_infra",
+    "stage": "seed",
+    "situation": "scaling",
+    "size_band": "51_200",
+    "geo": "eu",
+    "marketing_gating": "sweet_spot",
+    "trigger": "job_post",
+    "finding_pattern": "absent",
+    "recipient_role": "cmo_vp_marketing",
+    "ask_track": "job_application",
+    "opener_type": "their_words",
+    "email_variant": "v4_two_images",
+    "subject_style": "how_ai_sees_x",
+    "send_slot": "sun_thu_morning_local",
+    "contact_verified": "no",
+    "buying_journey": "committee",
+    "seo_need": "high",
+    "remote_hiring": "office",
+    "moment": "close_to_needing"
+  },
+  "sources": [
+    {"url": "https://api.ashbyhq.com/posting-api/job-board/hcompany", "date": "2026-11-28", "kind": "direct", "result": "27 roles; Digital Manager published 2026-10-16, Hybrid Paris + Hybrid London, full JD"},
+    {"url": "https://jobs.ashbyhq.com/hcompany/43dbeefc-4b1c-42eb-bb99-392d2b7b1b28", "date": "2026-10-16", "kind": "direct", "result": "Content Manager JD: reports to the head of marketing; 'Work with Demand Generation on SEO/GEO'"},
+    {"url": "https://fr.linkedin.com/jobs/view/digital-manager-at-h-company-4477721596", "date": "2026-11-28", "kind": "direct", "result": "jobs.py check-open: open (board ashby:hcompany)"},
+    {"url": "https://fr.linkedin.com/jobs/view/digital-manager-at-h-company-4477719654", "date": "2026-11-28", "kind": "direct", "result": "jobs.py check-open: open (board ashby:hcompany)"},
+    {"url": "https://www.welcometothejungle.com/en/companies/h-company/jobs/digital-manager_paris", "date": "accessed 2026-11-28", "kind": "direct", "result": "Permanent, Paris 9e office, hybrid ~3 days/week, 75 employees stated"},
+    {"url": "https://www.h.company/", "date": "2026-11-28", "kind": "direct", "result": "parked GoDaddy for-sale domain, not the company's site"},
+    {"url": "https://hcompany.ai/sitemap.xml", "date": "2026-11-28", "kind": "direct", "result": "71 URLs, 33 newsroom posts"},
+    {"url": "https://hcompany.ai/team", "date": "accessed 2026-11-28", "kind": "direct", "result": "Leadership: CEO Gautier Cloix, COO Géraldine Lafontaine, Head of FDE, Head of Product; no marketing leader listed"},
+    {"url": "https://hcompany.ai/about", "date": "accessed 2026-11-28", "kind": "direct", "result": "founded 2023 by ex-DeepMind researchers; >EUR 200M raised 2024; 2026 products and deployments"},
+    {"url": "https://dns.google/resolve?name=hcompany.ai&type=TXT", "date": "2026-11-28", "kind": "direct", "result": "HubSpot, Brevo, Google, LinkedIn, Zapier verification"},
+    {"url": "https://jobs.firstmark.com/companies/h-company-2/jobs/72234248-global-chief-marketing-officer", "date": "2026-03-26", "kind": "unverified", "result": "Global CMO posting (aggregator)"},
+    {"url": "https://www.ziprecruiter.fr/jobs/559696931-head-of-marketing-a-h-company", "date": "2026-07-20", "kind": "unverified", "result": "Head of Marketing posting, Paris (aggregator)"},
+    {"url": "https://www.skyvern.com/blog/api-less-system-automation-tools-legacy-enterprise/", "date": "2026-05", "kind": "direct", "result": "competitor listicle in WebSearch results"},
+    {"url": "https://www.manus.im/blog/best-ai-agents-enterprise", "date": "2026-07", "kind": "direct", "result": "competitor 'best AI agents for enterprise' guide in WebSearch results"}
+  ],
+  "sources_tried_failed": [
+    "h.company: parked for-sale domain (blog_sample on h.company found no blog; rerun on hcompany.ai)",
+    "WebSearch for H Company head of marketing / CMO name: only job postings, no named person (couldn't verify)"
+  ],
+  "linkedin_checks_for_sponsor": [
+    "Who is H Company's head of marketing now (was the Jun-Jul 2026 Head of Marketing or Mar 2026 Global CMO post filled)?"
+  ],
+  "open_questions": [
+    "Head of marketing's name and whether the Digital Manager reports to them",
+    "The JD writes the site as h.company, but the live site is hcompany.ai: is a domain move planned with the redesign? (migration angle)",
+    "Office-based hybrid Paris/London: not a fit for the sponsor's own application unless he can be in Paris or London"
+  ]
+}

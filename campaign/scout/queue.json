@@ -7053,6 +7053,21 @@
     "2026-11-24: SMB cybersecurity platform for MSPs"
    ],
    "slug": null
+  },
+  {
+   "name": "H Company",
+   "key": "h company",
+   "sources": [
+    "jobs_route"
+   ],
+   "added": "2026-11-28",
+   "status": "queued",
+   "b2b": true,
+   "trigger_date": "2026-11-28",
+   "notes": [
+    "2026-11-28: 2026-11-28: jobs route recon (companies/h-company/scout.json): Digital Manager role (website redesign + SEO/GEO + paid) is not mostly SEO, so not proposed on the jobs route; SEO need high, redesign coming, absent from AI-agent category SERPs; general audit prospect"
+   ],
+   "slug": null
   }
  ]
 }
