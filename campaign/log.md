@@ -3,6 +3,7 @@
 The manager appends one line per tick. Cohort learning notes go under "## Cohorts".
 
 ## Ticks
+- 2026-11-28T19:32:56+00:00 mark kraken running
 - 2026-11-28T07:33:45+00:00 mark cosuno waiting_gate
 - 2026-11-28T07:33:45+00:00 notify cosuno gate
 - 2026-11-28T06:33:28+00:00 mark kraken waiting_gate
