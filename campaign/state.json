@@ -1985,7 +1985,8 @@
     },
     "note": "Set up 2026-11-22; campaign resumed 2026-11-24 (sponsor: Bright Data back). Hourly task trig_01SgYw1mCwWPzdu79SqKqafZ (minute 32) bound to this session.",
     "set_up_at": "2026-11-22T22:30:00+00:00",
-    "board_url": "https://claude.ai/artifact/VzeiARzUDia7WhcjG16STK"
+    "board_url": "https://claude.ai/artifact/VzeiARzUDia7WhcjG16STK",
+    "handoff_trigger_id": "trig_01Hw13bG55goExJFPFqEoCv9"
   },
   "watch": [
     {

@@ -10,6 +10,14 @@ Company sessions need nothing but add-vee. They follow add-vee's `docs/campaign/
 2. The manager checks it has `get_session`, `create_session`, `send_message`, Gmail (signed in as gefen@etico.cr) and `PushNotification`, and reports any that are missing.
 3. It creates its own hourly scheduled task **bound to this same session** (`create_trigger` with no `persistent_session_id` and no `create_new_session_on_fire`; cron hourly; prompt: "Campaign tick: follow MANAGER_TICK.md → Each tick."). Then it runs the first tick right away.
 4. It records its own session id and the trigger id in `state.json` → `manager`.
+5. **Taking over from a previous manager** (sponsor, 2026-11-28: a fresh manager every week so context doesn't bloat): disable the previous manager's hourly task and weekly-handoff task (`state.json` → `manager.trigger_id`, `manager.handoff_trigger_id`; `update_trigger enabled=false`), and recreate every pending `send_queue` reminder as a `send_later` bound to this session (the old ones fire into the old session). Record the old ids under `manager.previous`.
+6. Create the **weekly handoff reminder** bound to this session: `create_trigger` cron `CRON_TZ=America/New_York 47 18 * * 0` (Sundays 18:47 ET), prompt "Weekly manager handoff: follow MANAGER_TICK.md → Weekly handoff." Record its id as `manager.handoff_trigger_id`.
+
+## Weekly handoff (Sunday evening)
+A session started by automation can't be the manager (no Gmail, no session tools), so the sponsor opens the new one; everything else is automatic.
+1. Rewrite `campaign/MANAGER_HANDOFF.md` from the files (state.json, log.md, send_queue, open questions): state right now, scheduled sends with their reminder ids, rules set this week, lessons. Commit and push.
+2. Send the sponsor one line plus the prompt, as a push notification and in chat: `Weekly manager handoff ready. Open a new session in the Claude app with add-vee and add-vee-runs and paste: "You are the add-vee campaign manager. Read add-vee-runs/campaign/MANAGER_TICK.md and set yourself up."`
+3. Keep ticking until the new manager disables this session's tasks (Setup step 5).
 
 ## The sponsor talks only to this chat (sponsor decision, 2026-11-19)
 Every decision the sponsor makes about a company happens here, never in the company's own session.
