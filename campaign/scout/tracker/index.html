@@ -195,13 +195,16 @@ header p { margin: 0; color: var(--muted); max-width: 65ch }
     meta.append(el("span", "chip" + (r.lean === "maybe" ? " maybe" : ""), r.lean === "maybe" ? "maybe" : "apply"));
     if (r.source) meta.append(el("span", "chip src", SRC[r.source] || r.source));
     if (r.hidden && r.skip_reason) meta.append(el("span", "chip why", "Didn't apply: " + (REASONS[r.skip_reason] || LEGACY[r.skip_reason] || r.skip_reason)));
+    if (r.hidden && r.marked_by === "scout") meta.append(el("span", "chip src", "scout's call"));
     if (r.location) meta.append(el("span", null, r.location));
     body.append(meta);
     if (r.terms) body.append(el("p", "terms", r.terms));
     if (r.how) body.append(el("p", "how", "How to apply: " + r.how));
     if (r.note) body.append(el("p", "note", r.note));
+    if (r.scout_note) body.append(el("p", "note", "Scout: " + r.scout_note));
+    if (r.form) body.append(el("p", "how", r.form));
     const links = el("div", "links");
-    [["Apply", r.link], ["Post", r.post]].forEach(([label, u]) => {
+    [["Apply on company site", r.apply_direct], [r.apply_direct ? "LinkedIn post" : "Apply", r.link], ["Post", r.post]].forEach(([label, u]) => {
       const s = safe(u); if (!s) return;
       const a = el("a", null, label + " ↗"); a.href = s; a.target = "_blank"; a.rel = "noopener"; links.append(a);
     });

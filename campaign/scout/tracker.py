@@ -28,7 +28,8 @@ sys.path.insert(0, str(HERE))
 import seeker  # noqa: E402
 
 URL = "https://claude.ai/artifact/7idQXkKrxYLBpAkVBSdFhj"
-FIELDS = ("role", "company", "location", "terms", "how", "link", "post", "source", "added", "lean", "note")
+FIELDS = ("role", "company", "location", "terms", "how", "link", "post", "source", "added", "lean", "note",
+          "apply_direct", "form")
 
 
 def doc_id(r):
@@ -111,6 +112,8 @@ def learn(docs_dir):
     for f in sorted(Path(docs_dir).rglob("*.json")):
         d = json.loads(f.read_text())
         d = d.get("data", d)
+        if d.get("marked_by") == "scout":
+            continue  # the scout's own clean-up of the Maybe list (sponsor, 2026-11-28): not his taste, not a rule
         name = (d.get("company") or "").strip()
         reason = {"field_not_interesting": "not_for_me"}.get(d.get("skip_reason"), d.get("skip_reason"))  # merged 2026-11-25
         if reason in ("salary_low", "not_for_me", "not_remote"):  # not_remote: sponsor, 2026-11-26
@@ -143,6 +146,7 @@ def main(argv=None):
     r.add_argument("date")
     r.add_argument("--existing", help="file with the tracker's current doc ids, one per line")
     r.add_argument("--extra", help="JSON list of extra rows in the tracker's shape")
+    r.add_argument("--no-form-check", action="store_true", help="skip finding the company's own posting and form")
     lr = sub.add_parser("learn")
     lr.add_argument("docs_dir", help="out_dir of an ArtifactData list of the jobs collection")
     a = a.parse_args(argv)
@@ -152,6 +156,23 @@ def main(argv=None):
     existing = set(Path(a.existing).read_text().split()) if a.existing else set()
     extra = json.loads(Path(a.extra).read_text()) if a.extra else []
     rows = [x for x in rows_for(a.date, extra) if doc_id(x) not in existing]
+    held = []
+    if not a.no_form_check:
+        import apply_link  # the company's own posting: the real application link and its form (sponsor, 2026-11-28)
+        keep = []
+        for x in rows:
+            f = apply_link.find(x.get("company"), x.get("role"))
+            if f.get("blocks") and not re.search(r"open to LATAM|the Americas|anywhere|worldwide|contractor",
+                                                 x.get("terms") or "", re.I):
+                held.append({"role": x.get("role"), "company": x.get("company"), "why": f["blocks"],
+                             "apply_direct": f.get("apply_direct")})
+                continue
+            if f.get("apply_direct"):
+                x["apply_direct"] = f["apply_direct"]
+            if f.get("form_questions"):
+                x["form"] = "Form asks: " + " | ".join(q[:140] for q in f["form_questions"][:3])
+            keep.append(x)
+        rows = keep
     d = HERE / "tracker" / "new" / a.date
     d.mkdir(parents=True, exist_ok=True)
     writes = []
@@ -160,7 +181,8 @@ def main(argv=None):
         f.write_text(json.dumps(x, indent=1, ensure_ascii=False) + "\n")
         writes.append({"op": "set", "collection": "jobs", "doc_id": doc_id(x), "file_path": str(f)})
     chunks = [writes[i:i + 50] for i in range(0, len(writes), 50)]
-    print(json.dumps({"url": URL, "new_rows": len(rows), "batches": chunks}, indent=1))
+    print(json.dumps({"url": URL, "new_rows": len(rows), "held_by_form": held, "batches": chunks}, indent=1,
+                     ensure_ascii=False))
 
 
 if __name__ == "__main__":
