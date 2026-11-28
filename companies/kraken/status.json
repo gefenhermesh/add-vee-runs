@@ -1,6 +1,6 @@
 {
-  "stage": "waiting_gate_1_2",
-  "ts": "2026-11-28T05:58:19Z",
-  "note": "Loop A approved (round 2 + exact patch); Gate 1-2 presented; scope artifact https://claude.ai/artifact/4nGf4STZrRMrykZL4VfB6f",
+  "stage": "loop_b",
+  "ts": "2026-11-28T19:12:09Z",
+  "note": "Gate 1-2 approved by sponsor via campaign manager (approve (both, Kraken first)); Stage 3-4 data collection starting",
   "branch": "campaign/kraken"
 }

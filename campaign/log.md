@@ -238,3 +238,4 @@ Queue: 400 longlist + 36 hand leads added or merged.
 - 2026-11-28T14:33:01Z daily block: no new sends, no replies or bounces (Vega, Bay, Upwind, Gambit, glow.io, Paddle). No follow-ups due today. Jobs scout started.
 - 2026-11-28T19:11:40Z sponsor approved Gate 1-2 for kraken and cosuno (Kraken first). Kraken approval file pushed; Cosuno approved_waiting.
 - 2026-11-28T19:19:02Z sponsor: a fresh manager every week. Weekly handoff task trig_01Hw13bG55goExJFPFqEoCv9 (Sun 18:47 ET); MANAGER_TICK Setup 5-6 + Weekly handoff; MANAGER_HANDOFF.md rewritten (this session at 87% context).
+- 2026-11-28T19:32:50Z tick.py sessions now includes released/paused companies (Kraken was missed after its gate release).

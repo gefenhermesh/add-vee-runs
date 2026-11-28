@@ -243,7 +243,7 @@ def main(argv):
     state = load_state()
     if argv[1] == "sessions":
         ids = [p["session_id"] for p in state["prospects"]
-               if p.get("session_id") and p.get("status") in ACTIVE | {"waiting_gate"}]
+               if p.get("session_id") and p.get("status") in ACTIVE | {"waiting_gate", "released", "paused"}]
         print(json.dumps(ids))
         return 0
     if len(argv) < 3:
