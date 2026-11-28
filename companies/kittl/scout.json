@@ -1,0 +1,121 @@
+{
+  "scout_version": 4,
+  "company": "Kittl",
+  "domain": "kittl.com",
+  "slug": "kittl",
+  "scouted": "2026-11-28",
+  "b2b": false,
+  "proposed": false,
+  "not_proposed_reason": "Consumer/prosumer, not B2B: Kittl's buyers are mainly individual creators, print-on-demand/Etsy sellers and micro-businesses who self-serve on a card ($15-65/month, free plan, cancel anytime, 'Trusted by 10M+ creatives'). The jobs route is B2B and tech only (SCOUT.md), and the purchase is low-ticket and transactional, not a committee purchase.",
+  "track": "seo_job",
+  "job": {
+    "title": "Senior Product Manager, Organic Growth (Berlin, hybrid)",
+    "url": "https://jobs.leapsome.com/kittl-technologies-gmbh/jobs/senior-product-manager-organic-growth-berlin-hybrid",
+    "linkedin_url": "https://de.linkedin.com/jobs/view/senior-product-manager-organic-growth-berlin-hybrid-at-kittl-4495334671",
+    "posted": "2026-11-13",
+    "posted_note": "Leapsome board datePosted 2026-11-13; LinkedIn post 2026-11-27",
+    "location": "Berlin, hybrid (3 office days/week; asks about German work sponsorship)",
+    "open_checked": "2026-11-28T14:47:51+00:00",
+    "seniority": "senior IC (single owner of organic search and AI discovery, US first)",
+    "reports_to": "couldn't verify (JD department 'Growth Product', 'sits in Product'; likely the CPO, inferred)"
+  },
+  "source_of_lead": "Caller handoff from the daily SEO-jobs route (LinkedIn DE post 2026-11-27); confirmed on Kittl's own Leapsome board, linked from kittl.com/careers",
+  "reason": "Berlin AI design platform (~120 people, ~$50M raised, IVP-led) hiring a senior PM to own organic search and AI discovery end to end, US first. Not proposed: buyers are individual creators and micro-sellers on $15-65/month self-serve plans (prosumer/B2C, transactional), outside the B2B-only jobs route.",
+  "gating_rating": "seo_job_opening",
+  "gating_note": "Hiring the role itself. JD names existing 'SEO specialists' and external SEO experts, plus Ahrefs and Peec AI; the new PM is the single accountable owner. Not a block on this route. Marketing leadership in flux: Head of Growth (reports to CEO, ~30 people) is also open on the board.",
+  "marketing_leadership": {
+    "status": "couldn't verify",
+    "who": [
+      {"name": "Nicolas Heymann", "role": "CEO (named in Head of Growth JD)", "kind": "direct"},
+      {"name": "(not identified)", "role": "Chief Product Officer (named as a role in interview loops)", "kind": "couldn't verify"},
+      {"name": "(open role)", "role": "Head of Growth, reports to CEO", "kind": "direct"}
+    ],
+    "evidence": [
+      "Leapsome Head of Growth JD 2026-11-28: 'lead about 30 people across acquisition, product marketing, brand and design', 'report to our CEO, Nicolas Heymann'; case study presented to CEO, CPO, Head of Data and two marketing leads",
+      "Organic Growth PM JD: 'This role sits in Product'; department Growth Product"
+    ]
+  },
+  "seo_team": {
+    "status": "found (small, unverified size)",
+    "evidence": ["Organic Growth PM JD: 'Work with our SEO specialists and external experts'"]
+  },
+  "situation": {
+    "estimate": "Founded 2020 (rebranded from Heritage Designer 2022), Berlin and Dusseldorf, 120+ people, 11M users. Series B $36M Jan 2024 led by IVP; ~$50M total. Repositioning as 'the AI-native operating system for creative businesses' with a next big bet on small product-based businesses (Head of Growth JD). Organic is product-led: /create pages, template library, compare and directory pages.",
+    "confidence": "medium",
+    "kind": "direct (JDs) + unverified (press round-up)"
+  },
+  "trigger": "seo_job_post",
+  "blog_signal": {
+    "impression": "couldn't verify (blog_sample.py found no /blog/ in the sitemap; blog lives at /blogs/ on WordPress)",
+    "reading": [
+      "WordPress REST API: 334 posts under /blogs/, first 2023-03-03, latest 2026-11-23",
+      "structure and internal links not sampled"
+    ],
+    "tool": "blog_sample.py kittl.com 2026-11-28 + wp-json X-WP-Total"
+  },
+  "seo_need": {
+    "rating": "high",
+    "buyer_research": "Creators and sellers search heavily ('t-shirt design software', 'Canva alternatives', 'logo maker'); Kittl ranks via /create and template pages and is covered in G2, Capterra, TrustRadius and many affiliate 'Kittl vs Canva' reviews. Self-serve freemium funnel where organic feeds signups (JD). Single decider, low ticket.",
+    "competitors": [
+      {"name": "Canva", "seo_investment": "very high (huge template and create-page footprint)", "evidence_url": "https://www.canva.com/create/"},
+      {"name": "Adobe Express", "seo_investment": "high", "evidence_url": "https://www.adobe.com/express/"},
+      {"name": "Printful Design Maker", "seo_investment": "high (ranks with 't-shirt design software' guides)", "evidence_url": "https://www.printful.com/blog/t-shirt-design-software"},
+      {"name": "Recraft", "seo_investment": "medium (inferred)", "evidence_url": "https://www.recraft.ai/"}
+    ],
+    "serp_checks": [
+      {"query": "best Canva alternatives for t-shirt design Kittl vs Canva (WebSearch)", "top_results": ["lilachbullock.com Kittl alternatives", "fespa.com Canva vs Kittl", "jotform.com Kittl vs Canva", "capterra.com Kittl", "kittl.com/compare/kittl-vs-canva", "g2.com Canva vs Kittl"], "date": "2026-11-28"}
+    ],
+    "cost_of_absence": "Kittl's acquisition is organic-led; as answers move into AI tools with zero clicks (their words), template and /create traffic that feeds signups shrinks, and Canva/Adobe define 'design tool' answers.",
+    "why_not_yet": "never_prioritized as an owned function: SEO specialists and outside experts exist, but no single accountable owner, which the role fixes.",
+    "evidence": ["Leapsome JD 2026-11-28 (direct)", "WebSearch 2026-11-28 (direct, snippets)"]
+  },
+  "reply_odds": {
+    "rating": "medium",
+    "why": "Clear need and an open senior role, funded and growing; but the hiring manager (likely CPO) isn't named, marketing leadership is open, and the role is Berlin hybrid with sponsorship asked. Moot for add-vee: consumer gate fails."
+  },
+  "brightdata_requests": 0,
+  "features": {
+    "industry": "creative_tools",
+    "stage": "series_b",
+    "situation": "scaling",
+    "size_band": "51_200",
+    "geo": "eu",
+    "marketing_gating": "sweet_spot",
+    "trigger": "job_post",
+    "finding_pattern": "unknown",
+    "recipient_role": "other",
+    "ask_track": "job_application",
+    "opener_type": "their_words",
+    "email_variant": "v4_two_images",
+    "subject_style": "how_ai_sees_x",
+    "send_slot": "sun_thu_morning_local",
+    "contact_verified": "no",
+    "buying_journey": "transactional",
+    "seo_need": "high",
+    "remote_hiring": "office",
+    "moment": "hiring_seo"
+  },
+  "contacts": [
+    {"name": "Chief Product Officer (name not found)", "role": "Likely hiring manager (role sits in Product), inferred", "email": null, "email_verified": false, "source": "Leapsome JDs 2026-11-28", "recipient_rank": 1},
+    {"name": "Nicolas Heymann", "role": "CEO", "email": null, "email_verified": false, "source": "https://jobs.leapsome.com/kittl-technologies-gmbh/jobs/head-of-growth-berlin-hybrid", "recipient_rank": 2}
+  ],
+  "outreach_angle": "Their words: 'more and more answers happen inside AI tools, with zero clicks. Our organic leverage already sits in the product: /create pages, a template library, comparison and directory pages.' (Not used: not proposed.)",
+  "sources": [
+    {"url": "https://jobs.leapsome.com/kittl-technologies-gmbh/jobs/senior-product-manager-organic-growth-berlin-hybrid", "date": "2026-11-13", "kind": "direct", "result": "Full JD; Growth Product dept, sits in Product, SEO specialists, Ahrefs/Peec AI, reports_to not stated"},
+    {"url": "https://de.linkedin.com/jobs/view/senior-product-manager-organic-growth-berlin-hybrid-at-kittl-4495334671", "date": "2026-11-27", "kind": "direct", "result": "jobs.py check-open: open, 2026-11-28T14:47:51Z (company_board null: Leapsome not read by the checker)"},
+    {"url": "https://jobs.leapsome.com/kittl-technologies-gmbh/jobs/head-of-growth-berlin-hybrid", "date": "accessed 2026-11-28", "kind": "direct", "result": "Head of Growth open, reports to CEO Nicolas Heymann; next bet small product-based businesses"},
+    {"url": "https://www.kittl.com/pricing", "date": "accessed 2026-11-28", "kind": "direct", "result": "Free / Pro $15 / Expert $35 / Max $65 per month, card payment, cancel anytime, 'Trusted by 10M+ creatives', 'I'm a solo creator' FAQ"},
+    {"url": "https://www.kittl.com/", "date": "accessed 2026-11-28", "kind": "direct", "result": "Audiences: POD sellers, small businesses, agencies; testimonials from Etsy seller and small business owner"},
+    {"url": "https://techcrunch.com/2024/01/23/kittl-raises-another-36-million-for-its-browser-based-design-tool/", "date": "2024-01-23", "kind": "unverified", "result": "Series B $36M led by IVP (search snippet, not opened)"},
+    {"url": "https://www.kittl.com/blogs/wp-json/wp/v2/posts", "date": "accessed 2026-11-28", "kind": "direct", "result": "334 posts, 2023-03-03 to 2026-11-23"}
+  ],
+  "sources_tried_failed": [
+    "Ashby, Greenhouse, Lever boards 'kittl': not found (board is Leapsome)",
+    "blog_sample.py kittl.com: no /blog/ in sitemap",
+    "CPO name: couldn't verify via WebSearch"
+  ],
+  "open_questions": [
+    "Who does the role report to (CPO name)?",
+    "Would the sponsor treat Kittl's SMB push ('small product-based businesses', agencies, team workspaces) as B2B enough? Pricing and buyers say prosumer today."
+  ]
+}
