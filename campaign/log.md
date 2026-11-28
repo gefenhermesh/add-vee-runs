@@ -236,3 +236,4 @@ Queue: 400 longlist + 36 hand leads added or merged.
 - 2026-11-28T05:06:09Z told the Kraken session to aim outreach at 'Head of Organic Growth, Kraken Pro' (LATAM remote, from the 11-27 job list) instead of the specialist role.
 - 2026-11-28T07:33:45Z tick.py: at most 2 companies wait at Gate 1-2; no new Loop A until the sponsor answers (manager's judgment, usage). Test added, 18 pass.
 - 2026-11-28T14:33:01Z daily block: no new sends, no replies or bounces (Vega, Bay, Upwind, Gambit, glow.io, Paddle). No follow-ups due today. Jobs scout started.
+- 2026-11-28T19:11:40Z sponsor approved Gate 1-2 for kraken and cosuno (Kraken first). Kraken approval file pushed; Cosuno approved_waiting.
