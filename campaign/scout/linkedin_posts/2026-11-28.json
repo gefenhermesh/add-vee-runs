@@ -1,0 +1,507 @@
+{
+  "date": "2026-11-28",
+  "searches": [
+    {
+      "query": "hiring SEO GEO AEO remote",
+      "posts_seen": 8,
+      "reached_back": "14h"
+    },
+    {
+      "query": "hiring SEO GEO AEO",
+      "posts_seen": 44,
+      "reached_back": "22h"
+    },
+    {
+      "query": "\"hiring\" \"SEO\" remote NOT \"open to work\"",
+      "posts_seen": 12,
+      "reached_back": "1h"
+    },
+    {
+      "query": "\"SEO specialist\" hiring remote NOT \"open to work\"",
+      "posts_seen": 18,
+      "reached_back": "24h"
+    },
+    {
+      "query": "\"SEO manager\" hiring remote NOT \"open to work\"",
+      "posts_seen": 4,
+      "reached_back": "10h"
+    }
+  ],
+  "posts": [
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7532163483560239105/",
+      "author": "SEOjobs.com",
+      "company": "Remote Talent LATAM",
+      "role": "Senior SEO Specialist",
+      "work_type": "remote, $3,000",
+      "location_terms": "\"Remote | LATAM Only\" ... \"Remote — open to applicants worldwide, $3,000\"",
+      "how_to_apply": "link in the author's comment on the post (job 88153)",
+      "posted": "2026-11-27, ~23h before the search",
+      "lean": "apply",
+      "note": "Found only by the test search N2. Different role and post from Remote Talent LATAM's Senior SEO Manager on 2026-11-25."
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7532437283459940352/",
+      "author": "SpinHire",
+      "company": "Growica (Ukrainian iGaming affiliate)",
+      "role": "Strong Middle SEO Specialist",
+      "work_type": "remote, $2,000-3,500 net",
+      "location_terms": "\"📍 Remote\" (no location limit)",
+      "how_to_apply": "https://lnkd.in/eXSW6G5V",
+      "posted": "2026-11-28, ~5h before the search",
+      "lean": "maybe",
+      "note": "Mid-level iGaming affiliate SEO (drop domains, mono-brands), under a Senior/Team Lead. Found only by N2."
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7532435768498253825/",
+      "author": "Remote Work / Work from Home (job feed)",
+      "company": "MaintainX",
+      "role": "Associate GEO and SEO Specialist",
+      "work_type": "remote",
+      "location_terms": "\"MaintainX is hiring a remote Associate GEO and SEO Specialist\" (no location in the post)",
+      "how_to_apply": "https://lnkd.in/es6Qw9SB (jobicy.com listing)",
+      "posted": "2026-11-28, ~5h before the search",
+      "lean": "maybe",
+      "note": "Associate level; location not stated (check the listing). Also under startups. Found only by N2."
+    }
+  ],
+  "startups": [
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7532435768498253825/",
+      "company": "MaintainX",
+      "company_site": "https://www.getmaintainx.com",
+      "role": "Associate GEO and SEO Specialist",
+      "location_terms": "remote",
+      "posted": "2026-11-28",
+      "why_startup": "Maintenance and asset-management platform with AI ('one platform for maintenance, repair, and operations'), per its careers page.",
+      "known": null
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7532159009227796480/",
+      "company": "Bookaway",
+      "company_site": "https://www.bookaway.com",
+      "role": "SEO Specialist, Mid-Level",
+      "location_terms": "\"📍 Location: Georgia\"",
+      "posted": "2026-11-27, ~1d before the search",
+      "why_startup": "Online travel-booking platform; site not opened this run, so startup status is from the posting board's #startupjobs tag only.",
+      "known": null
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7532487155122634756/",
+      "company": "Synthesia",
+      "company_site": "https://www.synthesia.io",
+      "role": "SEO Manager",
+      "location_terms": "London (from Northzone's list of London startup roles)",
+      "posted": "2026-11-28, ~2h before the search",
+      "why_startup": "AI video platform (Northzone's post: expanding into interactive avatars and AI video tools).",
+      "known": "running"
+    }
+  ],
+  "skipped": [
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7532513060335460352/",
+      "company": "Maaz Ahmed",
+      "role": "-",
+      "reason": "open-to-work post (no literal 'open to work', so NOT didn't catch it)"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7532505954592976896/",
+      "company": "VoxWebz",
+      "role": "SEO Executive",
+      "reason": "1-2 years; remote, no location (likely India)"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7532441455047643136/",
+      "company": "Win Win Marketing",
+      "role": "Senior SEO and AI Search Strategist",
+      "reason": "on-site Islamabad"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7531959731679035392/",
+      "company": "SPRWork Infosolutions",
+      "role": "-",
+      "reason": "conference post, not a job"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7532359426972995584/",
+      "company": "SwapStartup",
+      "role": "Digital Marketing & Growth Specialist",
+      "reason": "general marketing; Dhaka"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7532358224713330688/",
+      "company": "Infayra",
+      "role": "Digital Marketing & Growth Specialist",
+      "reason": "general marketing; Dhaka"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7532357408275279873/",
+      "company": "Dhopaa",
+      "role": "Digital Marketing & Growth Specialist",
+      "reason": "general marketing; Dhaka"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7532307430979047424/",
+      "company": "Hamna Amjad",
+      "role": "-",
+      "reason": "open-to-work post"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7532488240113573888/",
+      "company": "Hiring Hub (Lexnis Technologies)",
+      "role": "Senior SEO Executive, UK/US/UAE markets",
+      "reason": "Bahrain-based employer (same post as Lexnis's own)"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7532484213552558080/",
+      "company": "Recruitment Hub (Lexnis Technologies)",
+      "role": "Senior SEO Executive",
+      "reason": "Bahrain-based employer (repost)"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7532480250753019904/",
+      "company": "Confidential",
+      "role": "AI Organic Growth Specialist",
+      "reason": "Jaipur, India"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7532479918622978048/",
+      "company": "Danielle Hays",
+      "role": "-",
+      "reason": "AI tools list, not a job"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7532463531091255296/",
+      "company": "Algebra Softech",
+      "role": "SEO & Social Media Intern",
+      "reason": "intern; India"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7532442697689731072/",
+      "company": "TalentXO client (Bajaj Finserv)",
+      "role": "GEO Specialist",
+      "reason": "Pune, office; 1-4 yrs"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7532435299159760896/",
+      "company": "RD Global Ventures",
+      "role": "AEO/GEO/SEO interns",
+      "reason": "intern; India"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7532409849612259328/",
+      "company": "Andrew Holland",
+      "role": "-",
+      "reason": "opinion post"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7532387922478657536/",
+      "company": "Roze Remit",
+      "role": "SEO / AEO & AI Visibility Specialist",
+      "reason": "Pakistan"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7532387839246946304/",
+      "company": "Roze Remit (repost)",
+      "role": "-",
+      "reason": "Pakistan"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7532382507527352320/",
+      "company": "NRI Legal Services",
+      "role": "Digital Marketing Associate",
+      "reason": "general marketing; Mohali"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7532434919537688576/",
+      "company": "RD Global Ventures (repost)",
+      "role": "-",
+      "reason": "intern; India"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7532380783458590720/",
+      "company": "TalentXO client (Bajaj Finserv)",
+      "role": "GEO Specialist",
+      "reason": "Pune, office (repost)"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7532366879051575297/",
+      "company": "TalentXO client (Bajaj Finserv)",
+      "role": "GEO Specialist",
+      "reason": "Pune, office (repost)"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7532366571684507648/",
+      "company": "BestoSEO",
+      "role": "SEO role",
+      "reason": "Thane, India"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7532364066028298240/",
+      "company": "TalentXO client (Bajaj Finserv)",
+      "role": "GEO Specialist",
+      "reason": "Pune, office (repost)"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7532434282942992385/",
+      "company": "RD Global Ventures (repost)",
+      "role": "-",
+      "reason": "intern; India"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7532363699412713472/",
+      "company": "Lexnis Technologies (Bahrain)",
+      "role": "Senior SEO Executive",
+      "reason": "Bahrain"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7532433918508081152/",
+      "company": "RD Global Ventures (repost)",
+      "role": "-",
+      "reason": "intern; India"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7532346321924444160/",
+      "company": "SunTec",
+      "role": "SEO Executive",
+      "reason": "Delhi, office"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7532323423717367808/",
+      "company": "AI SEO (GEO) Executive",
+      "role": "-",
+      "reason": "Pune; 6 months-2 yrs"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7532319150451359744/",
+      "company": "Innospace",
+      "role": "SEO, AEO & GEO Specialist",
+      "reason": "on-site Dhaka"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7532314160026656768/",
+      "company": "Monk Outsourcing",
+      "role": "SEO Executive",
+      "reason": "Noida"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7532309892544634881/",
+      "company": "TalentXO client (Bajaj Finserv)",
+      "role": "GEO Specialist",
+      "reason": "Pune (repost)"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7532309097698742273/",
+      "company": "TalentXO client (Bajaj Finserv)",
+      "role": "GEO Specialist",
+      "reason": "Pune (repost)"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7532308851606319104/",
+      "company": "Bajaj Finserv",
+      "role": "GEO Specialist",
+      "reason": "Pune (repost)"
+    },
+    {
+      "post_url": null,
+      "company": "TechStep Solutions",
+      "role": "SEO Intern",
+      "reason": "unpaid intern; Karachi"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7532304401898627072/",
+      "company": "Shivam Srivastava",
+      "role": "-",
+      "reason": "open-to-work post"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7532302971347582977/",
+      "company": "Bajaj Finserv (via ProHire)",
+      "role": "GEO Specialist",
+      "reason": "Pune (repost)"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7532300146332663808/",
+      "company": "TalentXO client (Bajaj Finserv)",
+      "role": "GEO Specialist",
+      "reason": "Pune (repost)"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7532300312896983040/",
+      "company": "WeblineIndia",
+      "role": "SEO & AI Search Specialist",
+      "reason": "Ahmedabad"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7532292538481758208/",
+      "company": "HANS Consulting client",
+      "role": "SEO Executive",
+      "reason": "Jaipur"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7532292305341509632/",
+      "company": "E2M",
+      "role": "Senior AI Search Analyst (walk-in)",
+      "reason": "Ahmedabad"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7532248073948016640/",
+      "company": "PODS",
+      "role": "Digital Engine Optimization Manager",
+      "reason": "US enterprise"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7532178269304037376/",
+      "company": "Omnysys",
+      "role": "Digital Marketing Intern/Executive",
+      "reason": "fresher"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7532242517191401472/",
+      "company": "PODS (repost)",
+      "role": "-",
+      "reason": "US enterprise"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7532523509399314432/",
+      "company": "COLAB PK",
+      "role": "SEO Content Writer",
+      "reason": "Pakistan only; writing role"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7532522923094401024/",
+      "company": "COLAB PK (repost)",
+      "role": "-",
+      "reason": "Pakistan only; writing role"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7532520104744337408/",
+      "company": "Nikhil Vyas",
+      "role": "-",
+      "reason": "open-to-work post (#opentowork hashtag isn't the phrase, so NOT didn't catch it)"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7532511608636620800/",
+      "company": "Nexcomm",
+      "role": "Digital Marketing Intern",
+      "reason": "intern; India"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7532508231496192000/",
+      "company": "Janobi",
+      "role": "Senior B2B Lead Generation Expert",
+      "reason": "not SEO"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7532504684922793984/",
+      "company": "Cash & Choices",
+      "role": "interns",
+      "reason": "intern, not SEO"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7532504336367673344/",
+      "company": "Ubaid Ur Rehman",
+      "role": "-",
+      "reason": "open-to-work post"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7532502768847241216/",
+      "company": "Mehak S.",
+      "role": "-",
+      "reason": "open-to-work post"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7532496758208229376/",
+      "company": "Tushar Mengal",
+      "role": "-",
+      "reason": "open-to-new-opportunities post"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7532496809965912064/",
+      "company": "(mass recruiter post)",
+      "role": "-",
+      "reason": "US/UK/Canada/UAE/NL/AU exec roles"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7532483266671742977/",
+      "company": "(mass recruiter post)",
+      "role": "-",
+      "reason": "multi-country, not SEO"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7532446546681032705/",
+      "company": "(unnamed, via Kyriaki Stephanou)",
+      "role": "SEO specialist",
+      "reason": "'Remote (Cyprus)', Cyprus hours"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532438587074605056/",
+      "company": "Shady Osama Mohamed",
+      "role": "-",
+      "reason": "open-to-work post"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7532431870353948672/",
+      "company": "(e-commerce business)",
+      "role": "Amazon SEO and Copywriting Specialist",
+      "reason": "Amazon listings/copywriting; Philippines VA board"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7532426823440281600/",
+      "company": "HDM (Iran)",
+      "role": "SEO Specialist",
+      "reason": "Iran agency"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7532364849083944960/",
+      "company": "Dilushatech",
+      "role": "SEO Specialist",
+      "reason": "India"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7532340423239913474/",
+      "company": "Abdul Rehman",
+      "role": "-",
+      "reason": "open-to-work post"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7532295737317994496/",
+      "company": "Nepal SEO Agency",
+      "role": "SEO & Digital Marketing Specialist",
+      "reason": "Remote inside Nepal"
+    },
+    {
+      "post_url": null,
+      "company": "Blacksmith Agency",
+      "role": "SEO Specialist",
+      "reason": "not_eligible_companies (spammers)"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7532240233392664576/",
+      "company": "Krystn Enem TV Network",
+      "role": "SEO Specialist",
+      "reason": "pay ₦150,000/month (about $100)"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7532203666318036993/",
+      "company": "GLIDE",
+      "role": "SEO Specialist",
+      "reason": "Remote US (residency required)"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7532386503730266112/",
+      "company": "The Tonic Technologies (Cardtonic)",
+      "role": "Senior SEO & Organic Growth Manager",
+      "reason": "Nigeria (flag; earlier post said 'Lagos, Nigeria (Remote)'), skipped on 2026-11-25"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532371544052805633/",
+      "company": "Pramod Kumar Srivastava",
+      "role": "-",
+      "reason": "open-to-work post"
+    }
+  ],
+  "notes": [
+    "Query test day 1 (campaign/scout/linkedin_query_test/2026-11-28.json): the two daily searches plus three narrow ones. Every post here came from the narrow searches; the two daily searches found nothing to keep."
+  ]
+}
