@@ -1,0 +1,357 @@
+{
+  "scout_version": 5,
+  "company": "Aikido Security",
+  "domain": "aikido.dev",
+  "slug": "aikido-security",
+  "scouted": "2026-11-28",
+  "b2b": true,
+  "track": "seo_job",
+  "job": {
+    "title": "Content Engineer",
+    "url": "https://aikidosecurity.recruitee.com/o/content-engineer",
+    "linkedin_url": "https://be.linkedin.com/jobs/view/content-engineer-at-aikido-security-4492552913",
+    "posted": "2026-11-27",
+    "board_published": "2026-11-20",
+    "location": "Remote (Recruitee 'Remote job'; locations listed Ghent BE, Chicago US, London UK; LinkedIn lists Belgium)",
+    "open_checked": "2026-11-28T14:48:20+00:00",
+    "open_check_note": "jobs.py check-open on the LinkedIn URL returned 'unknown (login wall)' at 2026-11-28T14:47:45Z; on the company's Recruitee post it returned 'open' at 14:48:20Z. LinkedIn guest page also shows the post accepting applications (36 applicants).",
+    "seniority": "mid / mid-senior IC ('experienced Content Engineer'; Recruitee experience_code mid_level; LinkedIn 'Mid-Senior level'); full-time permanent",
+    "reports_to": "not stated in JD (couldn't verify; likely the content/SEO lead inside marketing under co-founder CMO Felix Garriau, inferred)"
+  },
+  "source_of_lead": "Daily SEO-jobs route, LinkedIn Belgium post 2026-11-27; confirmed on Aikido's own Recruitee board (published 2026-11-20)",
+  "reason": "Belgian developer-security unicorn ($60M Series B at $1B, Jan 2026) hiring a Content Engineer whose JD is SEO work: programmatic SEO, AI content workflows, Google + AI search, technical SEO, internal linking, refreshing underperforming pages. Contested category (Snyk runs a 'Snyk vs Aikido' page in 5 languages), but Aikido already runs a big SEO content machine with in-house SEO people, so this is a role to join a team, not to start one.",
+  "gating_rating": "seo_job_opening",
+  "gating_note": "Hiring the role itself. Not a block on this route, but note: an SEO function already exists. Content Marketing Writer JD (Recruitee, May 2026, direct) says the writer works 'with our content team and in-house SEO expert'; a WebSearch summary of an older Developer Content Writer post names a 'Technical SEO Strategist' and 'Head of Content Marketing', and claims the careers page once named an 'SEO & GEO Lead' and 'Content Marketing Lead' (not on the page today; unverified). Marketing team 10-15 per March 2026 US marketing JDs (WebSearch snippet, unverified). The role is engineering-heavy (Python/JS, n8n, AirOps, APIs, CMS automation).",
+  "marketing_leadership": {
+    "status": "found",
+    "who": [
+      {
+        "name": "Felix Garriau",
+        "role": "Co-Founder / CMO",
+        "kind": "direct (aikido.dev/company/about and /company/careers, accessed 2026-11-28)"
+      },
+      {
+        "name": "Madeline Lawrence",
+        "role": "Co-Founder / CGO",
+        "kind": "direct (aikido.dev/company/about, accessed 2026-11-28)"
+      },
+      {
+        "name": "(not identified)",
+        "role": "VP of Marketing (US marketing JDs, March 2026, report to a VP of Marketing)",
+        "kind": "unverified (WebSearch snippets of job aggregators)"
+      }
+    ],
+    "evidence": [
+      "aikido.dev/company/about leadership list 2026-11-28: Willem Delbare CEO/CTO, Roeland Delrue COO, Felix Garriau CMO, Madeline Lawrence CGO",
+      "Recruitee Marketing department: 10 open roles incl. Staff PMM Enterprise (2026-11-23), Analyst Relations Lead (2026-11-19), Marketing Ops Specialist, Webflow Designer (2026-11-09)"
+    ]
+  },
+  "seo_team": {
+    "status": "found (small, partly unverified)",
+    "evidence": [
+      "Content Marketing Writer JD (Recruitee, published 2026-05-29): 'work closely with our content team and in-house SEO expert' (direct)",
+      "WebSearch 2026-11-28: Developer Content Writer (SEO-driven) post mentions a Technical SEO Strategist and Head of Content Marketing; an 'SEO & GEO Lead' named on a careers snapshot (unverified; a name search found nothing)"
+    ]
+  },
+  "situation": {
+    "estimate": "Founded 2022 in Ghent by third-time founders; $5M seed, $17M Series A (May 2024), $60M Series B at $1B valuation led by DST Global (Jan 2026); ~$85M in the bank per its JDs. Hiring fast across sales (US, ANZ, Nordics, NATO public sector) and marketing, and moving upmarket (Staff PMM Enterprise JD: win CISOs and procurement against enterprise incumbents). Marketing is building content at scale and now wants an engineer to automate it (programmatic SEO, AI workflows).",
+    "kind": "inferred",
+    "confidence": "high"
+  },
+  "trigger": {
+    "type": "job_post",
+    "detail": "Content Engineer (SEO-heavy) posted on Recruitee 2026-11-20 and LinkedIn Belgium 2026-11-27",
+    "date": "2026-11-27",
+    "source": "https://aikidosecurity.recruitee.com/o/content-engineer"
+  },
+  "fit_evidence": [
+    {
+      "claim": "JD is SEO work: programmatic SEO, AI content workflows, Google and AI search, technical SEO, internal linking, fixing underperforming pages",
+      "kind": "direct",
+      "url": "https://aikidosecurity.recruitee.com/o/content-engineer",
+      "date": "2026-11-20"
+    },
+    {
+      "claim": "B2B developer security platform sold to dev teams, then CISOs/procurement upmarket: buying_journey committee",
+      "kind": "direct",
+      "url": "https://aikidosecurity.recruitee.com/api/offers/",
+      "date": "2026-11-23"
+    },
+    {
+      "claim": "$60M Series B at $1B valuation, Jan 14 2026",
+      "kind": "direct",
+      "url": "https://siliconangle.com/2026/01/14/aikido-security-raises-60m-series-b-1b-valuation-unify-application-security/",
+      "date": "2026-01-14"
+    },
+    {
+      "claim": "Snyk publishes a 'Snyk vs Aikido' comparison page, localized in es/fr/de/pt-BR",
+      "kind": "direct",
+      "url": "https://snyk.io/comparison/snyk-vs-aikido/",
+      "date": "accessed 2026-11-28 (WebSearch result)"
+    },
+    {
+      "claim": "Remote role, listed locations Ghent, Chicago, London",
+      "kind": "direct",
+      "url": "https://aikidosecurity.recruitee.com/api/offers/",
+      "date": "2026-11-28"
+    }
+  ],
+  "site_and_content": {
+    "blog": "560 posts under /blog/, sitemap dates 2025-02-06 to 2026-11-27, 546 with lastmod in the last 12 months; median 2,473 words (blog_sample.py, 20 sampled)",
+    "comparison_pages": "own /comparison/aikido-vs-snyk and aikido-vs-snyk-alternative pages; 'top X tools' listicles (top-7-aspm-tools, top-enterprise-sast-tools, top-software-supply-chain-security-tools)",
+    "cms": "Webflow (Webflow Designer role open), HubSpot (Marketing Ops JD); AirOps and n8n named in the Content Engineer JD"
+  },
+  "blog_signal": {
+    "impression": "looks planned",
+    "reading": [
+      "developed blog: 560 posts under /blog/ (2025-02 to 2026-11-27)",
+      "internal linking looks partial: 2.6 in-body links to other posts on average, 20% of sampled posts link to none",
+      "50% of posts in the 6 main topics",
+      "no blog taxonomy pages in the sitemap",
+      "5 hub-like posts",
+      "546 posts with lastmod in the last 12 months, median 2,473 words"
+    ],
+    "tool": "blog_sample.py aikido.dev, 2026-11-28"
+  },
+  "jobs": {
+    "board": "https://aikidosecurity.recruitee.com (API /api/offers/, 77 open offers 2026-11-28)",
+    "marketing_roles": [
+      "Content Engineer (2026-11-20)",
+      "Staff PMM, Enterprise (2026-11-23)",
+      "Analyst Relations Lead (2026-11-19)",
+      "Marketing Operations Specialist (2026-11-09)",
+      "Webflow Designer (2026-11-09)",
+      "Lead Field Marketing Manager (2026-10-27)",
+      "Product Marketer (Noon) (2026-08-19)",
+      "Content Marketing Writer (2026-05-29)",
+      "Senior Technical PMM, Cloud Security"
+    ]
+  },
+  "seo_need": {
+    "rating": "high",
+    "buyer_research": "AppSec / ASPM / SAST / SCA tooling is heavily researched online: G2 categories, many 'best ASPM tools 2026' and 'Snyk alternatives' listicles from vendors, self-serve developer signups plus an enterprise motion (CISOs, procurement). Developers and AI assistants are a primary discovery channel.",
+    "competitors": [
+      {
+        "name": "Snyk",
+        "seo_investment": "very high; runs a 'Snyk vs Aikido' page in 5 languages aimed at Aikido",
+        "evidence_url": "https://snyk.io/comparison/snyk-vs-aikido/"
+      },
+      {
+        "name": "Wiz",
+        "seo_investment": "very high (Wiz Academy, 'Snyk alternatives' guides)",
+        "evidence_url": "https://wiz.io/academy/snyk-alternatives"
+      },
+      {
+        "name": "Checkmarx",
+        "seo_investment": "high ('best ASPM tools 2026' learn hub)",
+        "evidence_url": "https://checkmarx.com/learn/aspm/best-aspm-tools-5-platforms-to-watch-in-2026/"
+      },
+      {
+        "name": "Cycode",
+        "seo_investment": "high ('Snyk vs Aikido vs Cycode' comparison aimed at Aikido; best ASPM tools post)",
+        "evidence_url": "https://cycode.com/blog/snyk-vs-aikido-3-key-difference"
+      },
+      {
+        "name": "OX Security",
+        "seo_investment": "high (ASPM tools roundup)",
+        "evidence_url": "https://www.ox.security/blog/aspm-tools/"
+      }
+    ],
+    "serp_checks": [
+      {
+        "query": "Snyk vs Aikido alternatives best application security platform developers (WebSearch, not Google)",
+        "top_results": [
+          "snyk.io/comparison/snyk-vs-aikido",
+          "dev.to Aikido Snyk vs Aikido G2",
+          "aikido.dev/blog/5-snyk-alternatives",
+          "trustradius Aikido vs Snyk",
+          "aikido.dev/comparison/aikido-vs-snyk",
+          "cycode.com Snyk vs Aikido vs Cycode"
+        ],
+        "date": "2026-11-28"
+      },
+      {
+        "query": "best application security posture management ASPM tools 2026 (WebSearch, not Google)",
+        "top_results": [
+          "invicti.com top 10 ASPM tools",
+          "checkmarx.com best ASPM tools 2026",
+          "orca.security best ASPM tools",
+          "stackhawk.com best ASPM tools",
+          "paloaltonetworks.com cyberpedia",
+          "aikido.dev/blog/top-7-aspm-tools (lower)"
+        ],
+        "date": "2026-11-28"
+      }
+    ],
+    "cost_of_absence": "Vendors (Snyk, Cycode, Checkmarx, Wiz) define the category answers and write comparison pages about Aikido; as Aikido moves upmarket its developer-first, SMB-flavoured content may not carry the enterprise story into Google and AI answers. The JD itself names the gap: outdated, underperforming pages and content gaps to close at scale.",
+    "why_not_yet": "Not a 'not yet' case: they invest heavily (560 posts in under two years, comparison pages, in-house SEO). The opening is scale and automation: programmatic SEO and AI-search tracking, which the new role owns.",
+    "evidence": [
+      "Recruitee JD 2026-11-20 (direct)",
+      "blog_sample 2026-11-28 (direct)",
+      "WebSearch results 2026-11-28 (direct, search engine not Google)"
+    ]
+  },
+  "moment_read": {
+    "stage": "hiring_seo",
+    "why_now": "A fresh unicorn round, an upmarket push and a 560-post blog that now needs refreshing and automating: they are hiring an engineer to run programmatic SEO and AI-search content at scale.",
+    "signals": [
+      {
+        "signal": "Content Engineer role: programmatic SEO, Google + AI search, fix underperforming pages at scale",
+        "source": "https://aikidosecurity.recruitee.com/o/content-engineer",
+        "date": "2026-11-20"
+      },
+      {
+        "signal": "Upmarket move: Staff PMM Enterprise to win CISOs and procurement against incumbents",
+        "source": "https://aikidosecurity.recruitee.com/api/offers/",
+        "date": "2026-11-23"
+      },
+      {
+        "signal": "Competitors' comparison pages aimed at Aikido (Snyk in 5 languages, Cycode)",
+        "source": "https://snyk.io/comparison/snyk-vs-aikido/",
+        "date": "accessed 2026-11-28"
+      },
+      {
+        "signal": "$60M Series B at $1B valuation",
+        "source": "https://siliconangle.com/2026/01/14/aikido-security-raises-60m-series-b-1b-valuation-unify-application-security/",
+        "date": "2026-01-14"
+      }
+    ],
+    "help_kind": "a content/SEO engineer joining an existing content + SEO team (the role); an AI-search visibility audit of the 560-post blog as the 'how I'd start' piece",
+    "confidence": "high"
+  },
+  "reply_odds": {
+    "rating": "medium",
+    "why": "High need, growing fast, can pay (top-tier tech pay and equity), and a named co-founder CMO. But an in-house SEO function already exists (lowers the odds), the hiring manager isn't named, and the role is engineering-heavy (Python/JS, n8n, AirOps) at mid/mid-senior level; a strong application with the blog audit as proof is the route."
+  },
+  "brightdata_requests": 0,
+  "features": {
+    "industry": "security",
+    "stage": "series_b",
+    "situation": "scaling",
+    "size_band": "201_1000",
+    "geo": "eu",
+    "marketing_gating": "sweet_spot",
+    "trigger": "job_post",
+    "finding_pattern": "unknown",
+    "recipient_role": "cmo_vp_marketing",
+    "ask_track": "job_application",
+    "opener_type": "their_words",
+    "email_variant": "v4_two_images",
+    "subject_style": "how_ai_sees_x",
+    "send_slot": "sun_thu_morning_local",
+    "contact_verified": "no",
+    "buying_journey": "committee",
+    "seo_need": "high",
+    "remote_hiring": "unknown",
+    "moment": "hiring_seo"
+  },
+  "remote_hiring_evidence": "Content Engineer is a Recruitee 'Remote job' with locations Ghent, Chicago and London; most other roles are hybrid/on-site in Ghent or Chicago (Recruitee API 2026-11-28). Whether remote extends beyond BE/US/UK couldn't verify.",
+  "contacts": [
+    {
+      "name": "Felix Garriau",
+      "role": "Co-Founder / CMO",
+      "email": null,
+      "email_verified": false,
+      "source": "https://www.aikido.dev/company/about (accessed 2026-11-28)",
+      "recipient_rank": 1
+    },
+    {
+      "name": "(not identified)",
+      "role": "Head of Content Marketing / in-house SEO lead (likely hiring manager)",
+      "email": null,
+      "email_verified": false,
+      "source": "Content Marketing Writer JD 2026-05-29 (direct); WebSearch snippet (unverified)",
+      "recipient_rank": 2
+    },
+    {
+      "name": "Madeline Lawrence",
+      "role": "Co-Founder / CGO",
+      "email": null,
+      "email_verified": false,
+      "source": "https://www.aikido.dev/company/about (accessed 2026-11-28)",
+      "recipient_rank": 3
+    }
+  ],
+  "outreach_angle": {
+    "hook": "Their own words: 'Win in Google and AI search' and 'fix outdated, underperforming pages and close content gaps at scale'. Show how AI answers describe Aikido against Snyk (whose 'Snyk vs Aikido' page runs in 5 languages) and a blog audit of the 560 posts as 'how I'd start in the role'.",
+    "source": "https://aikidosecurity.recruitee.com/o/content-engineer",
+    "date": "2026-11-20"
+  },
+  "sources": [
+    {
+      "url": "https://aikidosecurity.recruitee.com/o/content-engineer",
+      "date": "2026-11-20",
+      "kind": "direct",
+      "result": "Content Engineer JD via Recruitee API; remote, Ghent/Chicago/London, mid_level, full-time; no reports-to"
+    },
+    {
+      "url": "https://aikidosecurity.recruitee.com/api/offers/",
+      "date": "accessed 2026-11-28",
+      "kind": "direct",
+      "result": "77 open offers; marketing roles listed; Content Marketing Writer JD names an in-house SEO expert"
+    },
+    {
+      "url": "https://be.linkedin.com/jobs/view/content-engineer-at-aikido-security-4492552913",
+      "date": "2026-11-27",
+      "kind": "direct",
+      "result": "check-open: unknown (login wall); guest API page: Mid-Senior level, 36 applicants, accepting"
+    },
+    {
+      "url": "https://www.aikido.dev/company/about",
+      "date": "accessed 2026-11-28",
+      "kind": "direct",
+      "result": "leadership: Felix Garriau Co-Founder/CMO, Madeline Lawrence Co-Founder/CGO"
+    },
+    {
+      "url": "https://www.aikido.dev/company/careers",
+      "date": "accessed 2026-11-28",
+      "kind": "direct",
+      "result": "links to Recruitee; no SEO/content staff named"
+    },
+    {
+      "url": "https://www.aikido.dev/sitemap.xml (blog_sample.py)",
+      "date": "2026-11-28",
+      "kind": "direct",
+      "result": "560 posts, looks planned"
+    },
+    {
+      "url": "https://siliconangle.com/2026/01/14/aikido-security-raises-60m-series-b-1b-valuation-unify-application-security/",
+      "date": "2026-01-14",
+      "kind": "direct",
+      "result": "WebSearch result: $60M Series B at $1B, led by DST Global"
+    },
+    {
+      "url": "https://snyk.io/comparison/snyk-vs-aikido/",
+      "date": "accessed 2026-11-28",
+      "kind": "direct",
+      "result": "WebSearch result: Snyk vs Aikido page, plus es/fr/de/pt-BR versions"
+    },
+    {
+      "url": "https://www.marketingmonk.so/jobboard/jobs/growth-marketing-manager-us-at-aikido-security-g94ol8",
+      "date": "2026-03",
+      "kind": "unverified",
+      "result": "WebSearch summary: US marketing roles report to a VP of Marketing; team 10-15"
+    },
+    {
+      "url": "https://aikidosecurity.recruitee.com/o/developer-content-writer-seo-driven",
+      "date": "unknown (closed post)",
+      "kind": "unverified",
+      "result": "WebSearch summary: works with Technical SEO Strategist and Head of Content Marketing; API returns Not Found now"
+    }
+  ],
+  "sources_tried_failed": [
+    "jobs.py check-open on the LinkedIn URL: unknown (login wall); Recruitee isn't a board jobs.py knows, so company_board null",
+    "Ashby (aikido, aikido-security), Greenhouse (aikido, aikidosecurity), Lever (aikido): 404; Workable: 429",
+    "Recruitee API for seo-specialist and developer-content-writer-seo-driven: Not Found (closed)",
+    "WebSearch 'Trusha Sharma Aikido SEO': nothing; the SEO & GEO Lead name stays unverified"
+  ],
+  "linkedin_checks_for_sponsor": [
+    "Logged-in People tab: who holds SEO / content titles at Aikido (Head of Content Marketing, SEO & GEO Lead?), to name the hiring manager"
+  ],
+  "open_questions": [
+    "Who does the Content Engineer report to (Head of Content Marketing? SEO lead? CMO)?",
+    "Does 'Remote job' extend outside Belgium/UK/US? Sponsor is in the Americas.",
+    "Is the role too engineering-heavy (Python/JS, n8n, AirOps) for the sponsor?"
+  ],
+  "proposed": "2026-11-28"
+}

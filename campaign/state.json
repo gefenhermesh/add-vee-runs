@@ -1899,6 +1899,51 @@
         "reports_to": "Connor (Zazzo), Head of Brand Communications (JD: 'This role reports to the Head of Brand Communications'; interview steps name Connor)"
       },
       "priority": 1
+    },
+    {
+      "slug": "aikido-security",
+      "company": "Aikido Security",
+      "domain": "aikido.dev",
+      "status": "proposed",
+      "b2b": true,
+      "reason": "Belgian developer-security unicorn ($60M Series B at $1B, Jan 2026) hiring a Content Engineer whose JD is SEO work: programmatic SEO, AI content workflows, Google + AI search, technical SEO, internal linking, refreshing underperforming pages. Contested category (Snyk runs a 'Snyk vs Aikido' page in 5 languages), but Aikido already runs a big SEO content machine with in-house SEO people, so this is a role to join a team, not to start one.",
+      "gating_rating": "seo_job_opening",
+      "features": {
+        "remote_hiring": "unknown",
+        "moment": "hiring_seo",
+        "industry": "security",
+        "stage": "series_b",
+        "situation": "scaling",
+        "size_band": "201_1000",
+        "geo": "eu",
+        "marketing_gating": "sweet_spot",
+        "trigger": "job_post",
+        "finding_pattern": "unknown",
+        "recipient_role": "cmo_vp_marketing",
+        "ask_track": "job_application",
+        "opener_type": "their_words",
+        "email_variant": "v4_two_images",
+        "subject_style": "how_ai_sees_x",
+        "send_slot": "sun_thu_morning_local",
+        "contact_verified": "no",
+        "buying_journey": "committee",
+        "seo_need": "high"
+      },
+      "source": "scout",
+      "track": "seo_job",
+      "job": {
+        "title": "Content Engineer",
+        "url": "https://aikidosecurity.recruitee.com/o/content-engineer",
+        "linkedin_url": "https://be.linkedin.com/jobs/view/content-engineer-at-aikido-security-4492552913",
+        "posted": "2026-11-27",
+        "board_published": "2026-11-20",
+        "location": "Remote (Recruitee 'Remote job'; locations listed Ghent BE, Chicago US, London UK; LinkedIn lists Belgium)",
+        "open_checked": "2026-11-28T14:48:20+00:00",
+        "open_check_note": "jobs.py check-open on the LinkedIn URL returned 'unknown (login wall)' at 2026-11-28T14:47:45Z; on the company's Recruitee post it returned 'open' at 14:48:20Z. LinkedIn guest page also shows the post accepting applications (36 applicants).",
+        "seniority": "mid / mid-senior IC ('experienced Content Engineer'; Recruitee experience_code mid_level; LinkedIn 'Mid-Senior level'); full-time permanent",
+        "reports_to": "not stated in JD (couldn't verify; likely the content/SEO lead inside marketing under co-founder CMO Felix Garriau, inferred)"
+      },
+      "priority": 1
     }
   ],
   "rules": {

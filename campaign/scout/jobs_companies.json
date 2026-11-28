@@ -15497,7 +15497,8 @@
   },
   "why": "Contact-center AI startup ($270M+, a16z/Greylock/Sequoia); Growth Marketer role is 70-80% SEO/AEO",
   "classified_at": "2026-11-28",
-  "offered": "2026-11-28"
+  "offered": "2026-11-28",
+  "recon_note": "same role as companies/cresta (not proposed 11-26: Salesforce acquisition)"
  },
  "name:gr0": {
   "name": "Gr0",
@@ -19971,7 +19972,8 @@
   "last_seen": "2026-11-28",
   "offered": "2026-11-28",
   "why": "Paris agentic-AI company selling to enterprises; Digital Manager role owns website, SEO and GEO",
-  "classified_at": "2026-11-28"
+  "classified_at": "2026-11-28",
+  "recon_note": "recorded, not proposed: Digital Manager is a generalist role, not mostly SEO; queued for weekly scout (companies/h-company)"
  },
  "aikido-security": {
   "name": "Aikido Security",
@@ -19992,7 +19994,13 @@
   "last_seen": "2026-11-28",
   "offered": "2026-11-28",
   "why": "Developer-first security startup ($85M); Content Engineer role is programmatic SEO / AI search",
-  "classified_at": "2026-11-28"
+  "classified_at": "2026-11-28",
+  "proposed": "2026-11-28",
+  "open_check": {
+   "state": "open",
+   "checked": "2026-11-28T14:48:20+00:00",
+   "note": "Recruitee board aikidosecurity.recruitee.com/o/content-engineer"
+  }
  },
  "thgingenuity": {
   "name": "THG Ingenuity",
@@ -20064,7 +20072,8 @@
   "last_seen": "2026-11-28",
   "offered": "2026-11-28",
   "why": "Berlin design-platform startup (creators, prosumer); Senior PM Organic Growth is a full SEO/AI-discovery role, Berlin hybrid",
-  "classified_at": "2026-11-28"
+  "classified_at": "2026-11-28",
+  "recon_note": "recorded, not proposed: prosumer design tool, not B2B (companies/kittl)"
  },
  "policy-expert": {
   "name": "Policy Expert",
