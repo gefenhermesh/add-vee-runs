@@ -20440,5 +20440,43 @@
   "offered": "2026-11-28",
   "why": "Norwegian government cybersecurity centre",
   "classified_at": "2026-11-28"
+ },
+ "name:maintainx": {
+  "name": "MaintainX",
+  "company_url": null,
+  "posts": [
+   {
+    "title": "Associate GEO and SEO Specialist",
+    "posted": "2026-11-28",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7532435768498253825/",
+    "location": "Remote"
+   }
+  ],
+  "sources": [
+   "linkedin_posts"
+  ],
+  "class": "startup",
+  "why": "B2B maintenance and asset-management SaaS (late-stage VC)",
+  "classified_at": "2026-11-28",
+  "recon_note": "recorded, not proposed: associate-level role (junior for the jobs route); queued for the weekly scout as a general audit prospect"
+ },
+ "name:bookaway": {
+  "name": "Bookaway",
+  "company_url": null,
+  "posts": [
+   {
+    "title": "SEO Specialist, Mid-Level",
+    "posted": "2026-11-27",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7532159009227796480/",
+    "location": "Georgia"
+   }
+  ],
+  "sources": [
+   "linkedin_posts"
+  ],
+  "class": "startup",
+  "why": "consumer travel-booking platform (B2C)",
+  "classified_at": "2026-11-28",
+  "recon_note": "recorded, not proposed: consumer travel booking (jobs route is B2B tech only)"
  }
 }

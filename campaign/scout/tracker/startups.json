@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-28T19:22:15+00:00",
+ "updated_at": "2026-11-28T19:43:40+00:00",
  "hold_until": null,
  "rows": [
   {
@@ -121,7 +121,7 @@
    "location": "Remote (Ashby: United Kingdom posting, Next Play lists LATAM incl. Brazil, Mexico, Colombia, Argentina, Chile, Peru, plus Europe, Canada, UAE, South Africa); separate US-remote posting",
    "posted": "2026-11-24",
    "group": "running",
-   "stage": "Audit running (released)",
+   "stage": "Audit running (running)",
    "queue_position": null,
    "next": "Audit in progress",
    "owner": "campaign",
@@ -427,6 +427,8 @@
   "pennylane": "French accounting fintech unicorn (>500 staff); role is website conversion, not SEO",
   "boringtax": "DACH AI tax/accounting startup; first marketer, growth generalist role in German, little SEO",
   "cello": "Referral-marketing SaaS ($10M); Head of Growth, generalist, little SEO",
+  "maintainx": "recorded, not proposed: associate-level role (junior for the jobs route); queued for the weekly scout as a general audit prospect",
+  "bookaway": "recorded, not proposed: consumer travel booking (jobs route is B2B tech only)",
   "gc": "In the add-vee pipeline",
   "kraken": "In the add-vee pipeline",
   "payward": "In the add-vee pipeline",
