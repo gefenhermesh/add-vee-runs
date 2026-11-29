@@ -1,36 +1,57 @@
-# Manager handoff (2026-11-28)
+# Manager handoff (2026-11-29)
 
-Written by manager session `session_01FkmvpLcuCN59ctDmE7xHax` (2026-11-22 to 2026-11-28), as a backup note. Sponsor decision 2026-11-29: keep this one manager session; it auto-compacts when its context fills (no weekly new session). This note is for a replacement only if the manager breaks. Everything durable is in files; this is the short version of what's true now. Read it once at setup, after `MANAGER_TICK.md`.
+Kept by the manager session `session_01FkmvpLcuCN59ctDmE7xHax`. The sponsor decided on 2026-11-29 to keep this one manager session; it compacts on its own when its context fills. This note is a backup, used only if that session breaks. Everything durable is in files. Read this once, after `MANAGER_TICK.md`.
 
 ## State right now
-- **Campaign running.** Weekly usage limit reset 2026-11-28 05:00 UTC. `settings.one_at_a_time` true; `max_waiting_gates` 2 (tick.py won't start a new Loop A while 2 companies wait at Gate 1-2).
-- **Running audit:** Kraken (`session_01FkmvpNMeUwTAideq4AKXwo`), Gate 1-2 approved 2026-11-28, status `released`. Its outreach aims at "Head of Organic Growth, Kraken Pro" (remote LATAM), not the specialist role.
-- **Approved, waiting its turn:** Cosuno (`session_01FkmvpPQAK56JPnyLgZfjjT`, `approved_waiting`): tick.py releases it when Kraken is done.
-- **Queue** (one ranking, `queue_rank`, by how likely the company is to hire the sponsor remotely): YipitData, Telnyx, Chainguard, Colossyan, Cognition (gate approved earlier), DealHub, Amenitiz, Payhawk (gate approved earlier), Pump.co. Shown on the Startups tab of the apply tracker.
-- **Proposed, not released:** Onomondo (Copenhagen hybrid; manager suggested not releasing).
-- **Scheduled sends** (`state.json` → `send_queue`, each with a one-shot `send_later` reminder into the manager session; reminders are bound to the manager session; a replacement manager must recreate them, see Setup):
-  - Bay follow-up: Sun 29 Nov 09:00 Israel (trig_01UBWy155XregUmFD4VQWEcA)
-  - Upwind follow-up: Mon 30 Nov 09:00 ET (trig_012eysTZ1t61gh7uLCukSsLf), to joel.minnick@upwind.io
-  - Vega follow-up: Mon 30 Nov 10:30 ET (trig_01Ey6nmJQirTSeEDGnQAxokw)
-  - Help Scout email 1: Tue 1 Dec 09:00 ET (trig_016WWgfQdDiGsQE2SThpgBnb), to andrea@helpscout.com (Hunter verified)
-  - GC AI email 1: Tue 1 Dec 09:00 PT (trig_01R3u6xRej4s7PLXNPz6GsaJ), to julien@getgc.ai (Hunter verified)
-- **Sent and tracked:** Vega, Bay, Upwind, Gambit, glow.io, Paddle (sent 2026-11-27). Follow-ups due: Gambit Mon 30 Nov, glow.io Tue 1 Dec, Paddle Thu 3 Dec (daily block starts strategists).
-- **Email-1 drafts waiting for a verified address:** Synthesia, Reducto, Cognism (verify with Hunter, see below).
+- **Waiting at Gate 1-2:** the sponsor's approval is needed in chat for both companies below. With 2 companies waiting at Gate 1-2, tick.py starts no new audit.
+  - **YipitData:** `session_01FkmvpNfLLvLRC51Mdn3HoQ`. Scope & Prompts: https://claude.ai/artifact/6KzKFgPtrF3NKNovSyFWQ7
+  - **Telnyx:** `session_01FkmvpPeNLfgR7fMYUFr2wr`. Scope & Prompts: https://claude.ai/artifact/M6u6Cvn3H2H9F2sxyJbi18. Open question: keep IoT + inference in scope? The manager recommended approving as is.
+- **Next in line,** by `queue_rank` (the order is editable on the Outreach Board's Next runs tab):
+  1. Chainguard
+  2. Colossyan
+  3. Cognition (Gate approved earlier)
+  4. DealHub
+  5. Amenitiz
+  6. Payhawk (Gate approved earlier)
+  7. Pump.co
+  8. Then the unranked scout picks: Buildots, Daylight Security, Pliant.
+- **Proposed, not released:** 13 scout picks and 2 job openings (Aikido, Onomondo), plus Geomiq (London hybrid; the manager suggested not releasing it). Each company's work-fit facts are in `campaign/scout/work_fit.json` and on the Next runs tab.
+- **Scheduled sends** (`state.json` → `send_queue`; each one-shot reminder is bound to the manager session):
+  - Upwind follow-up: Mon 30 Nov 09:00 ET (trig_012eysTZ1t61gh7uLCukSsLf), to joel.minnick@upwind.io, draft r3972642650547094863.
+  - Vega follow-up: Mon 30 Nov 10:30 ET (trig_01Ey6nmJQirTSeEDGnQAxokw).
+  - Help Scout email 1: Tue 1 Dec 09:00 ET (trig_016WWgfQdDiGsQE2SThpgBnb), draft r6512290521638598276.
+  - GC AI email 1: Tue 1 Dec 09:00 PT (trig_01R3u6xRej4s7PLXNPz6GsaJ), draft r2653118018569881792.
+- **Email 1 drafted, no send time yet (the sponsor picks it):**
+  - Kraken: r-6805008488516778808, to darius.tabatabai@kraken.com (Hunter verified).
+  - Cosuno: r-273821113632376049, to rena.smidt@cosuno.de (Hunter verified).
+- **Email 1 drafted, address not verified yet:** Synthesia, Reducto, Cognism.
+- **Sent and tracked:**
+  - Email 1 only: Gambit, glow.io, Paddle (27 Nov).
+  - Follow-up 1 also sent: Vega, Bay (29 Nov), Upwind.
+- **Follow-ups due:**
+  - Gambit: Mon 30 Nov.
+  - glow.io: Tue 1 Dec.
+  - Paddle: Thu 3 Dec.
+  - Each strategist builds its company's Conversation Scorecard first (followup-strategist.md).
+- **Usage:** the weekly limit is at its warning level until Sat 5 Dec 05:00 UTC. The weekly scout was skipped on 29 Nov for that reason.
+
+## What changed this week (all merged on add-vee master, 29 Nov)
+- **#37:** email rules, including "Conversations at the core" (company-session.md 3d). The system sentence reads "...something prompt tracking can't: run realistic buyer conversations with AI, follow-ups included...", and at least one finding proves it.
+- **#39:** the Conversation Scorecard is Loop B step 12b in every run. The flow is claims → reviewer scorecard mode → page. Emails quote only CONFIRMED SC- claims.
+- **#40:** collection is ChatGPT only, with each question asked twice and both runs pooled into one sample. There is no agreement measure (the sponsor's decision).
+- **#41:** outreach uses the scorecard:
+  - email 1's conversation bullet comes from SC- claims, with the scorecard crop or the Diagnosis tiles as the image;
+  - follow-ups lead with the scorecard, and build it for older threads.
+- **Manager's draft gate** (MANAGER_TICK, draft step): the live check, then the pitch check (the 3d sentence plus a conversation finding).
+- **Next runs tab** on the Outreach Board: the sponsor reorders, holds or releases companies. The tab writes db doc `control/queue`, and `queue_control.py` applies it each tick (step 2b).
+- **Work fit is a required part of scout recon** (RECON_BRIEF 9b, scout_version 6): employee and consultant chances for a Latin America-based sponsor.
 
 ## Tools and accounts
-- Gmail = gefen@etico.cr. DKIM is the 2048-bit key `google2048` (Cloudflare DNS); delete the old `google._domainkey` record after ~2026-12-04.
-- Hunter API key is a network secret for api.hunter.io (header X-API-KEY). Free plan: use only `/v2/email-verifier` (0.5 credit each), never search.
-- Oxylabs collects Google AI Mode; Bright Data for ChatGPT and the job searches.
-
-## Rules the sponsor set this week (all also in the files named)
-- **Scheduled sending is allowed** for drafts he has seen (MANAGER_TICK → Scheduled sending). Never change or doubt an address from the Gmail connector's `toRecipients` (it drops dots).
-- **Follow-up close** (add-vee `docs/campaign/followup-strategist.md`, master): the humble, uniform last paragraph; never say he will apply.
-- **Email 1** (company-session.md 3c on that branch): keep the audit's strongest findings, told through the person in plain words; one readable image (the Action Plan's Diagnosis tiles); no collage in email 1.
-- **Not a yes-man:** give your own judgment; when you change direction because of something he said, say so.
-- **Job lists:** skip content writer/copywriter roles. Tracker reasons: "Need authorization" (code us_only), "Not remote".
-- Daily block at the first tick after 09:00 US Eastern; post the day's job list in full; refresh the Outreach Board and the Startups tab.
-- 2026-11-29: add-vee #37 (email rules, conversations at the core), #39 (Conversation Scorecard, Loop B 12b) and #40 (ChatGPT only, each question asked twice, pooled) merged by the sponsor. #41 (outreach with the scorecard) merged.
+- **Gmail:** gefen@etico.cr. DKIM uses the 2048-bit key `google2048`. Delete the old `google._domainkey` record after about 2026-12-04.
+- **Hunter:** network secret for api.hunter.io, sent in the `X-API-KEY` header. Free plan: use only `/v2/email-verifier`.
+- **Never** change an address based on the Gmail connector's `toRecipients`, because it drops dots.
 
 ## Links
-- Outreach Board https://claude.ai/artifact/VzeiARzUDia7WhcjG16STK (republish from `campaign/board/outreach_board.html` with `url`)
-- Apply tracker + Startups tab https://claude.ai/artifact/7idQXkKrxYLBpAkVBSdFhj
+- Outreach Board (follow-ups + Next runs tab): https://claude.ai/artifact/VzeiARzUDia7WhcjG16STK
+- Apply tracker + Startups tab: https://claude.ai/artifact/7idQXkKrxYLBpAkVBSdFhj
+- Outreach strategy reasoning: `campaign/briefs/2026-11-29-manager-response.md`; pitch map: `campaign/pitch.md` 2.4b
