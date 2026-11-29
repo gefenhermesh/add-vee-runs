@@ -1,0 +1,374 @@
+{
+  "scout_version": 6,
+  "company": "Geomiq",
+  "domain": "geomiq.com",
+  "slug": "geomiq",
+  "scouted": "2026-11-29",
+  "b2b": true,
+  "track": "seo_job",
+  "job": {
+    "title": "Head of Growth – SEO & AI Search",
+    "url": "https://careers.geomiq.com/jobs/8810139-head-of-growth-seo-ai-search",
+    "linkedin_url": "https://uk.linkedin.com/jobs/view/head-of-growth-%E2%80%93-seo-ai-search-at-geomiq-4495392444",
+    "posted": "2026-11-28",
+    "board_published": "2026-11-28",
+    "location": "London (Hackney, E2), UK; hybrid, 2–3 days a week in the office (Teamtailor 'Remote status: Hybrid')",
+    "open_checked": "2026-11-29T14:46:39+00:00",
+    "open_check_note": "jobs.py check-open on the LinkedIn URL returned 'unknown (login wall)' at 2026-11-29T14:46:32Z; on the company's own Teamtailor post (careers.geomiq.com) it returned 'open' at 14:46:39Z. Teamtailor JSON-LD datePosted 2026-11-28T11:08:43Z. LinkedIn guest JD shows 'Be among the first 25 applicants', 16 hours old.",
+    "seniority": "senior, hands-on head-of role ('a senior, hands-on role ... You'll set the direction, do the work'); full-time; nice-to-have: building/leading a small marketing team or managing freelancers and agencies",
+    "reports_to": "not named in JD: 'Report monthly to the leadership team'. At a ~70-person company with no marketing leader found, most likely the founder-CEO Sam Al-Mukhtar (inferred)"
+  },
+  "source_of_lead": "Daily SEO-jobs route, LinkedIn UK post 2026-11-28; confirmed on Geomiq's own Teamtailor board careers.geomiq.com (published 2026-11-28)",
+  "reason": "London AI-powered B2B manufacturing marketplace (CNC, sheet metal, injection moulding, 3D printing; Series A $8.5M, 2022; ~70 people) hiring a senior Head of Growth to own organic search, GEO/AI answers, digital PR and paid search. Contested category (Protolabs/Hubs, Xometry, Fractory, Get It Made) where rivals own the commercial SERPs; no SEO or marketing leader found, so this hire would own search from scratch.",
+  "gating_rating": "seo_job_opening",
+  "gating_note": "Hiring the role itself. No existing SEO team or marketing leader found in public sources (about page names only the Founder & CEO; WebSearch found no marketing/growth staff; couldn't verify the People tab). The JD reads as first owner of search: 'lead how B2B buyers find Geomiq', report monthly to the leadership team, nice-to-have 'building or leading a small marketing team, or managing freelancers and agencies'. Role is London hybrid 2–3 days in office, which limits fit for a Latin America-based applicant.",
+  "marketing_leadership": {
+    "status": "couldn't verify",
+    "who": [
+      {
+        "name": "Sam Al-Mukhtar",
+        "role": "Founder & CEO (mechanical engineer)",
+        "kind": "direct (geomiq.com/about-us, accessed 2026-11-29)"
+      }
+    ],
+    "evidence": [
+      "geomiq.com/about-us 2026-11-29: names only 'Sam Al-Mukhtar, Founder & CEO'; '70-person team'; Series A $8.5m (2022), AXA Venture Partners and Fuel Ventures",
+      "WebSearch 2026-11-29 'Geomiq marketing director / head of marketing / CMO': no marketing leader found; CB Insights lists 3 executives, only the CEO visible (unverified); theorg lists Rhys Black, Head of Operations (unverified)",
+      "Teamtailor board 2026-11-29: the Head of Growth is the only Marketing-department opening (others: sales, account management, tech lead, product, AI automation, finance)"
+    ]
+  },
+  "seo_team": {
+    "status": "not found (couldn't verify)",
+    "evidence": [
+      "No SEO/content staff named on geomiq.com or in WebSearch results 2026-11-29",
+      "JD asks the hire to run technical SEO 'with our developers' and content 'with our engineers', i.e. no search team mentioned (direct)"
+    ]
+  },
+  "situation": {
+    "estimate": "Founded 2017 in London by mechanical engineer Sam Al-Mukhtar; seed ~£2.9M (Apr 2021) and $8.5M Series A (Jul 2022, AXA Venture Partners, Fuel Ventures); no newer round found. About page says 70 people and first international offices in Europe, Asia and India (2025); JD names quality teams in India, China and Portugal. Now repositioning as an 'AI-powered' MaaS marketplace (open AI Automation Engineer, Commercial Engineer AI Automation, Senior PM Marketplace AI roles) and hiring sales and account managers: a push for more quote requests, with search and AI answers named as the channel to win.",
+    "kind": "inferred",
+    "confidence": "medium"
+  },
+  "trigger": {
+    "type": "job_post",
+    "detail": "Head of Growth – SEO & AI Search posted on Teamtailor and LinkedIn UK 2026-11-28",
+    "date": "2026-11-28",
+    "source": "https://careers.geomiq.com/jobs/8810139-head-of-growth-seo-ai-search"
+  },
+  "fit_evidence": [
+    {
+      "claim": "JD is SEO/GEO work: own organic strategy for commercial searches, high-intent landing pages, technical SEO, AI-assistant visibility (GEO), digital PR/links, reviews, plus Google/Microsoft Ads",
+      "kind": "direct",
+      "url": "https://careers.geomiq.com/jobs/8810139-head-of-growth-seo-ai-search",
+      "date": "2026-11-28"
+    },
+    {
+      "claim": "B2B considered purchase: customers are design engineers, mechanical engineers and procurement teams; JD calls it 'a B2B business with a considered purchase'; buying_journey committee",
+      "kind": "direct",
+      "url": "https://careers.geomiq.com/jobs/8810139-head-of-growth-seo-ai-search",
+      "date": "2026-11-28"
+    },
+    {
+      "claim": "Series A $8.5M (2022), AXA Venture Partners and Fuel Ventures; 70-person team; founded 2017",
+      "kind": "direct",
+      "url": "https://geomiq.com/about-us/",
+      "date": "accessed 2026-11-29"
+    },
+    {
+      "claim": "Hubs (Protolabs Network) runs ~105 UK city landing pages (e.g. /cnc-machining/united-kingdom/london/) and dominates 'online CNC machining service UK instant quote'",
+      "kind": "direct",
+      "url": "https://www.hubs.com/cnc-machining/united-kingdom/",
+      "date": "accessed 2026-11-29 (sitemap + WebSearch)"
+    },
+    {
+      "claim": "Site on Next.js + Prismic headless CMS (Prismic named in JD)",
+      "kind": "direct",
+      "url": "https://geomiq.com/",
+      "date": "accessed 2026-11-29"
+    }
+  ],
+  "site_and_content": {
+    "blog": "95 posts under /blog/, sampled dates 2024-11-06 to 2026-08-27 (20 sampled); median 1,741 words; sitemap has no lastmod (blog_sample.py 2026-11-29)",
+    "landing_pages": "service pages per process (/cnc-machining/, /sheet-metal/, /injection-moulding/, 3D printing techs, die casting, extrusions, laser/waterjet), materials and finishes pages, design guides, /guides/, /knowledgebase/, customer case studies (Brompton, Saint-Gobain, Small Robot Company). 209 URLs in sitemap.",
+    "comparison_pages": "none seen in homepage navigation; no 'vs' or alternatives pages found",
+    "cms": "Next.js front end, Prismic headless CMS (prismic.io/geomiqstaging assets; JD names Prismic); JD names HubSpot, GA4, Search Console, Bing Webmaster Tools, Ahrefs/Semrush"
+  },
+  "blog_signal": {
+    "impression": "partly planned",
+    "reading": [
+      "developed blog: 95 posts under /blog/ (sampled 2024-11 to 2026-08)",
+      "internal linking looks weak: 1.4 in-body links to other posts on average, 45% of sampled posts link to none",
+      "56% of posts in the 6 main topics (cnc, machining, metal, 3d, sheet)",
+      "no blog taxonomy pages in the sitemap",
+      "5 hub-like posts (precision sheet metal, CNC in aerospace, tolerances guide, 5-axis, medical)",
+      "no lastmod in sitemap; latest sampled post 2026-08-27"
+    ],
+    "tool": "blog_sample.py geomiq.com, 2026-11-29"
+  },
+  "jobs": {
+    "board": "https://careers.geomiq.com (Teamtailor), 9 open roles 2026-11-29",
+    "marketing_roles": [
+      "Head of Growth – SEO & AI Search (2026-11-28) — the only Marketing-department role"
+    ],
+    "other_roles": [
+      "Sales Account Manager",
+      "Senior Account Manager (High Growth B2B)",
+      "Sr Sales Manager",
+      "Tech Lead",
+      "Senior Product Manager (Marketplace AI)",
+      "AI Automation Engineer",
+      "Commercial Engineer (AI Automation)",
+      "Finance Manager"
+    ]
+  },
+  "seo_need": {
+    "rating": "high",
+    "buyer_research": "Engineers and procurement teams search for 'CNC machining service', 'injection moulding quote', 'sheet metal fabrication UK' and upload CAD for instant quotes; roundups ('best online CNC machining services in the UK') and AI assistants are used to shortlist suppliers. Self-serve quoting plus account management for repeat B2B buyers. The JD itself says organic and AI-referred quote requests are the target.",
+    "competitors": [
+      {
+        "name": "Protolabs / Hubs (Protolabs Network)",
+        "seo_investment": "very high: Hubs en sitemap ~3,200 URLs incl. ~218 knowledge-base articles and ~105 UK city landing pages; Protolabs en-gb service and location pages rank for CNC and injection moulding UK queries",
+        "evidence_url": "https://www.hubs.com/cnc-machining/united-kingdom/london/"
+      },
+      {
+        "name": "Fractory",
+        "seo_investment": "high: 267 posts in its post sitemap, last modified 2026-11-25; ranks for UK CNC instant-quote queries",
+        "evidence_url": "https://fractory.com/post-sitemap.xml"
+      },
+      {
+        "name": "Get It Made",
+        "seo_investment": "medium: London competitor ranking for 'CNC machining services UK' and injection moulding quote queries (post sitemap not found)",
+        "evidence_url": "https://get-it-made.co.uk/"
+      },
+      {
+        "name": "Quickparts",
+        "seo_investment": "medium: publishes the 'Best online CNC machining services in the UK' roundup and UK moulding pages",
+        "evidence_url": "https://quickparts.com/gb/best-online-cnc-machining-services-uk"
+      },
+      {
+        "name": "Xometry (UK/EU)",
+        "seo_investment": "high (inferred from memory; not checked this run, sitemap index only)",
+        "evidence_url": "https://www.xometry.co.uk/sitemap.xml"
+      }
+    ],
+    "serp_checks": [
+      {
+        "query": "online CNC machining service UK instant quote (WebSearch, not Google)",
+        "top_results": [
+          "hubs.com/cnc-machining/united-kingdom (and 7 Hubs UK city pages)",
+          "protolabs.com/en-gb CNC UK",
+          "quickparts.com/gb best online CNC machining services UK (Geomiq listed inside)",
+          "fractory.com CNC machining",
+          "get-it-made.co.uk"
+        ],
+        "date": "2026-11-29"
+      },
+      {
+        "query": "injection moulding service UK online quote prototype (WebSearch, not Google)",
+        "top_results": [
+          "protolabs.com/en-gb injection moulding (many pages)",
+          "get-it-made.co.uk injection moulding",
+          "quickparts.com/gb injection moulding",
+          "geomiq.com/injection-moulding (lower, after ~11 Protolabs/Quickparts/Get It Made results)"
+        ],
+        "date": "2026-11-29"
+      }
+    ],
+    "cost_of_absence": "Hubs/Protolabs and Fractory take the commercial UK queries that bring quote requests (Hubs alone has ~105 UK city pages); Geomiq appears only inside a competitor's roundup or low on the list. With paid search as the fallback, every quote request costs ad money, and AI assistants recommending a manufacturing partner will name the rivals that own the content and the third-party mentions. The JD names this gap itself ('win competitive search', 'win AI answers').",
+    "why_not_yet": "never_prioritized (inferred): a founder/engineering-led marketplace with a decent content base (95 posts, design guides) but no one owning search; this is the first dedicated search/growth hire found.",
+    "evidence": [
+      "Teamtailor JD 2026-11-28 (direct)",
+      "blog_sample 2026-11-29 (direct)",
+      "Hubs and Fractory sitemaps 2026-11-29 (direct)",
+      "WebSearch results 2026-11-29 (direct, search engine not Google)"
+    ]
+  },
+  "moment_read": {
+    "stage": "hiring_seo",
+    "why_now": "Geomiq just posted its first visible search owner, a Head of Growth to win commercial searches and AI answers for quote requests, while Hubs/Protolabs and Fractory hold the UK SERPs. The person who takes this role starts from a 95-post blog with weak internal linking and no comparison content.",
+    "signals": [
+      {
+        "signal": "Head of Growth – SEO & AI Search role: own organic, GEO, digital PR and paid search, measured on quote requests and CAC",
+        "source": "https://careers.geomiq.com/jobs/8810139-head-of-growth-seo-ai-search",
+        "date": "2026-11-28"
+      },
+      {
+        "signal": "Competitive gap: Hubs runs ~105 UK city pages and ~218 knowledge-base articles; Fractory 267 posts updated to 2026-11-25; both rank above Geomiq for UK CNC/moulding quote queries",
+        "source": "https://www.hubs.com/en/sitemap.xml",
+        "date": "accessed 2026-11-29"
+      },
+      {
+        "signal": "AI repositioning: 'AI-powered B2B MaaS platform', open Senior PM Marketplace AI and two AI automation roles",
+        "source": "https://careers.geomiq.com/",
+        "date": "accessed 2026-11-29"
+      },
+      {
+        "signal": "Blog internal linking weak: 1.4 links/post, 45% of sampled posts link to none",
+        "source": "blog_sample.py geomiq.com",
+        "date": "2026-11-29"
+      }
+    ],
+    "help_kind": "a senior SEO/GEO lead to own search (the role); an AI-search visibility audit of Geomiq vs Hubs/Protolabs/Fractory and a blog audit as the 'how I'd start' piece",
+    "confidence": "high"
+  },
+  "work_fit": {
+    "hq": "London, UK (45 Vyner Street, Hackney, E2 9DQ)",
+    "offices": [
+      "London (HQ)",
+      "quality teams in India, China and Portugal (JD)",
+      "first international offices in Europe, Asia and India, 2025 (about page)"
+    ],
+    "remote_policy": "This role: 'London (Hackney, E2) · Hybrid, 2–3 days a week in the office'; Teamtailor 'Remote status: Hybrid'",
+    "open_roles_remote": "0 of 9 confirmed remote; the Head of Growth is London hybrid (other roles not read individually)",
+    "marketing_team": "unknown; no marketing staff found; this is the only Marketing-department opening",
+    "contractor_signals": "JD nice-to-have: 'Experience building or leading a small marketing team, or managing freelancers and agencies' (suggests outside help may be used); no named agency found",
+    "employee_rating": "low",
+    "consultant_rating": "medium",
+    "one_line": "London office-hybrid role (2–3 days in Hackney), not workable from Latin America as an employee; a small team with no visible SEO owner and a JD open to freelancers/agencies makes a consultant or audit engagement plausible.",
+    "sources": [
+      "https://careers.geomiq.com/jobs/8810139-head-of-growth-seo-ai-search",
+      "https://careers.geomiq.com/",
+      "https://geomiq.com/about-us/"
+    ],
+    "checked": "2026-11-29"
+  },
+  "reply_odds": {
+    "rating": "medium",
+    "why": "High need, a fresh senior search role and a reachable founder-CEO at ~70 people; but the role is London hybrid 2–3 days a week (the sponsor is in the Americas), the funding is from 2022 with no newer round found (can pay a UK senior salary, but budget for outside help is unknown), and the JD wants B2B manufacturing/marketplace wins on commercial keywords with proof. Best route: the audit as a consultant/engagement offer, or an application if relocation/remote is negotiable."
+  },
+  "brightdata_requests": 0,
+  "features": {
+    "industry": "industrial_marketplace",
+    "stage": "series_a",
+    "situation": "scaling",
+    "size_band": "51_200",
+    "geo": "eu",
+    "marketing_gating": "sweet_spot",
+    "trigger": "job_post",
+    "finding_pattern": "unknown",
+    "recipient_role": "ceo",
+    "ask_track": "job_application",
+    "opener_type": "their_words",
+    "email_variant": "v4_two_images",
+    "subject_style": "how_ai_sees_x",
+    "send_slot": "sun_thu_morning_local",
+    "contact_verified": "no",
+    "buying_journey": "committee",
+    "seo_need": "high",
+    "remote_hiring": "office",
+    "moment": "hiring_seo"
+  },
+  "remote_hiring_evidence": "Head of Growth is London hybrid, 2–3 days in office (Teamtailor and LinkedIn JD 2026-11-28). No remote roles seen on the board.",
+  "contacts": [
+    {
+      "name": "Sam Al-Mukhtar",
+      "role": "Founder & CEO (likely the person the role reports to; JD says 'report monthly to the leadership team')",
+      "email": null,
+      "email_verified": false,
+      "source": "https://geomiq.com/about-us/ (accessed 2026-11-29)",
+      "recipient_rank": 1
+    }
+  ],
+  "outreach_angle": {
+    "hook": "Their own words: 'Make Geomiq the business AI assistants recommend when engineers and buyers ask them for a manufacturing partner' and 'win competitive search'. Show how AI answers and UK commercial searches (e.g. online CNC machining / injection moulding quotes) name Hubs/Protolabs and Fractory before Geomiq, plus a blog audit of the 95 posts, as 'how I'd start in the role'.",
+    "source": "https://careers.geomiq.com/jobs/8810139-head-of-growth-seo-ai-search",
+    "date": "2026-11-28"
+  },
+  "sources": [
+    {
+      "url": "https://careers.geomiq.com/jobs/8810139-head-of-growth-seo-ai-search",
+      "date": "2026-11-28",
+      "kind": "direct",
+      "result": "Full JD (Teamtailor, JSON-LD datePosted 2026-11-28T11:08Z); Department Marketing, London, Hybrid; check-open 'open' 2026-11-29T14:46:39Z"
+    },
+    {
+      "url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4495392444",
+      "date": "2026-11-28",
+      "kind": "direct",
+      "result": "Guest JD, same text; 16 hours old, first 25 applicants; seniority 'Not Applicable'; industry Industrial Machinery Manufacturing"
+    },
+    {
+      "url": "https://uk.linkedin.com/jobs/view/head-of-growth-%E2%80%93-seo-ai-search-at-geomiq-4495392444",
+      "date": "2026-11-28",
+      "kind": "direct",
+      "result": "check-open: unknown (login wall) 2026-11-29T14:46:32Z"
+    },
+    {
+      "url": "https://careers.geomiq.com/",
+      "date": "accessed 2026-11-29",
+      "kind": "direct",
+      "result": "Teamtailor board, 9 open roles; Head of Growth the only marketing role"
+    },
+    {
+      "url": "https://geomiq.com/about-us/",
+      "date": "accessed 2026-11-29",
+      "kind": "direct",
+      "result": "Sam Al-Mukhtar Founder & CEO; founded 2017; Series A $8.5m 2022; AXA Venture Partners, Fuel Ventures; 70-person team; international offices 2025"
+    },
+    {
+      "url": "https://geomiq.com/sitemap.xml (blog_sample.py)",
+      "date": "2026-11-29",
+      "kind": "direct",
+      "result": "209 URLs; 95 blog posts; partly planned, weak internal linking"
+    },
+    {
+      "url": "https://www.hubs.com/en/sitemap.xml",
+      "date": "accessed 2026-11-29",
+      "kind": "direct",
+      "result": "~3,194 URLs, ~218 knowledge-base, ~105 united-kingdom URLs"
+    },
+    {
+      "url": "https://fractory.com/post-sitemap.xml",
+      "date": "accessed 2026-11-29",
+      "kind": "direct",
+      "result": "267 posts, last lastmod 2026-11-25"
+    },
+    {
+      "url": "https://quickparts.com/gb/best-online-cnc-machining-services-uk",
+      "date": "accessed 2026-11-29",
+      "kind": "direct",
+      "result": "WebSearch result: UK roundup that lists Geomiq"
+    },
+    {
+      "url": "https://www.cbinsights.com/company/geomiq/people",
+      "date": "accessed 2026-11-29",
+      "kind": "unverified",
+      "result": "WebSearch summary: Sam Al-Mukhtar Founder & CEO; 3 executives, others hidden"
+    },
+    {
+      "url": "https://startupintros.com/news/geomiq-series-a-2022-07",
+      "date": "2022-07",
+      "kind": "unverified",
+      "result": "WebSearch summary: Series A ~$8M-8.5M July 2022; seed ~$4M / £2.9M April 2021"
+    },
+    {
+      "url": "https://builtin.com/company/geomiq/teams",
+      "date": "accessed 2026-11-29",
+      "kind": "unverified",
+      "result": "WebSearch summary: London, 58 total employees, founded 2017"
+    },
+    {
+      "url": "https://theorg.com/org/geomiq/org-chart/rhys-black",
+      "date": "accessed 2026-11-29",
+      "kind": "unverified",
+      "result": "WebSearch summary: Rhys Black, Head of Operations since Feb 2024"
+    }
+  ],
+  "sources_tried_failed": [
+    "jobs.py check-open on the LinkedIn URL: unknown (login wall); jobs.py doesn't know Teamtailor, so company_board null (the Teamtailor post itself read as open)",
+    "geomiq.com/careers: 404 (careers live at careers.geomiq.com)",
+    "Ashby (geomiq), Greenhouse (geomiq), Workable (geomiq), Lever (geomiq): 404",
+    "get-it-made.co.uk/post-sitemap.xml: 404",
+    "WebSearch 'Geomiq alternatives / vs Geomiq': only GeoIQ (unrelated) results; no comparison pages aimed at Geomiq found",
+    "WebSearch for Geomiq marketing/growth/SEO staff: nothing found"
+  ],
+  "linkedin_checks_for_sponsor": [
+    "Logged-in People tab: any marketing/growth staff at Geomiq, and whether a CMO/COO sits between the role and the CEO"
+  ],
+  "open_questions": [
+    "Who exactly does the Head of Growth report to (CEO Sam Al-Mukhtar, or another of the 3 executives)?",
+    "Would Geomiq consider a remote or contractor arrangement? The post is London hybrid 2–3 days a week.",
+    "Any funding after the 2022 Series A? None found."
+  ],
+  "proposed": "2026-11-29"
+}
