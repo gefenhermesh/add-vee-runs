@@ -2218,13 +2218,6 @@
  ],
  "send_queue": [
   {
-   "slug": "bay",
-   "kind": "followup",
-   "send_at": "2026-11-29T07:00:00Z",
-   "local": "Sun 29 Nov 09:00 Israel",
-   "trigger_id": "trig_01UBWy155XregUmFD4VQWEcA"
-  },
-  {
    "slug": "upwind",
    "kind": "followup",
    "send_at": "2026-11-30T14:00:00Z",

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T04:32:02+00:00",
+ "updated_at": "2026-11-29T07:00:36+00:00",
  "rows": [
   {
    "company": "Bay",
@@ -12,8 +12,8 @@
    "max_followups": 2,
    "last_touch": "2026-11-22",
    "next_due": "2026-11-26",
-   "state": "scheduled_send",
-   "action": "Follow-up drafted; sends Sun 29 Nov 09:00 Israel unless a reply comes in",
+   "state": "you_send",
+   "action": "Follow-up V is drafted in Gmail: review and send",
    "draft_id": "r-6226320085471266686"
   },
   {
@@ -139,9 +139,9 @@
     "label": "Running",
     "position": null,
     "track": "job",
-    "role": "Organic Growth Manager (SEO & AI Search)",
-    "location": "Berlin (Kreuzberg office) or fully remote",
-    "job_url": "https://jobs.ashbyhq.com/cosuno/f8a6a8d8-30a7-4450-b55b-70f98bbef552",
+    "role": "Organic Growth & Content Manager (m/f/d)",
+    "location": "Berlin or remote",
+    "job_url": "https://jobs.ashbyhq.com/cosuno/cef58f9d-3b4c-49b4-a343-83c17adee058",
     "fit": null,
     "why": "Berlin construction-tendering platform (Series B, ~$23M ARR est.) hires its first organic owner to 'make Cosuno impossible to overlook ... from Google and AI assistants', timed with a website relaunch whose SEO migration the hire owns.\u2026",
     "stage": null
