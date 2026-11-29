@@ -1,0 +1,97 @@
+{
+  "company": "Kraken",
+  "parent": "Payward, Inc.",
+  "target_role": {
+    "title": "Head of Organic Growth, Kraken Pro",
+    "url": "https://jobs.ashbyhq.com/kraken.com/feb54ac3-0bff-44bf-a6a2-b56f6db1fc83",
+    "posted": "2026-10-15",
+    "ashby_department_team": "Marketing / Growth",
+    "ashby_location": "United States (remote); a twin posting bc3f3540-2764-497a-86ba-ed8078ad9b2f has the same title, same publish minute",
+    "reporting_line_stated": false,
+    "reporting_line_evidence": "Full posting text read via Ashby's public posting API (api.ashbyhq.com/posting-api/job-board/kraken.com, fetched 2026-11-28): no 'reports to' line. It says only 'Report what matters. Build clear dashboards and insights that show leadership what's driving growth'. Searched all 97 live Kraken postings for reporting language; none of the Kraken Pro / Marketing-Growth postings name a manager."
+  },
+  "confidence": "low-to-moderate on the reporting line (not stated anywhere public); high that both named people hold the titles given as of Sept 2026 / May 2026",
+  "recipient": {
+    "name": "Darius Tabatabai",
+    "title": "Head of Kraken Pro",
+    "why_this_person": "The most recently confirmed leader of the Kraken Pro business. No public source names a growth or marketing head specific to Kraken Pro, so the person who owns the Pro product line is the most likely recipient of the posting's 'show leadership what's driving growth' reporting, either as direct manager or as the business owner the role serves. He is quoted as Head of Kraken Pro in three 2026 launches (May, June, September), so the title is current. This is a ranked best guess, not a confirmed reporting line.",
+    "evidence": [
+      {"url": "https://www.businesswire.com/news/home/20260914058583/en/Kraken-Clients-Can-Now-Earn-Onchain-Yield-on-xStocks", "quote_or_fact": "\"said Darius Tabatabai, Head of Kraken Pro.\" (xStocks vaults release; media contact press@kraken.com)", "date": "2026-09-14"},
+      {"url": "https://blog.kraken.com/product/kraken-derivatives/announcing-cftc-regulated-us-perps", "quote_or_fact": "\"said Darius Tabatabai, Head of Kraken Pro\" (CFTC-regulated US perps launch)", "date": "2026-06-15"},
+      {"url": "https://www.theblock.co/news/markets/2026-05-06-kraken-launches-regulated-crypto-spot-margin-trading-us-bitnomial-deal-400247", "quote_or_fact": "\"Kraken Pro Head Darius Tabatabai said in a statement.\" (US spot margin launch)", "date": "2026-05-06"},
+      {"url": "https://cryptoslate.com/people/darius-tabatabai/", "quote_or_fact": "Profile (via search snippet): co-founder of Vertex Protocol; previously Credit Suisse global head of precious metal trading. Background is trading/derivatives, not marketing.", "date": "undated"}
+    ],
+    "email_candidate": "darius@kraken.com",
+    "email_pattern": "{first}@kraken.com",
+    "email_pattern_evidence": [
+      {"url": "https://mailmo.io/email-patterns/email-address-format-of-kraken-digital-asset-exchange", "fact": "Third-party estimate: {first} 98%, {f}{last} 0.9%, {first}.{last} 0.8%. No real addresses shown."},
+      {"url": "https://prospeo.io/c/kraken-email-format", "fact": "Third-party estimate: {first} 72.7%, {first}.{last} 19.1%, {f}.{last} 4.5%, {f}{last} 2.7%. Placeholder examples only."},
+      {"url": "https://leadiq.com/c/kraken-digital-asset-exchange/5a1d892d240000240062ac85", "fact": "Conflicting third-party estimate (from search snippet, page not opened): FirstL@kraken.com 66%, First.Last 17%, First 11%, FLast 6%."}
+    ],
+    "email_alternates_to_test": ["darius.tabatabai@kraken.com", "dariust@kraken.com"],
+    "email_verified": false,
+    "linkedin_check": {
+      "method": "Web search snippets only (no profile opened): 'Darius Tabatabai linkedin Kraken Head of Pro'. Bright Data Web Unlocker (zone content_crawler) Google/Bing SERP attempts failed (empty or rate-limited responses).",
+      "result": "No LinkedIn snippet surfaced for him. Title confirmed from Kraken/BusinessWire/The Block instead."
+    }
+  },
+  "alternates": [
+    {
+      "rank": 1,
+      "name": "Mayur Gupta",
+      "title": "Chief Growth & Marketing Officer, Kraken (Payward)",
+      "why_this_person": "Head of Kraken's whole marketing and growth org. The posting sits in Ashby's Marketing department, Growth team, so the role is in his organisation whoever the direct manager is. Former CMO title (appointed April 2022), now Chief Growth & Marketing Officer. He has said publicly that more than 80% of Kraken's growth is organic, which is exactly this role's remit. This is the 'CMO alternate' the campaign rules ask for. If the sponsor prefers the top of the marketing org over the Pro business owner, swap him in as recipient.",
+      "evidence": [
+        {"url": "https://consensus2026.coindesk.com/agenda/speaker/-mayur-gupta", "quote_or_fact": "Consensus 2026 speaker bio: \"Chief Growth & Marketing Officer\", Kraken; \"Since joining Kraken in 2022\"", "date": "2026"},
+        {"url": "https://incrypted.com/en/krakens-chief-growth-officer-depth-interview/", "quote_or_fact": "Interview names him Kraken's \"Chief Growth & Marketing Officer\"; says the org has \"No silos\" across marketing, product, design and engineering", "date": "2026-05-19"},
+        {"url": "https://www.growthtalent.org/insights/mayur-gupta-on-why-80-of-kraken-s-growth-is-still-organic", "quote_or_fact": "Article title (search result, page not opened): Mayur Gupta on why 80% of Kraken's growth is still organic", "date": "2026-04 (per search summary)"},
+        {"url": "https://www.kraken.com/press/releases/kraken-appoints-mayur-gupta-as-cmo", "quote_or_fact": "Kraken appointed Mayur Gupta as CMO", "date": "2022-04-18"}
+      ],
+      "email_candidate": "mayur@kraken.com",
+      "email_pattern": "{first}@kraken.com",
+      "email_pattern_evidence": ["Same third-party sources as recipient; a targeted search for \"mayur@kraken.com\" found no public occurrence."],
+      "email_verified": false,
+      "linkedin_check": {
+        "method": "Web search result titles/snippets only; profile not opened",
+        "result": "Result title 'Mayur Gupta - Chief Growth & Marketing Officer @ Kraken, Payward' (linkedin.com/in/mayurgupta77). Snippet relayed by the search tool: 'Chief Growth & Marketing Officer Kraken Aug 2024 - Present' and 'Head of Product, AI Growth Engine Kraken May 2026 - Present'. Not independently read; treat as unverified."
+      }
+    },
+    {
+      "rank": 2,
+      "name": "Matthew Howells-Barby",
+      "title": "Chief Growth Officer, Breakout Prop (Kraken group), per his own X bio; formerly VP Growth, Kraken (from 2023)",
+      "why_this_person": "Kraken's former VP Growth and an SEO/organic-growth specialist (co-founded Traffic Think Tank, ex-HubSpot VP Marketing). His X bio now reads CGO of Breakout Prop, '@krakenfx group'. Kraken Prop launched inside Kraken Pro in 2026 and is hired for by the same Marketing/Growth team. That makes him a plausible stakeholder or adjacent leader, but probably not this role's manager. Lower ranked because his current remit appears to be Breakout/Prop, not Kraken Pro organic.",
+      "evidence": [
+        {"url": "https://x.com/matthewbarby", "quote_or_fact": "X bio (fetched via Bright Data): \"CGO @breakoutprop (@krakenfx group) / founded & sold Traffic Think Tank to @semrush / ex @HubSpot\"", "date": "read 2026-11-28"},
+        {"url": "https://blog.hubspot.com/marketing/author/matthew-howells-barby", "quote_or_fact": "\"Matthew Howells-Barby is VP of growth at Kraken, a top crypto exchange\" (author bio; may be stale)", "date": "undated"},
+        {"url": "https://coinlaunch.space/influencers/matthewbarby/", "quote_or_fact": "\"joining Kraken as VP of Growth in 2023\"; \"As of February 26, 2025, Barby is VP of Growth at Kraken\"", "date": "2025-02-26"},
+        {"url": "https://jobs.ashbyhq.com/kraken.com/c9af6dfa-b61f-4092-bf5e-ba40b0d502cf", "quote_or_fact": "Affiliate Growth Lead, Prop Trading - Kraken Pro (US), Marketing/Growth team: \"Kraken Prop, launched in 2026 inside Kraken Pro\"", "date": "2026-11-27"}
+      ],
+      "email_candidate": "matthew@kraken.com (high collision risk for a common first name; he may use a Breakout domain instead)",
+      "email_pattern": "{first}@kraken.com",
+      "email_pattern_evidence": ["Same third-party sources as recipient."],
+      "email_verified": false,
+      "linkedin_check": {
+        "method": "Web search snippets only; profile not opened",
+        "result": "A public LinkedIn post snippet shows him as 'VP Growth @ Kraken' (2023-era post). No current-title snippet found."
+      }
+    }
+  ],
+  "verified": [
+    {"fact": "Head of Organic Growth, Kraken Pro is in Ashby department 'Marketing', team 'Growth', published 2026-10-15T12:56Z, remote, location United States; the posting names no manager.", "source": "https://api.ashbyhq.com/posting-api/job-board/kraken.com (public posting API, read 2026-11-28)"},
+    {"fact": "Darius Tabatabai is quoted as Head of Kraken Pro on 2026-05-06, 2026-06-15 and 2026-09-14.", "source": "https://www.theblock.co/news/markets/2026-05-06-kraken-launches-regulated-crypto-spot-margin-trading-us-bitnomial-deal-400247 ; https://blog.kraken.com/product/kraken-derivatives/announcing-cftc-regulated-us-perps ; https://www.businesswire.com/news/home/20260914058583/en/Kraken-Clients-Can-Now-Earn-Onchain-Yield-on-xStocks"},
+    {"fact": "Mayur Gupta's title in 2026 is Chief Growth & Marketing Officer at Kraken (since 2022 at Kraken).", "source": "https://consensus2026.coindesk.com/agenda/speaker/-mayur-gupta ; https://incrypted.com/en/krakens-chief-growth-officer-depth-interview/"},
+    {"fact": "Matthew Howells-Barby's X bio describes him as CGO of Breakout Prop, part of the Kraken group.", "source": "https://x.com/matthewbarby"},
+    {"fact": "Kraken has a separate central 'Head of SEO & AEO' (unnamed), to whom the Marketing Operations Specialist, SEO/AEO reports. That is a peer function, not this role's manager.", "source": "https://api.ashbyhq.com/posting-api/job-board/kraken.com (posting aa7356bf-95da-4554-bcb1-346663b2e836, published 2026-11-24)"},
+    {"fact": "Shannon Kurtas (former VP product / head of exchanges and the Pro service) left Kraken in Sept 2025. A June 2026 Finance Magnates piece reuses an older quote from her, so she is not a candidate.", "source": "https://coinstats.app/en/news/cafb5bfc3f9d5e0737d54b4d9a18207d7aee4c6a6fceb6ce0e4fcc38095f192c_Crypto-Exchange-Kraken-Sees-Handful-of-Senior-Execs-Depart-Source/ (2025-09-17); https://www.financemagnates.com/executives/moves/kraken-puts-a-cfd-veteran-in-charge-a-signal-of-its-european-direction/ (2026-06-17)"},
+    {"fact": "Kraken's public role addresses: press@kraken.com (press releases) and bugbounty@kraken.com (security.txt). Both are role mailboxes; neither reveals the personal-address pattern.", "source": "https://www.businesswire.com/news/home/20260914058583/en/Kraken-Clients-Can-Now-Earn-Onchain-Yield-on-xStocks ; https://www.kraken.com/.well-known/security.txt"}
+  ],
+  "not_verified": [
+    "Who the Head of Organic Growth, Kraken Pro actually reports to. No posting, press item or snippet states it. Possibilities: Darius Tabatabai (Pro business head), an unnamed Kraken Pro growth/marketing lead inside Mayur Gupta's org, or Mayur Gupta directly.",
+    "Whether a named VP/Head of Growth for Kraken Pro exists. Searches for VP Growth / Head of Growth / Head of Pro Marketing at Kraken surfaced only job postings (Global Head of Growth - Consumer; Head of Growth, Margin Trading; Head of Product Marketing and Growth - Kraken Pro, now closed), no named incumbent.",
+    "The personal email pattern. No real @kraken.com personal address was found in public sources (GitHub org access is blocked in this session; searches for commit trailers, PGP keys and exact addresses found nothing). The pattern {first}@kraken.com rests only on aggregator estimates (Mailmo, Prospeo), and LeadIQ conflicts with them (FirstL). Verify with Hunter before use.",
+    "Mayur Gupta's LinkedIn snippet line 'Head of Product, AI Growth Engine Kraken May 2026 - Present' came from a search-tool summary, not read directly.",
+    "Whether Darius Tabatabai, who joined via the Vertex Protocol team, uses a kraken.com mailbox."
+  ],
+  "notes": "Public sources only. No LinkedIn profile was opened and nobody was contacted. Bright Data's only active zone is content_crawler (Web Unlocker). Using it against Google/Bing SERPs returned empty or 'query recently failed' responses, so LinkedIn checks relied on WebSearch snippets. Suggested approach: email Darius Tabatabai, the Kraken Pro business owner, with Mayur Gupta as the escalation or alternate, since he leads the Marketing/Growth org the role sits in. If Hunter shows a different Kraken pattern (e.g. FirstL), rebuild the candidates from that. 'darius' is uncommon enough that a first-name mailbox is plausible; 'matthew' is not."
+}

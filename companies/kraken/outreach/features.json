@@ -1,0 +1,17 @@
+{
+ "industry": "crypto exchange / fintech",
+ "stage": "late-stage private (IPO no earlier than Q2 2027)",
+ "situation": "category_leader",
+ "size_band": "1000+",
+ "geo": "US (global company; audit US market)",
+ "marketing_gating": "marketing org with Chief Growth & Marketing Officer; hiring Head of Organic Growth (Kraken Pro) and SEO/AEO specialist",
+ "trigger": "seo_job_post",
+ "finding_pattern": "losing_to_named_competitors",
+ "need": "Clean up what AI says",
+ "recipient_role": "Head of Kraken Pro (business owner of the role's product)",
+ "ask_track": "job_application",
+ "opener_type": "job_post",
+ "email_variant": "v7_need_feedback",
+ "subject_style": "role + what AI tells the role's audience",
+ "contact_verified": false
+}

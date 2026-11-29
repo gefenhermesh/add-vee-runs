@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-28T19:43:40+00:00",
+ "updated_at": "2026-11-29T03:31:32+00:00",
  "hold_until": null,
  "rows": [
   {
@@ -125,7 +125,12 @@
    "queue_position": null,
    "next": "Audit in progress",
    "owner": "campaign",
-   "links": {},
+   "links": {
+    "report": "https://claude.ai/artifact/HBuS49pLLfvTstrMbt8Gg7",
+    "action_plan": "https://claude.ai/artifact/XsKyhheBwzuV4aURecsri4",
+    "scope": "https://claude.ai/artifact/4nGf4STZrRMrykZL4VfB6f",
+    "story": "https://claude.ai/artifact/HQbGH2yV1Ndx2GRQrpvk6K"
+   },
    "apply_note": "Apply after email 1 goes out",
    "reason": "Kraken (Payward), one of the oldest and largest crypto exchanges (10M+ clients), is hiring a remote SEO/AEO operations specialist into its Consumer SEO & AEO team, open to LATAM and Europe. The sponsor wants to apply and asked for the audit first, as how he'd start."
   },

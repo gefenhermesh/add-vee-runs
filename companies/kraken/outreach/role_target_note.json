@@ -1,0 +1,45 @@
+{
+ "ts": "2026-11-28T05:08:29Z",
+ "source": "campaign manager message (session_01FkmvpLcuCN59ctDmE7xHax)",
+ "target_role": "Head of Organic Growth, Kraken Pro",
+ "target_role_url": "https://cl.linkedin.com/jobs/view/head-of-organic-growth-kraken-pro-at-kraken-4479125444",
+ "to_verify": [
+  "open on jobs.ashbyhq.com/kraken.com",
+  "location terms (listed remote, Latin America)",
+  "who it reports to = recipient"
+ ],
+ "context_role": "Marketing Operations Specialist, SEO/AEO (https://jobs.ashbyhq.com/kraken.com/fe8ccd40-5fcb-4bd1-bc40-3d145d35121c, posted 2026-11-24)",
+ "verified_2026-11-28": {
+  "source": "https://api.ashbyhq.com/posting-api/job-board/kraken.com (Kraken's own Ashby board, 97 open jobs)",
+  "open": true,
+  "title": "Head of Organic Growth, Kraken Pro",
+  "department": "Marketing / Growth",
+  "postings": [
+   {
+    "location": "United States",
+    "remote": true,
+    "url": "https://jobs.ashbyhq.com/kraken.com/feb54ac3-0bff-44bf-a6a2-b56f6db1fc83",
+    "published": "2026-10-15",
+    "salary": "$110.4K-$220.8K USD"
+   },
+   {
+    "location": "United Kingdom",
+    "remote": true,
+    "url": "https://jobs.ashbyhq.com/kraken.com/bc3f3540-2764-497a-86ba-ed8078ad9b2f",
+    "published": "2026-10-15"
+   }
+  ],
+  "location_note": "Ashby lists it remote for the United States and the United Kingdom; the LinkedIn listing the manager found says remote Latin America (cl.linkedin.com). No Latin America posting on Ashby.",
+  "reports_to": "not stated in the posting; to find from public sources",
+  "role_focus": "own organic acquisition for Kraken Pro across SEO, content, social, community, referrals, partnerships; 'our organic engine isn't pulling its weight'; high AI competency",
+  "specialist_role": {
+   "title": "Marketing Operations Specialist, SEO/AEO",
+   "postings": [
+    "https://jobs.ashbyhq.com/kraken.com/aa7356bf-95da-4554-bcb1-346663b2e836 (US)",
+    "https://jobs.ashbyhq.com/kraken.com/fe8ccd40-5fcb-4bd1-bc40-3d145d35121c (UK)"
+   ],
+   "published": "2026-11-24",
+   "department": "Marketing / Marketing"
+  }
+ }
+}

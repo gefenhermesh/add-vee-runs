@@ -1,0 +1,76 @@
+{
+ "company": "Kraken",
+ "slug": "kraken",
+ "track": "seo_job",
+ "job": {
+  "title": "Head of Organic Growth, Kraken Pro",
+  "url": "https://jobs.ashbyhq.com/kraken.com/feb54ac3-0bff-44bf-a6a2-b56f6db1fc83",
+  "also_posted": "https://jobs.ashbyhq.com/kraken.com/bc3f3540-2764-497a-86ba-ed8078ad9b2f (UK)",
+  "published": "2026-10-15",
+  "location": "Remote, United States and United Kingdom on Kraken's Ashby board (the LinkedIn listing says Latin America)",
+  "salary": "$110.4K-$220.8K",
+  "context_role": "Marketing Operations Specialist, SEO/AEO (https://jobs.ashbyhq.com/kraken.com/aa7356bf-95da-4554-bcb1-346663b2e836 US, fe8ccd40-... UK; posted 2026-11-24)",
+  "source": "Kraken's Ashby posting API, read 2026-11-28; manager message retargeted from the specialist role"
+ },
+ "situation": "category_leader",
+ "finding_pattern": "losing_to_named_competitors (company-wide); for Kraken Pro specifically: present but described with outdated facts",
+ "need": "Clean up what AI says",
+ "need_note": "For the reader of this role (Kraken Pro growth), AI already names Kraken for traders (C-034); the gap is what it tells them: stale Pro fees (C-261), no US perps on Google AI Mode (C-232), staked balances not counted toward tiers (C-242). The company-wide crack (institutional custody C-031, stocks C-037) is kept for follow-ups.",
+ "angle": "AI already sends traders to Kraken Pro; what it tells them once they arrive is outdated, and several of the wrong facts sit on Kraken's own pages.",
+ "lead_claims": [
+  {
+   "claim_id": "C-034",
+   "figure": "55 of 64 blind low-fee trading answers name Kraken (85.9%)"
+  },
+  {
+   "claim_id": "C-261",
+   "figure": "old Pro fees (0.16%/0.26% and 0.25%/0.40%) in 13 answers; current Tier 1 is 0.40%/0.80%"
+  },
+  {
+   "claim_id": "C-232",
+   "figure": "Google AI Mode #115: 'US residents cannot trade cryptocurrency perpetual futures on Kraken', repeating kraken.com/features/futures/bitcoin (live-checked 2026-11-29, still says fixed-term futures only)"
+  },
+  {
+   "claim_id": "C-242",
+   "figure": "both platforms say staked balances don't count toward fee tiers; they have since Jul 9, 2026"
+  }
+ ],
+ "blog_figures": {
+  "source": "blog_ia_audit.json (blog-IA review round 3, patch applied), blog_cluster_completeness via build_visibility_action_plan_data.blog_layer, link_graph.json (--resolve-redirects)",
+  "posts": 1181,
+  "company_topic_maturity": 27,
+  "orphaned_in_cluster": 872,
+  "active_trading_core_completeness_pct": 43,
+  "active_trading_is_highest_of_13": true,
+  "overlap_groups": 65
+ },
+ "opener": {
+  "text": "I saw you're hiring a Head of Organic Growth for Kraken Pro, and wanted to show you how I'd start.",
+  "source_url": "https://jobs.ashbyhq.com/kraken.com/feb54ac3-0bff-44bf-a6a2-b56f6db1fc83"
+ },
+ "recipient": {
+  "name": "Darius Tabatabai",
+  "title": "Head of Kraken Pro",
+  "email_candidate": "darius@kraken.com",
+  "email_verified": false,
+  "why": "Owns Kraken Pro, the business this role grows; the email leads with Pro trader findings. The posting doesn't name the manager.",
+  "alternate": "Mayur Gupta, Chief Growth & Marketing Officer (runs the Marketing/Growth org the role sits in); mayur@kraken.com, unverified"
+ },
+ "image": {
+  "file": "outreach/diagnosis.jpg",
+  "what": "Action Plan #diagnosisTiles at a 600 px viewport, 2x, light (company-session.md 3c)",
+  "placement": "after 'Where I'd start', introduced by 'Here's how the research reads it:'",
+  "followup_images": [
+   "outreach/collage.jpg",
+   "outreach/findings.jpg",
+   "outreach/plan.jpg"
+  ]
+ },
+ "links": {
+  "visibility_report": "https://claude.ai/artifact/HBuS49pLLfvTstrMbt8Gg7",
+  "action_plan": "https://claude.ai/artifact/XsKyhheBwzuV4aURecsri4",
+  "scope": "https://claude.ai/artifact/4nGf4STZrRMrykZL4VfB6f",
+  "story": "https://claude.ai/artifact/HQbGH2yV1Ndx2GRQrpvk6K"
+ },
+ "rationale": "This is the Head of Organic Growth role for Kraken Pro, so the email speaks to what that person would fix first: AI already names Kraken for traders in nearly nine of ten low-fee answers, but tells them outdated Pro fees, and Google's AI Mode denies US perps while citing Kraken's own futures page (checked live). The blog line ties it to the role: trading is the blog's most complete topic, yet most posts don't link to anything on their topic. The bigger company-wide cracks (institutional custody at 22%, stocks at 30%) are left for the follow-up and the full report, so email 1 stays about Pro. The email is about 230 words, above the ~150 target, because the fixed sponsor paragraph and close take about 100; the Upwind reference is about 200. Never says the sponsor will apply (3c). Verify the recipient's address with Hunter: the {first}@kraken.com pattern is from email-finder sites only, and the reporting line isn't public."
+}

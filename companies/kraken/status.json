@@ -1,6 +1,6 @@
 {
-  "stage": "loop_c",
-  "ts": "2026-11-29T00:27:26Z",
-  "note": "Loop B approved; report narrative in review; content-crawler running",
+  "stage": "done",
+  "ts": "2026-11-29T03:29:01Z",
+  "note": "Audit complete (report, action plan, content plan, blog IA audit); outreach drafted in outreach/ (seo_job, Head of Organic Growth, Kraken Pro; recipient Darius Tabatabai, unverified)",
   "branch": "campaign/kraken"
 }
