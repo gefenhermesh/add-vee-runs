@@ -1,6 +1,6 @@
 {
-  "stage": "loop_b",
-  "ts": "2026-11-28T23:04:16Z",
-  "note": "Stage 3-4 done (ChatGPT 494 turns US, AI Mode 469/494); analyst running",
+  "stage": "loop_c",
+  "ts": "2026-11-29T00:27:26Z",
+  "note": "Loop B approved; report narrative in review; content-crawler running",
   "branch": "campaign/kraken"
 }
