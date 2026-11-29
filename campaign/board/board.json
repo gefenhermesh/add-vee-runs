@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T03:55:48+00:00",
+ "updated_at": "2026-11-29T04:00:57+00:00",
  "rows": [
   {
    "company": "Bay",
@@ -284,7 +284,12 @@
     "role": null,
     "location": null,
     "job_url": null,
-    "fit": null,
+    "fit": {
+     "employee_rating": "low",
+     "consultant_rating": "medium",
+     "one_line": "Tel Aviv HQ with hybrid offices in London, Toronto and several US cities; all open roles are location-bound (marketing hire in Tel Aviv); no sign of outside marketing help.",
+     "checked": "2026-11-29"
+    },
     "why": "Fresh $130M round (2026-09-14, $297M total), CMO in place and a content team, but no SEO person found and SEO appears only as 'an advantage' in growth-role JDs. Heavy research/benchmark content push (Intelligence Lab) with no comparison\u2026",
     "stage": null
    },
@@ -298,7 +303,12 @@
     "role": null,
     "location": null,
     "job_url": null,
-    "fit": null,
+    "fit": {
+     "employee_rating": "low",
+     "consultant_rating": "high",
+     "one_line": "NYC/Tel Aviv MDR company with about 21 US-remote roles of 34 (none open to LATAM); its brand & marketing program role manages agency and vendor partnerships.",
+     "checked": "2026-11-29"
+    },
     "why": "Fresh $80M Series B (10 Nov 2026, Goldman Sachs Alternatives) with a VP Marketing in seat since Dec 2025 and no SEO team found; SEO/AEO sits with one growth role plus an agency. Risk: their content craft is already strong (~220 long\u2026",
     "stage": null
    },
@@ -312,7 +322,12 @@
     "role": null,
     "location": null,
     "job_url": null,
-    "fit": null,
+    "fit": {
+     "employee_rating": "low",
+     "consultant_rating": "medium",
+     "one_line": "Berlin fintech with London/NY/Paris offices; remote roles are mainly EU/UK, and website/technical SEO is owned in-house in Berlin; no agency signals.",
+     "checked": "2026-11-29"
+    },
     "why": "Fresh $80M Series C (4 Nov 2026) + US push, VP Marketing in place, no SEO team found; competitors (Spendesk, Payhawk, Pleo, Moss) invest heavily in comparison content and Spendesk runs a 'vs Pliant' page that misstates Pliant's product.\u2026",
     "stage": null
    }
@@ -356,7 +371,12 @@
     "role": null,
     "location": null,
     "job_url": null,
-    "fit": null,
+    "fit": {
+     "employee_rating": "low",
+     "consultant_rating": "low",
+     "one_line": "NYC startup with all 9 open roles on-site in NYC, including its marketing hire; no remote roles and no sign of outside marketing help.",
+     "checked": "2026-11-29"
+    },
     "why": "NYC AI-SRE startup (Series A, $20M, Jun 2025) preparing a 'company launch' after pivoting from AWS cost savings; Head of Growth in place, no SEO team, and the growth team already writes GEO-style listicles. But Antimetal is absent from\u2026",
     "stage": null
    },
@@ -370,7 +390,12 @@
     "role": null,
     "location": null,
     "job_url": null,
-    "fit": null,
+    "fit": {
+     "employee_rating": "low",
+     "consultant_rating": "medium",
+     "one_line": "About 30 people split between a NYC HQ and Tel Aviv development center; no public careers page or remote roles found, and no outside-marketing signals.",
+     "checked": "2026-11-29"
+    },
     "why": "Fresh $40M Series A (Oct 29, 2026) and a new category story ('AI-native frontline performance enablement'), a Director of Marketing in Israel, no SEO person found. eduMe's comparison page (updated Nov 4, 2026) tells buyers Bites' AI is\u2026",
     "stage": null
    },
@@ -384,7 +409,12 @@
     "role": null,
     "location": null,
     "job_url": null,
-    "fit": null,
+    "fit": {
+     "employee_rating": "low",
+     "consultant_rating": "medium",
+     "one_line": "Charlotte, NC home-painting startup (YC, about 50 people) hiring its first Head of Marketing on-site in Charlotte; no remote roles or confirmed outside marketing help.",
+     "checked": "2026-11-29"
+    },
     "why": "Considered home purchase (several quotes, high ticket, in-home trust) in a contested local SERP: Craftwork wins the Charlotte map pack (5.0, 442 reviews) but is absent from organic top results for every category/cost query checked, its\u2026",
     "stage": null
    },
@@ -398,7 +428,12 @@
     "role": null,
     "location": null,
     "job_url": null,
-    "fit": null,
+    "fit": {
+     "employee_rating": "low",
+     "consultant_rating": "medium",
+     "one_line": "NYC/Tel Aviv company that cut about 60 roles in July 2026; only 2 open roles, both in NYC, and no sign of marketing contractors.",
+     "checked": "2026-11-29"
+    },
     "why": "Series B legal-tech AI (Inc. 5000, Deloitte Fast 500 today) mid-repositioning from 'plaintiff case-finding' to 'Legal Exposure Management' for law firms + insurers; new VP Marketing since Jul 2026, and its Content & SEO manager left Feb\u2026",
     "stage": null
    },
@@ -412,7 +447,12 @@
     "role": null,
     "location": null,
     "job_url": null,
-    "fit": null,
+    "fit": {
+     "employee_rating": "low",
+     "consultant_rating": "medium",
+     "one_line": "Tel Aviv company with 70 people across Israel and the US that just raised $33M and plans to expand sales and marketing; careers page not reachable and no outside-help signals found.",
+     "checked": "2026-11-29"
+    },
     "why": "Zerto founders' new company, out of stealth 10 Nov 2026 with a $33M seed, new category language (Application Revival, CAIRS) and a 9-day-old site. Has a senior VP Marketing (ex-Zerto) plus a PMM head; no SEO person found. Comparison\u2026",
     "stage": null
    },
@@ -426,7 +466,12 @@
     "role": null,
     "location": null,
     "job_url": null,
-    "fit": null,
+    "fit": {
+     "employee_rating": "low",
+     "consultant_rating": "low",
+     "one_line": "NYC fund-admin startup ($27M Series A, Mar 2026) with all 10 open roles on-site in NYC; no marketing hires or outside-help signals.",
+     "checked": "2026-11-29"
+    },
     "why": "No marketing leader (exception): a fast-growing Series A ($1B to $50B AUA, first GTM team forming) that Carta's 'best fund administration software' comparison page (Jun 2026) now describes to fund CFOs in Carta's own words. Hanover Park\u2026",
     "stage": null
    },
@@ -440,7 +485,12 @@
     "role": null,
     "location": null,
     "job_url": null,
-    "fit": null,
+    "fit": {
+     "employee_rating": "medium",
+     "consultant_rating": "medium",
+     "one_line": "NYC-based but primarily remote across the US, Canada and Europe; 11 of 12 roles remote but limited to US/Canada; no marketing roles or agency signals.",
+     "checked": "2026-11-29"
+    },
     "why": "Fresh $75M Series B (5 Nov 2026) for a committee-bought AI underwriting platform; Director of Marketing in place, no SEO person found (sweet spot).\nThe category search space is crowded with vendor buyer's guides and third-party 'Kalepa\u2026",
     "stage": null
    },
@@ -454,7 +504,12 @@
     "role": null,
     "location": null,
     "job_url": null,
-    "fit": null,
+    "fit": {
+     "employee_rating": "medium",
+     "consultant_rating": "medium",
+     "one_line": "Chicago-based remote-first company with no open roles today; its 2026 marketing roles were remote but US-only with no visa sponsorship.",
+     "checked": "2026-11-29"
+    },
     "why": "Fresh $100M Series C (2026-11-05) plus a rebrand from 'Hyperscale Data Warehouse' to 'OcientAIQ agentic AI', with a VP Marketing, no SEO team (SEO/AEO is folded into an open demand gen role plus an agency), and Ocient absent from every\u2026",
     "stage": null
    },
@@ -468,7 +523,12 @@
     "role": null,
     "location": null,
     "job_url": null,
-    "fit": null,
+    "fit": {
+     "employee_rating": "medium",
+     "consultant_rating": "medium",
+     "one_line": "NYC hybrid company whose marketing hires are NYC-based, but which already hires international remote contractors (low-paid admin/ops on US-hours night shifts).",
+     "checked": "2026-11-29"
+    },
     "why": "Series B ($54M, Accel, Dec 2025) construction-permitting AI with a Head of Marketing (since ~May 2026) and no SEO person found; it built 210 local permit guides that stalled in Apr 2026. Competitors (Permit Place, Permitors, Permitech)\u2026",
     "stage": null
    },
@@ -482,7 +542,12 @@
     "role": null,
     "location": null,
     "job_url": null,
-    "fit": null,
+    "fit": {
+     "employee_rating": "low",
+     "consultant_rating": "medium",
+     "one_line": "About 12 people across Israel and the US after a $13M seed (Nov 2026); no open roles and no visible marketing team or outside-help signals.",
+     "checked": "2026-11-29"
+    },
     "why": "Fresh $13M Team8-led seed + public launch (Nov 11 2026) with a brand-new category line ('recursive self-improvement layer for AI agents'); named VP Marketing, no SEO person/team found.\nIts own llms.txt still describes the old 'trust\u2026",
     "stage": null
    },
@@ -496,7 +561,12 @@
     "role": null,
     "location": null,
     "job_url": null,
-    "fit": null,
+    "fit": {
+     "employee_rating": "low",
+     "consultant_rating": "high",
+     "one_line": "Tel Aviv HQ with about 21 US-remote roles out of 55 (none open to LATAM); its content-marketing JD explicitly works with external agencies and freelancers on SEO/AEO/GEO.",
+     "checked": "2026-11-29"
+    },
     "why": "Series C ($130M, Mar 2026) Kubernetes/AI-infra automation with a VP Marketing on the site and no SEO team; its open Senior Content Marketing Manager JD asks the hire to 'own SEO end to end' and build for AEO/GEO and track AI-answer\u2026",
     "stage": null
    },
@@ -510,7 +580,12 @@
     "role": null,
     "location": null,
     "job_url": null,
-    "fit": null,
+    "fit": {
+     "employee_rating": "low",
+     "consultant_rating": "high",
+     "one_line": "NYC HQ with 12 of 30 roles US-remote (none LATAM); already works with a communications agency and expects marketers to manage agencies, though no SEO agency is named.",
+     "checked": "2026-11-29"
+    },
     "why": "Fresh $120M Series B (3 Nov 2026) in the most contested category we've seen: at least 7 competitors publish 'vs Traversal' / 'Traversal alternatives' pages, and Traversal itself doesn't rank in the top 9 for 'Traversal alternatives'.\u2026",
     "stage": null
    },
@@ -524,7 +599,12 @@
     "role": null,
     "location": null,
     "job_url": null,
-    "fit": null,
+    "fit": {
+     "employee_rating": "low",
+     "consultant_rating": "medium",
+     "one_line": "Seattle-based remote-first company whose remote roles require US residence; new VP Marketing in Aug 2026; an SEO-agency mention could not be verified.",
+     "checked": "2026-11-29"
+    },
     "why": "Seattle Series A identity-verification company ($17M, Sep 2025) moving from 'digital identity verification' to 'identity assurance for humans and AI agents' (Know Your Agent). It hired a new VP Marketing on 27 Aug 2026 and has no SEO\u2026",
     "stage": null
    }

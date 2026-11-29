@@ -1,0 +1,270 @@
+{
+  "plurai": {
+    "hq": "unknown (sources conflict: Tel Aviv per Traded/Caplight; 488 Madison Ave, New York per CB Insights)",
+    "offices": "unknown",
+    "team_spread": "about 12 employees across Israel and the United States (CTech); plans to double headcount and grow US operations by end of 2026",
+    "remote_policy": "unknown; careers page lists no policy",
+    "open_roles_remote": "0 open roles listed; careers page has only a general 'Become a part of our team' form. No LATAM/Americas/anywhere roles.",
+    "marketing_team": "unknown; no marketing hire found (about 12 people, seed stage)",
+    "contractor_signals": "none found",
+    "employee_rating": "low",
+    "consultant_rating": "medium",
+    "one_line": "About 12 people across Israel and the US after a $13M seed (Nov 2026); no open roles and no visible marketing team or outside-help signals.",
+    "sources": [
+      "https://www.plurai.ai/careers",
+      "https://www.ynetnews.com/business/article/bkhfcabame",
+      "https://www.calcalistech.com/ctechnews/article/skzt6lmagl"
+    ],
+    "checked": "2026-11-29"
+  },
+  "buildots": {
+    "hq": "Tel Aviv, Israel",
+    "offices": "London (UK), Toronto (Canada), Austin TX, Chicago IL, Charlotte NC, Kiryat Tiv'on (field capture)",
+    "team_spread": "Tel Aviv R&D, product, finance and ops; US/Canada/UK sales, customer success and construction field teams",
+    "remote_policy": "hybrid: 'Mix time in the office and working from home'; one US AE role limited to 'US Eastern or Central time zones'",
+    "open_roles_remote": "About 25 roles listed, all tied to Tel Aviv, Toronto, London or US cities/'USA'; none explicitly remote-anywhere; none mention LATAM/Americas.",
+    "marketing_team": "unknown size; one open Performance Marketing Manager role in Tel Aviv",
+    "contractor_signals": "none found",
+    "employee_rating": "low",
+    "consultant_rating": "medium",
+    "one_line": "Tel Aviv HQ with hybrid offices in London, Toronto and several US cities; all open roles are location-bound (marketing hire in Tel Aviv); no sign of outside marketing help.",
+    "sources": [
+      "https://buildots.com/careers/"
+    ],
+    "checked": "2026-11-29"
+  },
+  "darrow": {
+    "hq": "unknown (sources conflict: New York per LinkedIn/Built In/TechCrunch; Tel Aviv per Calcalist)",
+    "offices": "New York City, Tel Aviv, Miami FL, Scottsdale AZ (careers page location filter)",
+    "team_spread": "Israel + New York; July 2026 restructure cut about 60 roles, about 40 of them in Israel (CTech figure reported by Artificial Lawyer, not confirmed by Darrow)",
+    "remote_policy": "not stated on careers page",
+    "open_roles_remote": "2 open roles, both New York City (Performance Marketing Manager, Paid Social & AI; Litigation Partnership Executive); no remote roles; no LATAM/Americas.",
+    "marketing_team": "unknown size; hiring a Performance Marketing Manager (Paid Social & AI) in NYC",
+    "contractor_signals": "none found",
+    "employee_rating": "low",
+    "consultant_rating": "medium",
+    "one_line": "NYC/Tel Aviv company that cut about 60 roles in July 2026; only 2 open roles, both in NYC, and no sign of marketing contractors.",
+    "sources": [
+      "https://www.darrow.ai/company/careers",
+      "https://artificiallawyer.com/2026/07/09/darrow-cuts-roles-as-part-of-strategic-restructure"
+    ],
+    "checked": "2026-11-29"
+  },
+  "scaleops": {
+    "hq": "Tel Aviv, Israel",
+    "offices": "Boston (US) named in roles; UK sales roles",
+    "team_spread": "Tel Aviv R&D, product, marketing and G&A; US go-to-market and some engineering remote in the US (Boston named); UK sales",
+    "remote_policy": "Tel Aviv roles are office-located; US roles posted as 'United States - Remote'",
+    "open_roles_remote": "55 open roles on Greenhouse; about 21 are 'United States - Remote'; 1 'ROW' (Head of Channels); none list LATAM/Americas/anywhere.",
+    "marketing_team": "hiring Senior Content Marketing Manager (Tel Aviv), Product Marketing Manager (Tel Aviv), Product Marketing Manager - US (Boston), Senior Marketing Designer (Tel Aviv), Head of Communications (Tel Aviv)",
+    "contractor_signals": "Senior Content Marketing Manager JD: 'Own SEO end to end, and build for AEO and GEO so ScaleOps surfaces inside AI answers' and 'Manage the WordPress blog end to end, plus external agencies and freelancers'; Head of Communications JD: 'Onboard and manage top-tier PR agencies and vendors in Israel and globally'",
+    "employee_rating": "low",
+    "consultant_rating": "high",
+    "one_line": "Tel Aviv HQ with about 21 US-remote roles out of 55 (none open to LATAM); its content-marketing JD explicitly works with external agencies and freelancers on SEO/AEO/GEO.",
+    "sources": [
+      "https://boards-api.greenhouse.io/v1/boards/scaleops/jobs?content=true"
+    ],
+    "checked": "2026-11-29"
+  },
+  "bites": {
+    "hq": "New York, US (per Ynet: New York headquarters; some profiles list Tel Aviv)",
+    "offices": "Tel Aviv (development center)",
+    "team_spread": "30 people across Tel Aviv development center and New York headquarters (Ynet, after $40M Series A)",
+    "remote_policy": "unknown",
+    "open_roles_remote": "unknown; no careers page found (mybites.io/careers returns 404, homepage has no jobs link)",
+    "marketing_team": "unknown",
+    "contractor_signals": "none found; Series A plans mention a partner/distributor network, not agencies",
+    "employee_rating": "low",
+    "consultant_rating": "medium",
+    "one_line": "About 30 people split between a NYC HQ and Tel Aviv development center; no public careers page or remote roles found, and no outside-marketing signals.",
+    "sources": [
+      "https://mybites.io/",
+      "https://www.ynetnews.com/business/article/rjvmee11afe"
+    ],
+    "checked": "2026-11-29"
+  },
+  "daylight-security": {
+    "hq": "New York, US and Tel Aviv, Israel (dual HQ per SecurityWeek)",
+    "offices": "Singapore",
+    "team_spread": "Tel Aviv engineering/product; US go-to-market spread remotely by region (Mid-Atlantic, NorCal, PNW, Southeast, Texas, etc.); UK remote sales; Singapore security engineer",
+    "remote_policy": "US sales/CS/marketing roles posted 'United States - Remote'; engineering in Tel Aviv",
+    "open_roles_remote": "34 open roles on Greenhouse; about 21 'United States - Remote', 2 'United Kingdom - Remote'; none list LATAM/Americas/anywhere.",
+    "marketing_team": "unknown size; hiring Senior Program Manager, Brand & Marketing (US remote)",
+    "contractor_signals": "Senior Program Manager, Brand & Marketing JD: 'Manage vendor and agency partnerships, including contracts, SOWs, purchase orders, and invoices'",
+    "employee_rating": "low",
+    "consultant_rating": "high",
+    "one_line": "NYC/Tel Aviv MDR company with about 21 US-remote roles of 34 (none open to LATAM); its brand & marketing program role manages agency and vendor partnerships.",
+    "sources": [
+      "https://boards-api.greenhouse.io/v1/boards/daylightsecurity/jobs?content=true",
+      "https://securityweek.com/daylight-lands-80-million-for-ai-powered-security-operations"
+    ],
+    "checked": "2026-11-29"
+  },
+  "dreeze": {
+    "hq": "Tel Aviv, Israel",
+    "offices": "United States (city unknown)",
+    "team_spread": "70 people across Israel and the United States (Ynet, Nov 2026)",
+    "remote_policy": "unknown",
+    "open_roles_remote": "unknown; dreeze.com/careers refused automated fetch (403); no job board found",
+    "marketing_team": "unknown; $33M seed (Nov 2026) earmarked partly for expanding sales and marketing",
+    "contractor_signals": "none found",
+    "employee_rating": "low",
+    "consultant_rating": "medium",
+    "one_line": "Tel Aviv company with 70 people across Israel and the US that just raised $33M and plans to expand sales and marketing; careers page not reachable and no outside-help signals found.",
+    "sources": [
+      "https://www.ynetnews.com/business/article/rjyho9grfe"
+    ],
+    "checked": "2026-11-29"
+  },
+  "traversal": {
+    "hq": "New York, US",
+    "offices": "none other named",
+    "team_spread": "NYC engineering, research, product and marketing; US field sales/solutions/adoption engineers remote by region (East, West, Central, South)",
+    "remote_policy": "most roles 'New York'; field GTM roles 'Remote' with US addresses",
+    "open_roles_remote": "30 open roles on Ashby; 12 'Remote' (US, including Field and Events Marketing Manager); none list LATAM/Americas/anywhere.",
+    "marketing_team": "hiring Content & Brand Communications Manager (NYC), Brand Designer (NYC), Senior Manager Product Marketing (NYC), Field and Events Marketing Manager (US remote)",
+    "contractor_signals": "Content & Brand Communications Manager JD: 'Partner with our communications agency on media pitches, awards'; Field and Events Marketing JD asks for 'Experience managing external vendors, agencies, and production partners'. PR/events agencies, not SEO.",
+    "employee_rating": "low",
+    "consultant_rating": "high",
+    "one_line": "NYC HQ with 12 of 30 roles US-remote (none LATAM); already works with a communications agency and expects marketers to manage agencies, though no SEO agency is named.",
+    "sources": [
+      "https://api.ashbyhq.com/posting-api/job-board/traversal"
+    ],
+    "checked": "2026-11-29"
+  },
+  "antimetal": {
+    "hq": "New York, US",
+    "offices": "none other named",
+    "team_spread": "NYC HQ (about 18-19 people per aggregator profiles)",
+    "remote_policy": "all postings 'HQ - NYC', workplace type OnSite",
+    "open_roles_remote": "9 open roles on Ashby, all on-site NYC; 0 remote; none LATAM.",
+    "marketing_team": "small; hiring one 'Marketing' role on-site in NYC to 'join our marketing team'",
+    "contractor_signals": "none found",
+    "employee_rating": "low",
+    "consultant_rating": "low",
+    "one_line": "NYC startup with all 9 open roles on-site in NYC, including its marketing hire; no remote roles and no sign of outside marketing help.",
+    "sources": [
+      "https://api.ashbyhq.com/posting-api/job-board/antimetal"
+    ],
+    "checked": "2026-11-29"
+  },
+  "vouched": {
+    "hq": "Seattle, WA, US",
+    "offices": "unknown",
+    "team_spread": "unknown beyond Seattle HQ; remote US roles",
+    "remote_policy": "remote; Director, Fraud Intelligence posting mentions 'a remote-first environment'; Digital Marketing Manager posting: 'This is a remote role - however, you must be based in the US (US work authorization required)'",
+    "open_roles_remote": "current count unknown (Workable board did not return listings); 2026 postings found were remote but US-only; none LATAM/Americas.",
+    "marketing_team": "VP of Marketing Claudia Gallardo hired Aug 2026; earlier Senior Director of Marketing (Patrick Williams, 2024); a Digital Marketing Manager posting (removed Oct 21, 2026) references content, design and performance marketing colleagues",
+    "contractor_signals": "a search snippet said one Vouched job posting mentions managing SEO agency partnerships, but that posting could not be opened to confirm; otherwise none found",
+    "employee_rating": "low",
+    "consultant_rating": "medium",
+    "one_line": "Seattle-based remote-first company whose remote roles require US residence; new VP Marketing in Aug 2026; an SEO-agency mention could not be verified.",
+    "sources": [
+      "https://www.builtincolorado.com/job/digital-marketing-manager/11258469",
+      "https://apply.workable.com/vouched/"
+    ],
+    "checked": "2026-11-29"
+  },
+  "hanover-park": {
+    "hq": "New York, US",
+    "offices": "none other named",
+    "team_spread": "NYC (about 42 employees per Built In)",
+    "remote_policy": "all postings workplace type OnSite, New York City",
+    "open_roles_remote": "10 open roles on Ashby, all on-site NYC; 0 remote; none LATAM.",
+    "marketing_team": "no marketing role open; no marketing hire found",
+    "contractor_signals": "none found",
+    "employee_rating": "low",
+    "consultant_rating": "low",
+    "one_line": "NYC fund-admin startup ($27M Series A, Mar 2026) with all 10 open roles on-site in NYC; no marketing hires or outside-help signals.",
+    "sources": [
+      "https://www.hanoverpark.com/careers",
+      "https://api.ashbyhq.com/posting-api/job-board/hanover-park"
+    ],
+    "checked": "2026-11-29"
+  },
+  "ocient": {
+    "hq": "Chicago, IL, US",
+    "offices": "none named on careers page ('deep roots in Chicago'; mentions a LEED certified data center)",
+    "team_spread": "'employees across many time zones and cities around the globe' (careers page)",
+    "remote_policy": "'Ocient is a remote-first company'; past marketing postings 'Remote (US Based Only)' and 'cannot sponsor or transfer any visas'",
+    "open_roles_remote": "0 open roles right now on Ocient's Trakstar board ('No jobs available'); earlier 2026 marketing roles were US-only remote; none LATAM.",
+    "marketing_team": "has had several marketing roles in 2026 (Demand Generation Manager, Senior Manager Marketing Operations, Marketing Coordinator Field & Events, Director of Growth Marketing per aggregators); current size unknown",
+    "contractor_signals": "none found",
+    "employee_rating": "medium",
+    "consultant_rating": "medium",
+    "one_line": "Chicago-based remote-first company with no open roles today; its 2026 marketing roles were remote but US-only with no visa sponsorship.",
+    "sources": [
+      "https://ocient.com/careers/",
+      "https://ocient.com/job-postings/",
+      "https://ocient.hire.trakstar.com/"
+    ],
+    "checked": "2026-11-29"
+  },
+  "permitflow": {
+    "hq": "New York, NY, US",
+    "offices": "none other named",
+    "team_spread": "NYC hybrid core; US remote ops/sales roles (incl. Canada, Midwest); international remote contract assistants",
+    "remote_policy": "most roles 'Hybrid' in NYC; some 'Remote' in USA; two 'International' remote contract roles",
+    "open_roles_remote": "25 open roles on Ashby; 6 remote: 4 US/Canada, plus Administrative Assistant (International) and Operations Assistant (International), remote contract roles at $3.50-7.00/hr working 'Night shift hours: 9 PM to 5 AM your local time (aligned to US business hours)'. A Work at a Startup copy of the admin role reportedly listed Mexico, Brazil, Colombia and Chile among eligible countries (page returned 404, not confirmed).",
+    "marketing_team": "hiring Growth Marketing Manager Events, Field Marketing & Campaigns Manager, Senior RevOps Analyst Marketing Ops (all NYC hybrid)",
+    "contractor_signals": "uses international remote contractors for admin/operations (not marketing); no marketing agency signal found",
+    "employee_rating": "medium",
+    "consultant_rating": "medium",
+    "one_line": "NYC hybrid company whose marketing hires are NYC-based, but which already hires international remote contractors (low-paid admin/ops on US-hours night shifts).",
+    "sources": [
+      "https://api.ashbyhq.com/posting-api/job-board/permitflow",
+      "https://jobs.ashbyhq.com/permitflow/5b94082e-94f4-46ba-8e21-cfe238e8eae0",
+      "https://jobs.ashbyhq.com/permitflow/ca1e15b6-0da8-4566-99e7-77bd1cdf0880"
+    ],
+    "checked": "2026-11-29"
+  },
+  "kalepa": {
+    "hq": "New York, NY, US",
+    "offices": "Warsaw, Poland listed on a JustJoin.it profile (unconfirmed)",
+    "team_spread": "'primarily a remote company with employees across the US, Canada, and Europe'; 'remote employees speaking 10+ languages across the globe'",
+    "remote_policy": "remote-first ('remote-friendly startup'); one RevOps role also offered NYC hybrid",
+    "open_roles_remote": "12 open roles on Greenhouse; 11 remote (US or Canada / US remote), 1 NYC on-site; none list LATAM.",
+    "marketing_team": "no marketing role open; unknown",
+    "contractor_signals": "none found",
+    "employee_rating": "medium",
+    "consultant_rating": "medium",
+    "one_line": "NYC-based but primarily remote across the US, Canada and Europe; 11 of 12 roles remote but limited to US/Canada; no marketing roles or agency signals.",
+    "sources": [
+      "https://boards-api.greenhouse.io/v1/boards/kalepa/jobs?content=true"
+    ],
+    "checked": "2026-11-29"
+  },
+  "craftwork": {
+    "hq": "Charlotte, NC, US",
+    "offices": "unknown",
+    "team_spread": "Charlotte (team size 50 per YC profile; includes painting crews)",
+    "remote_policy": "not stated; both open roles listed in Charlotte, NC",
+    "open_roles_remote": "2 open roles on YC (Head of Marketing, Brand Design Intern), both Charlotte, NC; Workable board shows 0; none remote or LATAM.",
+    "marketing_team": "no marketing leader yet: hiring Head of Marketing ($175K-$200K, Charlotte) and a brand design intern",
+    "contractor_signals": "none confirmed; a gofractional.com company profile exists but returned 403",
+    "employee_rating": "low",
+    "consultant_rating": "medium",
+    "one_line": "Charlotte, NC home-painting startup (YC, about 50 people) hiring its first Head of Marketing on-site in Charlotte; no remote roles or confirmed outside marketing help.",
+    "sources": [
+      "https://www.ycombinator.com/companies/craftwork",
+      "https://apply.workable.com/api/v1/widget/accounts/craftwork"
+    ],
+    "checked": "2026-11-29"
+  },
+  "pliant": {
+    "hq": "Berlin, Germany",
+    "offices": "London, New York, Paris (About page); Vienna and Helsinki also named as hubs in some postings",
+    "team_spread": "Berlin-centred, with London, New York and EU-remote staff",
+    "remote_policy": "mix of hybrid (Berlin, London, New York) and 'Remote (European Union)' roles; 'location in Berlin or London preferred, remote possible within the EU'",
+    "open_roles_remote": "29 open roles on Ashby; 9 remote: 6 EU/UK remote, 2 Germany remote, 1 US remote (Fraud Operations Specialist); none list LATAM/Americas.",
+    "marketing_team": "unknown size; Website Product Manager (Berlin) works with Content, Design and PMM teams and owns technical SEO",
+    "contractor_signals": "none found",
+    "employee_rating": "low",
+    "consultant_rating": "medium",
+    "one_line": "Berlin fintech with London/NY/Paris offices; remote roles are mainly EU/UK, and website/technical SEO is owned in-house in Berlin; no agency signals.",
+    "sources": [
+      "https://api.ashbyhq.com/posting-api/job-board/pliant"
+    ],
+    "checked": "2026-11-29"
+  }
+}
