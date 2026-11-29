@@ -247,4 +247,4 @@ Queue: 400 longlist + 36 hand leads added or merged.
 - 2026-11-28T19:32:50Z tick.py sessions now includes released/paused companies (Kraken was missed after its gate release).
 - 2026-11-28T19:49:31Z sponsor doesn't want to open a new manager session weekly. Weekly task trig_01Hw13bG55goExJFPFqEoCv9 now only refreshes MANAGER_HANDOFF.md; this session stays manager with auto-compaction.
 - 2026-11-29T03:31:32Z kraken done (Report HBuS49pLLfvTstrMbt8Gg7, Action Plan XsKyhheBwzuV4aURecsri4). Live check clean. Hunter: darius@kraken.com undeliverable, darius.tabatabai@kraken.com deliverable (100); 1 credit. Email 1 draft r-4487268593617178408 to Darius Tabatabai (Head of Kraken Pro). Cosuno Gate 1-2 released (approval file on campaign/cosuno).
-- 2026-11-29T03:41:50Z sponsor: Next add-vee runs tab on the Outreach Board (reorder, hold, release; db doc control/queue, owner-only writes). queue_control.py applies it each tick (MANAGER_TICK 3a).
+- 2026-11-29T03:41:50Z sponsor: Next add-vee runs tab on the Outreach Board (reorder, hold, release; db doc control/queue, owner-only writes). queue_control.py applies it each tick (MANAGER_TICK 2b).
