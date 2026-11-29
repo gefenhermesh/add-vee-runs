@@ -78,8 +78,8 @@ for changing the structure itself.
    report feature?
 4. The pending drafts (Kraken, Help Scout, GC AI; Cognism, Reducto, Synthesia without recipients; Bay, Vega and Upwind
    follow-ups; the Paddle follow-up not yet drafted): which change, which stay? There are two Upwind follow-up drafts
-   in one thread (r3972642650547094863 from Nov 26 15:24, and r1084264694003797332 from 15:27, the blog one); the
-   older one looks stale, but it needs the sponsor's yes before deleting.
+   in one thread. Corrected by the manager: r3972642650547094863 (15:24) is the right, scheduled one;
+   r1084264694003797332 (15:27, the older partnership close) is the stale one. Deleting it needs the sponsor's yes.
 5. How do you tag the new version so the learning loop can compare it with the current one later?
 6. The writers' rules should read `pitch.md`. pitch.md is the sponsor's own text: propose changes to it, don't make them.
 
