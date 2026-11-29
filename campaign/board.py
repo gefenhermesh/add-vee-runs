@@ -76,7 +76,36 @@ def build(state, at):
             })
     order = {"replied": 0, "you_send": 1, "scheduled_send": 2, "due": 2, "drafting": 3, "waiting": 4, "scheduled": 5, "done": 6}
     rows.sort(key=lambda r: (order.get(r["state"], 9), r["next_due"] or "9999"))
-    return {"updated_at": fu.iso(at), "rows": rows, "email1_waiting": waiting_email1}
+    return {"updated_at": fu.iso(at), "rows": rows, "email1_waiting": waiting_email1, "next_runs": next_runs(state)}
+
+
+RUN_LABEL = {"starting": "Starting", "running": "Running", "released": "Running (gate approved)", "waiting_gate": "Waiting for your Gate 1-2",
+             "paused": "Paused", "stuck": "Stuck", "approved_waiting": "Gate approved, waiting its turn", "queued": "Released, waiting its turn",
+             "proposed": "Found, not released"}
+
+
+def next_runs(state):
+    """The add-vee audit line for the "Next runs" tab (sponsor, 2026-11-29: "observe and control next add-vee runs").
+    Same order tick.py starts them in; the tab writes the sponsor's new order to the artifact's db (doc control/queue),
+    which campaign/queue_control.py applies on the next tick."""
+    def item(p, pos=None):
+        job = p.get("job") or {}
+        return {"slug": p["slug"], "company": p.get("company") or p["slug"], "status": p.get("status"),
+                "label": RUN_LABEL.get(p.get("status"), p.get("status")), "position": pos,
+                "track": "job" if p.get("track") == "seo_job" else "prospect",
+                "role": job.get("title"), "location": job.get("location"), "job_url": job.get("url"),
+                "why": (lambda w: w if len(w) <= 240 else w[:237].rsplit(" ", 1)[0] + "…")(p.get("reason") or ""), "stage": p.get("stage")}
+    ps = state["prospects"]
+    now = [item(p) for p in ps if p.get("status") in ("starting", "running", "released", "waiting_gate", "paused", "stuck")]
+    waiting = [p for p in ps if p.get("status") in ("approved_waiting", "queued")]
+    key = lambda p: (p.get("queue_rank") or 999, 0 if p.get("status") == "approved_waiting" else 1, -int(p.get("priority") or 0),
+                     (p.get("gate_approval") or {}).get("ts") or "9", (p.get("gate_approval") or {}).get("order", 0))
+    queue = [item(p, i + 1) for i, p in enumerate(sorted(waiting, key=key))]
+    proposed = [item(p) for p in ps if p.get("status") == "proposed"]
+    proposed.sort(key=lambda r: (r["track"] != "job", r["company"].lower()))
+    qc = state["settings"].get("queue_control") or {}
+    return {"running": now, "queue": queue, "proposed": proposed, "max_running": 1 if state["settings"].get("one_at_a_time") else None,
+            "applied_control_at": qc.get("applied_updated_at"), "hold_until": state["settings"].get("hold_new_work_until")}
 
 
 def main():

@@ -38,11 +38,40 @@ td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
 .s-done{background:var(--ok-bg);color:var(--ok)}
 .dots{letter-spacing:2px;color:var(--accent)}
 .foot{color:var(--muted);font-size:13px;margin-top:28px;max-width:65ch}
+.tabs{display:flex;gap:8px;margin:0 0 8px;flex-wrap:wrap}
+.tab{font:600 14px var(--body);border:1px solid var(--line);background:var(--surface);color:var(--fg);border-radius:999px;padding:7px 14px;cursor:pointer}
+.tab[aria-selected="true"]{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+.tab:focus-visible,.qb:focus-visible,.save:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.qlist{display:flex;flex-direction:column;gap:8px}
+.qrow{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 14px;display:grid;grid-template-columns:40px minmax(0,1fr) auto;gap:10px;align-items:start}
+.qrow.changed{border-color:var(--due)}
+.qpos{font:600 18px var(--display);color:var(--accent);font-variant-numeric:tabular-nums}
+.qname{font-weight:600}
+.qmeta{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px;font-size:13px;color:var(--muted)}
+.qwhy{font-size:13px;color:var(--muted);margin-top:6px;overflow-wrap:anywhere}
+.t-job{background:var(--busy-bg);color:var(--busy)} .t-prospect{background:var(--ok-bg);color:var(--ok)}
+.qctl{display:flex;flex-wrap:wrap;gap:4px;justify-content:flex-end}
+.qb{font:500 13px var(--body);border:1px solid var(--line);background:var(--surface);color:var(--fg);border-radius:6px;padding:4px 9px;cursor:pointer;min-width:34px}
+.qb:disabled{opacity:.35;cursor:default}
+.qb.rel{border-color:var(--accent);color:var(--accent)}
+.savebar{position:sticky;bottom:0;margin-top:16px;padding:12px 14px;background:var(--due-bg);border-radius:10px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.save{font:600 14px var(--body);background:var(--accent);color:var(--bg);border:0;border-radius:8px;padding:8px 14px;cursor:pointer}
+.save.ghost{background:transparent;color:var(--fg);border:1px solid var(--line)}
+.note{font-size:13px;color:var(--muted);margin:6px 0 0;max-width:70ch}
+.banner{margin:8px 0;padding:10px 12px;border-radius:8px;background:var(--busy-bg);font-size:14px}
+a{color:var(--accent)}
+[hidden]{display:none!important}
+@media (max-width:560px){.qrow{grid-template-columns:30px minmax(0,1fr)}.qctl{grid-column:1/-1;justify-content:flex-start}}
 </style>
 
 <div class="wrap">
 <h1>Outreach board</h1>
 <p class="updated" id="updated">Loading…</p>
+<div class="tabs" role="tablist">
+<button class="tab" role="tab" id="t-fu" aria-selected="true" aria-controls="p-fu">Follow-ups</button>
+<button class="tab" role="tab" id="t-runs" aria-selected="false" aria-controls="p-runs">Next add-vee runs</button>
+</div>
+<section id="p-fu" role="tabpanel" aria-labelledby="t-fu">
 
 <h2>Needs you</h2>
 <div class="attn" id="attn"><p class="empty">Loading…</p></div>
@@ -59,7 +88,20 @@ td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
 <tbody id="e1"></tbody>
 </table></div>
 
-<p class="foot">A follow-up decision comes due 4 business days after the last email to the company (on the recipient's weekend calendar). On that day the campaign manager starts a strategist, which drafts the step in Gmail; nothing is ever sent for you. The board is rebuilt on every daily check and after every send, reply or draft.</p>
+<p class="foot" id="fu-foot">A follow-up decision comes due 4 business days after the last email to the company (on the recipient's weekend calendar). On that day the campaign manager starts a strategist, which drafts the step in Gmail; nothing is ever sent for you. The board is rebuilt on every daily check and after every send, reply or draft.</p>
+</section>
+<section id="p-runs" role="tabpanel" aria-labelledby="t-runs" hidden>
+<h2>Running now</h2>
+<div class="qlist" id="q-now"></div>
+<h2>In line</h2>
+<p class="note">One audit runs at a time, in this order. Move companies up or down, hold one (back to "not released"), or release one from the list below, then save. The campaign manager applies your order at its next hourly check; a running audit is never stopped.</p>
+<div id="q-banner"></div>
+<div class="qlist" id="q-line"></div>
+<h2>Found, not released</h2>
+<p class="note">Job openings (blue) and scout picks (green) waiting for your decision. Release adds one to the end of the line.</p>
+<div class="qlist" id="q-prop"></div>
+<div class="savebar" id="savebar" hidden><span id="savemsg">Unsaved changes.</span><button class="save" id="save">Save order</button><button class="save ghost" id="undo">Undo changes</button></div>
+</section>
 </div>
 
 <script>
@@ -86,4 +128,80 @@ fetch("board.json").then(r=>r.json()).then(b=>{
       <td>${esc(r.action)}</td></tr>`}).join("");
   document.getElementById("e1").innerHTML=n?b.email1_waiting.map(e=>`<tr><td><strong>${esc(e.company)}</strong></td><td>${esc(e.note)}</td></tr>`).join(""):'<tr><td colspan="2" class="empty">None.</td></tr>';
 }).catch(()=>{document.getElementById("updated").textContent="Couldn't load the board data.";});
+
+// --- Next runs tab: the sponsor's view and control of the audit line (control/queue in the db; applied by queue_control.py each tick)
+(function(){
+  const tabs=[["t-fu","p-fu"],["t-runs","p-runs"]];
+  function show(id){tabs.forEach(([t,p])=>{document.getElementById(t).setAttribute("aria-selected",String(t===id));document.getElementById(p).hidden=t!==id});try{localStorage.setItem("board.tab",id)}catch(e){}}
+  tabs.forEach(([t])=>document.getElementById(t).addEventListener("click",()=>show(t)));
+  try{const t=localStorage.getItem("board.tab");if(t&&document.getElementById(t))show(t)}catch(e){}
+  let nr=null, base=[], line=[], held=[], released=[], db=null, saved=null, busy=false;
+  const by={};
+  const E=(tag,cls,txt)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e};
+  const safe=u=>typeof u==="string"&&u.startsWith("https://")?u:null;
+  function card(r,pos,ctl){
+    const row=E("div","qrow"+(ctl&&ctl.changed?" changed":""));
+    row.append(E("div","qpos",pos==null?"•":String(pos)));
+    const b=E("div");b.style.minWidth="0";
+    b.append(E("div","qname",r.company));
+    const m=E("div","qmeta");
+    m.append(E("span","pill t-"+r.track,r.track==="job"?"Job opening":"Scout pick"));
+    m.append(E("span",null,ctl&&ctl.label||r.label));
+    if(r.role)m.append(E("span",null,r.role));
+    if(r.location)m.append(E("span",null,r.location));
+    b.append(m);
+    if(r.why)b.append(E("div","qwhy",r.why));
+    const ju=safe(r.job_url); if(ju){const a=E("a",null,"Job post ↗");a.href=ju;a.target="_blank";a.rel="noopener";a.style.fontSize="13px";b.append(a)}
+    row.append(b);
+    const c=E("div","qctl"); (ctl&&ctl.buttons||[]).forEach(x=>c.append(x)); row.append(c);
+    return row;
+  }
+  function btn(label,title,fn,dis,cls){const x=E("button","qb"+(cls?" "+cls:""),label);x.type="button";x.title=title;x.setAttribute("aria-label",title);x.disabled=!!dis||!db||busy;x.addEventListener("click",fn);return x}
+  function dirty(){return JSON.stringify(line)!==JSON.stringify(base)||held.length||released.length}
+  function render(){
+    if(!nr)return;
+    const now=document.getElementById("q-now");now.replaceChildren();
+    if(!nr.running.length)now.append(E("p","empty","Nothing running right now."));
+    nr.running.forEach(r=>now.append(card(r,null,{label:r.label+(r.stage?" ("+r.stage.replace("_"," ")+")":"")})));
+    const L=document.getElementById("q-line");L.replaceChildren();
+    if(!line.length)L.append(E("p","empty","Nobody in line."));
+    line.forEach((s,i)=>{const r=by[s];const was=base.indexOf(s);
+      L.append(card(r,i+1,{changed:was!==i,label:released.includes(s)?"Released by you (not saved yet)":r.label,buttons:[
+        btn("↑","Move "+r.company+" up",()=>{[line[i-1],line[i]]=[line[i],line[i-1]];render()},i===0),
+        btn("↓","Move "+r.company+" down",()=>{[line[i+1],line[i]]=[line[i],line[i+1]];render()},i===line.length-1),
+        btn("Top","Move "+r.company+" to the top",()=>{line.splice(i,1);line.unshift(s);render()},i===0),
+        btn("Hold","Take "+r.company+" out of the line",()=>{line.splice(i,1);if(released.includes(s))released=released.filter(x=>x!==s);else held.push(s);render()})]}))});
+    const P=document.getElementById("q-prop");P.replaceChildren();
+    const props=nr.proposed.map(r=>r.slug).filter(s=>!line.includes(s)).concat(held);
+    if(!props.length)P.append(E("p","empty","Nothing waiting for a decision."));
+    props.forEach(s=>{const r=by[s];const h=held.includes(s);
+      P.append(card(r,null,{label:h?"Held by you (not saved yet)":r.label,buttons:[btn(h?"Put back":"Release","Add "+r.company+" to the end of the line",()=>{if(h){held=held.filter(x=>x!==s);line.splice(Math.min(base.indexOf(s),line.length),0,s)}else{released.push(s);line.push(s)}render()},false,"rel")]}))});
+    const bar=document.getElementById("savebar");bar.hidden=!dirty();
+    document.getElementById("save").disabled=!db||busy;
+    const bn=document.getElementById("q-banner");bn.replaceChildren();
+    if(!db)bn.append(E("div","banner","Sign in to claude.ai to change the order. You can still see it."));
+    else if(saved&&saved.updated_at&&saved.updated_at!==nr.applied_control_at)bn.append(E("div","banner","Your order saved "+new Date(saved.updated_at).toLocaleString(undefined,{weekday:"short",hour:"2-digit",minute:"2-digit"})+" is waiting for the next hourly check; this page shows it."));
+  }
+  function reset(){base=nr.queue.map(r=>r.slug);line=base.slice();held=[];released=[];
+    if(saved&&saved.updated_at&&saved.updated_at!==nr.applied_control_at){
+      (saved.release||[]).forEach(s=>{if(by[s]&&!line.includes(s))line.push(s)});
+      held=(saved.hold||[]).filter(s=>line.includes(s));line=line.filter(s=>!held.includes(s));
+      const o=(saved.order||[]).filter(s=>line.includes(s));line=o.concat(line.filter(s=>!o.includes(s)));
+      released=[];base=line.slice();held=[];
+    }render()}
+  document.getElementById("undo").addEventListener("click",()=>{line=base.slice();held=[];released=[];render()});
+  document.getElementById("save").addEventListener("click",async()=>{
+    if(!db||busy)return;busy=true;render();const msg=document.getElementById("savemsg");
+    const prev=saved||{};const doc={order:line.slice(),release:[...new Set([...(prev.updated_at!==nr.applied_control_at?prev.release||[]:[]),...released])].filter(s=>line.includes(s)),
+      hold:[...new Set([...(prev.updated_at!==nr.applied_control_at?prev.hold||[]:[]),...held])].filter(s=>!line.includes(s)),updated_at:new Date().toISOString()};
+    try{await db.doc("control/queue").set(doc);saved=doc;base=line.slice();held=[];released=[];msg.textContent="Unsaved changes.";}
+    catch(e){msg.textContent="Couldn't save ("+(e&&e.code||"error")+"). Try again in a moment.";}
+    finally{busy=false;render()}});
+  fetch("board.json").then(r=>r.json()).then(async b=>{
+    nr=b.next_runs||{running:[],queue:[],proposed:[]};[...nr.running,...nr.queue,...nr.proposed].forEach(r=>by[r.slug]=r);reset();
+    db=await (window.claude&&window.claude.use?window.claude.use("db"):null);
+    if(db){const t=setTimeout(()=>{},10000);try{const snap=await db.doc("control/queue").get();clearTimeout(t);saved=snap.exists?snap.data():null}catch(e){clearTimeout(t)}}
+    reset();
+  }).catch(()=>{});
+})();
 </script>
