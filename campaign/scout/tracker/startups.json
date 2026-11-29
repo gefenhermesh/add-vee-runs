@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T14:33:27+00:00",
+ "updated_at": "2026-11-29T14:50:05+00:00",
  "hold_until": null,
  "rows": [
   {
@@ -326,6 +326,23 @@
    "reason": "Belgian developer-security unicorn ($60M Series B at $1B, Jan 2026) hiring a Content Engineer whose JD is SEO work: programmatic SEO, AI content workflows, Google + AI search, technical SEO, internal linking, refreshing underperforming pages. Contested category (Snyk runs a 'Snyk"
   },
   {
+   "slug": "geomiq",
+   "company": "Geomiq",
+   "domain": "geomiq.com",
+   "role": "Head of Growth \u2013 SEO & AI Search",
+   "job_url": "https://careers.geomiq.com/jobs/8810139-head-of-growth-seo-ai-search",
+   "location": "London (Hackney, E2), UK; hybrid, 2\u20133 days a week in the office (Teamtailor 'Remote status: Hybrid')",
+   "posted": "2026-11-28",
+   "group": "release",
+   "stage": "Found and checked, audit not started",
+   "queue_position": null,
+   "next": "Reply \"release geomiq\" to start its audit",
+   "owner": "you",
+   "links": {},
+   "apply_note": "Apply after email 1 goes out",
+   "reason": "London AI-powered B2B manufacturing marketplace (CNC, sheet metal, injection moulding, 3D printing; Series A $8.5M, 2022; ~70 people) hiring a senior Head of Growth to own organic search, GEO/AI answers, digital PR and paid search. Contested category (Protolabs/Hubs, Xometry, Fra"
+  },
+  {
    "slug": "onomondo",
    "company": "Onomondo",
    "domain": "onomondo.com",
@@ -438,6 +455,13 @@
   "cello": "Referral-marketing SaaS ($10M); Head of Growth, generalist, little SEO",
   "maintainx": "recorded, not proposed: associate-level role (junior for the jobs route); queued for the weekly scout as a general audit prospect",
   "bookaway": "recorded, not proposed: consumer travel booking (jobs route is B2B tech only)",
+  "neo": "Neo: AI security startup (Boston); Content Specialist, post text not readable",
+  "noreva": "Noreva: early-stage AI energy-data B2B software; first Marketing Manager, paid/events-led, not an SEO opening",
+  "slateauto": "Slate Auto: VC-backed consumer EV maker; B2C, Sr. Director Marketplace is not an SEO role",
+  "logrocket": "LogRocket: B2B SaaS, $55M raised; Director of Growth is pipeline/demand-gen across channels, not an SEO opening",
+  "geomiq": "In the add-vee pipeline",
+  "quickmail": "QuickMail: bootstrapped B2B cold-email SaaS, fully remote; Growth Marketer is a generalist experiments role, not SEO-led",
+  "ixtbv": "IXT\u00c9: small Dutch startup; GEO growth internship, junior",
   "gc": "In the add-vee pipeline",
   "kraken": "In the add-vee pipeline",
   "payward": "In the add-vee pipeline",
