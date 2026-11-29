@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T03:31:32+00:00",
+ "updated_at": "2026-11-29T03:31:39+00:00",
  "rows": [
   {
    "company": "Bay",
@@ -122,6 +122,12 @@
    "slug": "cognism",
    "draft_id": "r-3940540869938810795",
    "note": "James Bradbury, VP Performance Marketing: address is a guess. Address not verified yet"
+  },
+  {
+   "company": "Kraken",
+   "slug": "kraken",
+   "draft_id": "r-4487268593617178408",
+   "note": "Email 1 drafted to darius.tabatabai@kraken.com (Hunter verified). Review it in Gmail; say when to send."
   }
  ]
 }
