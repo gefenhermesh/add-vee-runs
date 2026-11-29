@@ -1,0 +1,6 @@
+{
+  "stage": "waiting_gate_1_2",
+  "ts": "2026-11-29T10:26:03Z",
+  "note": "Loop A approved (round 2); Scope & Prompts published at https://claude.ai/artifact/M6u6Cvn3H2H9F2sxyJbi18; waiting for gate_1_2_approval.json",
+  "branch": "campaign/telnyx"
+}
