@@ -1,6 +1,6 @@
-# What the campaign has learned (2026-11-26)
+# What the campaign has learned (2026-11-29)
 
-Emails sent: 5 · settled: 0 (a reply, or 14 days without one)
+Emails sent: 6 · settled: 0 (a reply, or 14 days without one)
 
 **Any reply: 0/0**, likely 50% (80% range 10%–90%)  
 **Positive reply: 0/0**, likely 50% (80% range 10%–90%)

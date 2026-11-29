@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T09:33:05+00:00",
+ "updated_at": "2026-11-29T14:33:27+00:00",
  "hold_until": null,
  "rows": [
   {
@@ -164,10 +164,10 @@
    "location": "United States - Remote (Greenhouse office 'United States - Remote'; the JD names no other countries)",
    "posted": "2026-11-03",
    "group": "running",
-   "stage": "Audit running (starting)",
+   "stage": "Audit running (waiting_gate)",
    "queue_position": null,
-   "next": "Audit in progress",
-   "owner": "campaign",
+   "next": "Gate 1-2 needs your approval",
+   "owner": "you",
    "links": {},
    "apply_note": "Apply after email 1 goes out",
    "reason": "Profitable private CPaaS / voice-AI API company selling to developers, who (its own JD says) ask ChatGPT, Perplexity and Google which voice, messaging, IoT or inference provider to use. It has an AEO team under a Director of AEO and is hiring two AEO/SEO roles now, so an add-vee "

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T09:33:05+00:00",
+ "updated_at": "2026-11-29T14:33:27+00:00",
  "rows": [
   {
    "company": "Vega Security",
@@ -155,8 +155,8 @@
    {
     "slug": "telnyx",
     "company": "Telnyx",
-    "status": "starting",
-    "label": "Starting",
+    "status": "waiting_gate",
+    "label": "Waiting for your Gate 1-2",
     "position": null,
     "track": "job",
     "role": "Off-Page AEO/SEO Manager (Remote)",
