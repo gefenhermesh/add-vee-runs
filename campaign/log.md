@@ -120,6 +120,7 @@ The manager appends one line per tick. Cohort learning notes go under "## Cohort
 - 2026-11-26T14:37:46+00:00 followup: vega-security/1 decision send V (Full engagement plus one recommendation per team; send Mon 2026-11-30 (US Thanksgiving today))
 - 2026-11-26T14:57:43+00:00 followup: bay/1 decision send V (Trigger: Bay's Skills over MCP post; AI gets rescanning wrong; full engagement + one move per team; send Mon 2026-11-30)
 - 2026-11-27T12:22:21+00:00 followup: paddle/1 email1 sent to Head of Web
+- 2026-11-29T07:00:42+00:00 followup: bay/1 step 1 (V) sent
 
 ## Cohorts
 

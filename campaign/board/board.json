@@ -1,21 +1,6 @@
 {
- "updated_at": "2026-11-29T07:00:36+00:00",
+ "updated_at": "2026-11-29T07:00:42+00:00",
  "rows": [
-  {
-   "company": "Bay",
-   "slug": "bay",
-   "contact": "Yuval",
-   "role": "CEO",
-   "email": "yuval@bay.io",
-   "sent_at": "2026-11-22",
-   "followups_sent": 0,
-   "max_followups": 2,
-   "last_touch": "2026-11-22",
-   "next_due": "2026-11-26",
-   "state": "you_send",
-   "action": "Follow-up V is drafted in Gmail: review and send",
-   "draft_id": "r-6226320085471266686"
-  },
   {
    "company": "Vega Security",
    "slug": "vega-security",
@@ -74,6 +59,21 @@
    "next_due": "2026-12-01",
    "state": "scheduled",
    "action": "Next step due 2026-12-01",
+   "draft_id": null
+  },
+  {
+   "company": "Bay",
+   "slug": "bay",
+   "contact": "Yuval",
+   "role": "CEO",
+   "email": "yuval@bay.io",
+   "sent_at": "2026-11-22",
+   "followups_sent": 1,
+   "max_followups": 2,
+   "last_touch": "2026-11-29",
+   "next_due": "2026-12-03",
+   "state": "scheduled",
+   "action": "Next step due 2026-12-03",
    "draft_id": null
   },
   {
