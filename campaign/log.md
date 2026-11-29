@@ -3,6 +3,9 @@
 The manager appends one line per tick. Cohort learning notes go under "## Cohorts".
 
 ## Ticks
+- 2026-11-29T09:33:05+00:00 mark yipitdata waiting_gate
+- 2026-11-29T09:33:05+00:00 notify yipitdata gate
+- 2026-11-29T09:33:05+00:00 start telnyx
 - 2026-11-29T08:14:50+00:00 mark cosuno done
 - 2026-11-29T08:14:50+00:00 draft cosuno
 - 2026-11-29T08:14:50+00:00 notify cosuno done
