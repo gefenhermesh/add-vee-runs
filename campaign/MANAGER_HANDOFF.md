@@ -1,6 +1,6 @@
 # Manager handoff (2026-11-28)
 
-Written by manager session `session_01FkmvpLcuCN59ctDmE7xHax` (2026-11-22 to 2026-11-28), at ~87% of its context, for the next one. The sponsor asked (2026-11-28) for a fresh manager every week so context doesn't bloat. Everything durable is in files; this is the short version of what's true now. Read it once at setup, after `MANAGER_TICK.md`.
+Written by manager session `session_01FkmvpLcuCN59ctDmE7xHax` (2026-11-22 to 2026-11-28), as a backup note. Sponsor decision 2026-11-29: keep this one manager session; it auto-compacts when its context fills (no weekly new session). This note is for a replacement only if the manager breaks. Everything durable is in files; this is the short version of what's true now. Read it once at setup, after `MANAGER_TICK.md`.
 
 ## State right now
 - **Campaign running.** Weekly usage limit reset 2026-11-28 05:00 UTC. `settings.one_at_a_time` true; `max_waiting_gates` 2 (tick.py won't start a new Loop A while 2 companies wait at Gate 1-2).
@@ -8,7 +8,7 @@ Written by manager session `session_01FkmvpLcuCN59ctDmE7xHax` (2026-11-22 to 202
 - **Approved, waiting its turn:** Cosuno (`session_01FkmvpPQAK56JPnyLgZfjjT`, `approved_waiting`): tick.py releases it when Kraken is done.
 - **Queue** (one ranking, `queue_rank`, by how likely the company is to hire the sponsor remotely): YipitData, Telnyx, Chainguard, Colossyan, Cognition (gate approved earlier), DealHub, Amenitiz, Payhawk (gate approved earlier), Pump.co. Shown on the Startups tab of the apply tracker.
 - **Proposed, not released:** Onomondo (Copenhagen hybrid; manager suggested not releasing).
-- **Scheduled sends** (`state.json` → `send_queue`, each with a one-shot `send_later` reminder into the manager session; reminders are bound to the OLD session, so recreate them, see Setup):
+- **Scheduled sends** (`state.json` → `send_queue`, each with a one-shot `send_later` reminder into the manager session; reminders are bound to the manager session; a replacement manager must recreate them, see Setup):
   - Bay follow-up: Sun 29 Nov 09:00 Israel (trig_01UBWy155XregUmFD4VQWEcA)
   - Upwind follow-up: Mon 30 Nov 09:00 ET (trig_012eysTZ1t61gh7uLCukSsLf), to joel.minnick@upwind.io
   - Vega follow-up: Mon 30 Nov 10:30 ET (trig_01Ey6nmJQirTSeEDGnQAxokw)
