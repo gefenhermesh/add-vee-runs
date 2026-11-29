@@ -1,6 +1,6 @@
 {
-  "stage": "waiting_gate_1_2",
-  "ts": "2026-11-28T07:17:51Z",
-  "note": "Loop A approved round 1 (8 patches applied); Scope & Prompts published; waiting for sponsor Gate 1-2",
+  "stage": "loop_b",
+  "ts": "2026-11-29T03:31:40Z",
+  "note": "Gate 1-2 approved by sponsor (via manager); Stage 3-4 collection starting from Germany",
   "branch": "campaign/cosuno"
 }
