@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T03:31:39+00:00",
+ "updated_at": "2026-11-29T04:32:02+00:00",
  "hold_until": null,
  "rows": [
   {
@@ -143,7 +143,7 @@
    "location": "Berlin (Kreuzberg office) or fully remote",
    "posted": "2026-10-28",
    "group": "running",
-   "stage": "Audit running (released)",
+   "stage": "Audit running (running)",
    "queue_position": null,
    "next": "Audit in progress",
    "owner": "campaign",

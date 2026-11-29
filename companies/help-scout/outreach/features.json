@@ -11,7 +11,7 @@
  "recipient_role": "Chief Revenue Officer",
  "ask_track": "job_application",
  "opener_type": "job_post",
- "email_variant": "v7_need_feedback",
+ "email_variant": "v5_conversation_core",
  "subject_style": "role_named",
  "contact_verified": false
 }

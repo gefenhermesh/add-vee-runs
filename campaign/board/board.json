@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T04:00:57+00:00",
+ "updated_at": "2026-11-29T04:32:02+00:00",
  "rows": [
   {
    "company": "Bay",
@@ -96,13 +96,13 @@
   {
    "company": "Help Scout",
    "slug": "help-scout",
-   "draft_id": "r-87963891489532236",
+   "draft_id": "r6512290521638598276",
    "note": "Addressed to andrea@helpscout.com (Hunter: deliverable, 91). Scheduled Tue 1 Dec 09:00 ET once you confirm the address"
   },
   {
    "company": "GC AI",
    "slug": "gc-ai",
-   "draft_id": "r8453778567659426012",
+   "draft_id": "r2653118018569881792",
    "note": "Addressed to julien@getgc.ai (Hunter: deliverable, 90). Scheduled Tue 1 Dec 09:00 PT once you confirm the address"
   },
   {
@@ -126,7 +126,7 @@
   {
    "company": "Kraken",
    "slug": "kraken",
-   "draft_id": "r-4487268593617178408",
+   "draft_id": "r-6805008488516778808",
    "note": "Email 1 drafted to darius.tabatabai@kraken.com (Hunter verified). Review it in Gmail; say when to send."
   }
  ],
