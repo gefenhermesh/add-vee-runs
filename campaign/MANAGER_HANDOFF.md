@@ -24,12 +24,12 @@ Written by manager session `session_01FkmvpLcuCN59ctDmE7xHax` (2026-11-22 to 202
 
 ## Rules the sponsor set this week (all also in the files named)
 - **Scheduled sending is allowed** for drafts he has seen (MANAGER_TICK → Scheduled sending). Never change or doubt an address from the Gmail connector's `toRecipients` (it drops dots).
-- **Follow-up close** (add-vee `docs/campaign/followup-strategist.md` on branch `campaign-docs/job-track-wording`): the humble, uniform last paragraph; never say he will apply.
+- **Follow-up close** (add-vee `docs/campaign/followup-strategist.md`, master): the humble, uniform last paragraph; never say he will apply.
 - **Email 1** (company-session.md 3c on that branch): keep the audit's strongest findings, told through the person in plain words; one readable image (the Action Plan's Diagnosis tiles); no collage in email 1.
 - **Not a yes-man:** give your own judgment; when you change direction because of something he said, say so.
 - **Job lists:** skip content writer/copywriter roles. Tracker reasons: "Need authorization" (code us_only), "Not remote".
 - Daily block at the first tick after 09:00 US Eastern; post the day's job list in full; refresh the Outreach Board and the Startups tab.
-- Branch `campaign-docs/job-track-wording` (add-vee) holds the email/follow-up rule changes; the sponsor hasn't merged it into master yet. Company sessions are told to read section 3c from it.
+- 2026-11-29: add-vee #37 (email rules, conversations at the core), #39 (Conversation Scorecard, Loop B 12b) and #40 (ChatGPT only, each question asked twice, pooled) merged by the sponsor. #41 (outreach with the scorecard) open for the sponsor to merge.
 
 ## Links
 - Outreach Board https://claude.ai/artifact/VzeiARzUDia7WhcjG16STK (republish from `campaign/board/outreach_board.html` with `url`)
