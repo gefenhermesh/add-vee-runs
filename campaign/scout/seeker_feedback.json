@@ -28,6 +28,18 @@
     {
       "company": "Intelliswift - An LTTS Company",
       "why": "hires US only (sponsor's mark in the tracker, 2026-11-25: AEO & AI Search Analyst)"
+    },
+    {
+      "company": "Engine",
+      "why": "needs work authorization (sponsor's mark in the tracker, 2026-11-28: Sr. Growth Specialist, Organic)"
+    },
+    {
+      "company": "Aptean",
+      "why": "needs work authorization (sponsor's mark in the tracker, 2026-11-28: SEO Specialist UK)"
+    },
+    {
+      "company": "Keeper Security",
+      "why": "needs work authorization (sponsor's mark in the tracker, 2026-11-28: Senior SEO/GEO Specialist)"
     }
   ],
   "sponsor_marks": {
@@ -45,6 +57,24 @@
         "terms": "remote, listed for Latin America, no residence limit stated",
         "note": null,
         "marked": "2026-11-26"
+      },
+      {
+        "role": "Project Manager, SEO & Link Building",
+        "company": "PressHERO",
+        "terms": "\"Remote — open to applicants worldwide, USD 25/hr, negotiable.\"",
+        "note": "PM and link-building heavy; low rate.",
+        "marked": "2026-11-28",
+        "why": "USD 25/hr; mostly project management and link building",
+        "marked_by": "scout"
+      },
+      {
+        "role": "Search Engine Optimization Manager",
+        "company": "three&six",
+        "terms": "European remote post in English: nothing rules you out, worth trying",
+        "note": null,
+        "marked": "2026-11-28",
+        "why": "GBP 32-36k and must be located in the UK",
+        "marked_by": "scout"
       }
     ],
     "not_for_me": [
@@ -117,6 +147,105 @@
         "terms": "remote, listed for Latin America, no residence limit stated",
         "note": null,
         "marked": "2026-11-26"
+      },
+      {
+        "role": "Marketing Strategist (SEO / SEM / Attribution) 🚀📈",
+        "company": "Colección Talento",
+        "terms": "ArrowFin (fintech), Medellin-area listing, C1 English; mostly paid media ($30K/mo ads) with SEO/organic; remote not stated",
+        "note": null,
+        "marked": "2026-11-28",
+        "why": "Mostly paid media (USD 30k/month ad budgets); SEO is secondary",
+        "marked_by": "scout"
+      },
+      {
+        "role": "SEO/GEO Marketer",
+        "company": "Sambla Group",
+        "terms": "European remote post in English: nothing rules you out, worth trying",
+        "note": null,
+        "marked": "2026-11-28",
+        "why": "Requires native Finnish; Helsinki or Turku office",
+        "marked_by": "scout"
+      },
+      {
+        "role": "SEO/GEO Manager - German Market",
+        "company": "group.one",
+        "terms": "European remote post in English: nothing rules you out, worth trying",
+        "note": null,
+        "marked": "2026-11-28",
+        "why": "Requires native German",
+        "marked_by": "scout"
+      },
+      {
+        "role": "SEO Specialist",
+        "company": "Talentrova Global",
+        "terms": "\"Flexible Working Hours\" / \"International Client Exposure\"",
+        "note": "Vague post from an agency serving international clients: no pay, level or location terms. A sales manager reposted it too.",
+        "marked": "2026-11-28",
+        "why": "Vague agency post with no pay, level or terms; comments are mass \"interested\" replies",
+        "marked_by": "scout"
+      },
+      {
+        "role": "SEO Manager",
+        "company": "Omnicom Media Colombia",
+        "terms": "Spanish post: joins the team in Bogotá, likely needs Colombian residence",
+        "note": null,
+        "marked": "2026-11-28",
+        "why": "Omnicom agency in Bogota, Spanish; like the Omnicom Chile role you marked",
+        "marked_by": "scout"
+      },
+      {
+        "role": "SEO Specialist | Proyecto internacional | Remoto",
+        "company": "Voiping US, somos Talento TIC ¡Crecemos Juntos!",
+        "terms": "European remote post in English: nothing rules you out, worth trying",
+        "note": null,
+        "marked": "2026-11-28",
+        "why": "Associate-level SEO specialist via a Spanish recruiter; Spain-based project",
+        "marked_by": "scout"
+      },
+      {
+        "role": "Senior SEO Marketing & AI Search Manager (Mensch)",
+        "company": "WPP Media",
+        "terms": "European remote post in English: nothing rules you out, worth trying",
+        "note": null,
+        "marked": "2026-11-28",
+        "why": "Post in German; Dusseldorf office-first agency role",
+        "marked_by": "scout"
+      },
+      {
+        "role": "SEO - GEO Manager",
+        "company": "Robert Walters",
+        "terms": "post says the Digital Manager role is in Mexico City (medical aesthetics client of Robert Walters); may be on-site",
+        "note": null,
+        "marked": "2026-11-28",
+        "why": "Generalist Digital Manager (paid, social, SEO) for a medical-aesthetics firm in Mexico City, via Robert Walters",
+        "marked_by": "scout"
+      },
+      {
+        "role": "SEO & AI Search Specialist",
+        "company": "3ds.gr",
+        "terms": "European remote post in English: nothing rules you out, worth trying",
+        "note": null,
+        "marked": "2026-11-28",
+        "why": "Entry level (1-2 years) at a Thessaloniki agency",
+        "marked_by": "scout"
+      },
+      {
+        "role": "Local SEO Specialist",
+        "company": "Addrify BrandWorks",
+        "terms": "European remote post in English: nothing rules you out, worth trying",
+        "note": null,
+        "marked": "2026-11-28",
+        "why": "Local-SEO execution at a small Kosovo agency, \"entry level\" on LinkedIn; like the local SEO/GBP role you marked",
+        "marked_by": "scout"
+      },
+      {
+        "role": "Off-Page SEO Specialist",
+        "company": "Paradise Media",
+        "terms": "Can be fully remote with European-hours overlap; link-building work",
+        "note": null,
+        "marked": "2026-11-28",
+        "why": "Off-page PBN link building for iGaming",
+        "marked_by": "scout"
       }
     ],
     "not_remote": [
@@ -140,6 +269,204 @@
         "terms": "remote, listed for Latin America, no residence limit stated",
         "note": null,
         "marked": "2026-11-26"
+      },
+      {
+        "role": "SEO Account Manager",
+        "company": "Starcom",
+        "terms": "European remote post in English: nothing rules you out, worth trying",
+        "note": null,
+        "marked": "2026-11-28",
+        "why": "Publicis Media (Starcom) works from the office 4 days a week; London",
+        "marked_by": "scout"
+      },
+      {
+        "role": "SEO Manager - £40k to £50k",
+        "company": "Blu Digital",
+        "terms": "European remote post in English: nothing rules you out, worth trying",
+        "note": null,
+        "marked": "2026-11-28",
+        "why": "Yorkshire agency, GBP 40-50k",
+        "marked_by": "scout"
+      },
+      {
+        "role": "Director Organic Search, eCommerce Europe",
+        "company": "adidas",
+        "terms": "European remote post in English: nothing rules you out, worth trying",
+        "note": null,
+        "marked": "2026-11-28",
+        "why": "Amsterdam-based director role at adidas (enterprise retail)",
+        "marked_by": "scout"
+      },
+      {
+        "role": "Senior SEO/GEO Consultant",
+        "company": "MentionBox",
+        "terms": "European remote post in English: nothing rules you out, worth trying",
+        "note": null,
+        "marked": "2026-11-28",
+        "why": "Post says remote applicants will not be considered; French required",
+        "marked_by": "scout"
+      },
+      {
+        "role": "Senior Technical SEO Specialist @NET-A-PORTER @MR PORTER",
+        "company": "NET-A-PORTER",
+        "terms": "European remote post in English: nothing rules you out, worth trying",
+        "note": null,
+        "marked": "2026-11-28",
+        "why": "London office 4 days a week",
+        "marked_by": "scout"
+      },
+      {
+        "role": "Senior SEO & eCommerce Specialist",
+        "company": "StubHub International",
+        "terms": "European remote post in English: nothing rules you out, worth trying",
+        "note": null,
+        "marked": "2026-11-28",
+        "why": "London; 60% SEO, 40% on-site merchandising; associate level",
+        "marked_by": "scout"
+      },
+      {
+        "role": "SEO Growth & Performance Analyst (m/f/d)",
+        "company": "Voyage Privé",
+        "terms": "European remote post in English: nothing rules you out, worth trying",
+        "note": null,
+        "marked": "2026-11-28",
+        "why": "Hybrid, 3 days a week in Aix-en-Provence",
+        "marked_by": "scout"
+      },
+      {
+        "role": "Senior SEO Manager",
+        "company": "Dilanti Media",
+        "terms": "European remote post in English: nothing rules you out, worth trying",
+        "note": null,
+        "marked": "2026-11-28",
+        "why": "Malta office; hybrid only after 6 months",
+        "marked_by": "scout"
+      },
+      {
+        "role": "SEO Account Manager",
+        "company": "We Are Stellar",
+        "terms": "European remote post in English: nothing rules you out, worth trying",
+        "note": null,
+        "marked": "2026-11-28",
+        "why": "London agency (Holborn office); account-manager role",
+        "marked_by": "scout"
+      },
+      {
+        "role": "Head of Performance Activation & SEO",
+        "company": "TUI",
+        "terms": "European remote post in English: nothing rules you out, worth trying",
+        "note": null,
+        "marked": "2026-11-28",
+        "why": "Luton-based head of performance at TUI; mostly paid media",
+        "marked_by": "scout"
+      },
+      {
+        "role": "Website & SEO/GEO Manager — EMEA",
+        "company": "LumApps",
+        "terms": "European remote post in English: nothing rules you out, worth trying",
+        "note": null,
+        "marked": "2026-11-28",
+        "why": "Krakow; never says remote; LumApps is PE-owned (Bridgepoint), 600+ staff",
+        "marked_by": "scout"
+      },
+      {
+        "role": "Website Optimisation & SEO Manager",
+        "company": "Databarracks",
+        "terms": "European remote post in English: nothing rules you out, worth trying",
+        "note": null,
+        "marked": "2026-11-28",
+        "why": "London, at least 2 days a week in the office; half CRO",
+        "marked_by": "scout"
+      },
+      {
+        "role": "Senior SEO Engineer - Automation & AI (m/f/d)",
+        "company": "SIXT",
+        "terms": "European remote post in English: nothing rules you out, worth trying",
+        "note": null,
+        "marked": "2026-11-28",
+        "why": "Hybrid in Munich (SIXT HQ)",
+        "marked_by": "scout"
+      },
+      {
+        "role": "Search Engine Optimization Specialist",
+        "company": "Kontakt Al",
+        "terms": "European remote post in English: nothing rules you out, worth trying",
+        "note": null,
+        "marked": "2026-11-28",
+        "why": "On-site in Tirana; a construction company",
+        "marked_by": "scout"
+      },
+      {
+        "role": "SEO Specialist",
+        "company": "Caffeina",
+        "terms": "Caffeina: Milan digital agency; the post text couldn't be read, so remote terms are unknown (seojobs label says In-Office, which is often wrong)",
+        "note": null,
+        "marked": "2026-11-28",
+        "why": "Hybrid in Milan, EUR 27-34k, post in Italian",
+        "marked_by": "scout"
+      },
+      {
+        "role": "SEO & PPC Marketing Executive",
+        "company": "HomeLet",
+        "terms": "European remote post in English: nothing rules you out, worth trying",
+        "note": null,
+        "marked": "2026-11-28",
+        "why": "Lincoln, UK, monthly office visits; SEO & PPC executive",
+        "marked_by": "scout"
+      },
+      {
+        "role": "Senior SEO Specialist",
+        "company": "Clever Advertising",
+        "terms": "European remote post in English: nothing rules you out, worth trying",
+        "note": null,
+        "marked": "2026-11-28",
+        "why": "Malta office, hybrid (2 days home)",
+        "marked_by": "scout"
+      },
+      {
+        "role": "SEO Account Executive",
+        "company": "We Are Stellar",
+        "terms": "European remote post in English: nothing rules you out, worth trying",
+        "note": null,
+        "marked": "2026-11-28",
+        "why": "London agency (Holborn office); junior account executive",
+        "marked_by": "scout"
+      },
+      {
+        "role": "SEO Strategy Manager",
+        "company": "Starcom",
+        "terms": "European remote post in English: nothing rules you out, worth trying",
+        "note": null,
+        "marked": "2026-11-28",
+        "why": "Publicis Media (Starcom) works from the office 4 days a week; London",
+        "marked_by": "scout"
+      },
+      {
+        "role": "SEO Manager",
+        "company": "Tribal Recruitment - The UK's Leading Digital & R2R Recruiters",
+        "terms": "European remote post in English: nothing rules you out, worth trying",
+        "note": null,
+        "marked": "2026-11-28",
+        "why": "London role via a recruiter, up to GBP 50k",
+        "marked_by": "scout"
+      },
+      {
+        "role": "SEO Account Manager",
+        "company": "Passion Digital",
+        "terms": "European remote post in English: nothing rules you out, worth trying",
+        "note": null,
+        "marked": "2026-11-28",
+        "why": "London agency (Holborn office); account-manager role",
+        "marked_by": "scout"
+      },
+      {
+        "role": "Organic & AI Search Manager",
+        "company": "Ralph Lauren",
+        "terms": "\"EMEA & LATAM\" is the scope of the strategy, not where the hire can live; London-based Ralph Lauren role, check remote terms",
+        "note": null,
+        "marked": "2026-11-28",
+        "why": "London-based Ralph Lauren role; EMEA & LATAM is the scope, not where you can live",
+        "marked_by": "scout"
       }
     ]
   }

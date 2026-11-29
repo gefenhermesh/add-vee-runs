@@ -112,14 +112,14 @@ def learn(docs_dir):
     for f in sorted(Path(docs_dir).rglob("*.json")):
         d = json.loads(f.read_text())
         d = d.get("data", d)
-        if d.get("marked_by") == "scout":
-            continue  # the scout's own clean-up of the Maybe list (sponsor, 2026-11-28): not his taste, not a rule
         name = (d.get("company") or "").strip()
         reason = {"field_not_interesting": "not_for_me"}.get(d.get("skip_reason"), d.get("skip_reason"))  # merged 2026-11-25
         if reason in ("salary_low", "not_for_me", "not_remote"):  # not_remote: sponsor, 2026-11-26
             marks = fb.setdefault("sponsor_marks", {}).setdefault(reason, [])
             entry = {"role": d.get("role"), "company": name, "terms": d.get("terms"), "note": d.get("note"),
                      "marked": d.get("skipped_at")}
+            if d.get("scout_note"):  # the reason behind a scout's mark (sponsor, 2026-11-29: it may learn from them)
+                entry.update({"why": d["scout_note"], "marked_by": "scout"})
             if entry not in marks:
                 marks.append(entry)
                 added.append(f"{name} ({reason})")
