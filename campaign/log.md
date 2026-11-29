@@ -3,6 +3,7 @@
 The manager appends one line per tick. Cohort learning notes go under "## Cohorts".
 
 ## Ticks
+- 2026-11-29T07:33:08+00:00 nudge cosuno
 - 2026-11-29T03:32:56+00:00 mark cosuno running
 - 2026-11-29T03:31:39+00:00 mark kraken done
 - 2026-11-29T03:31:39+00:00 draft kraken
