@@ -1,0 +1,17 @@
+{
+ "industry": "construction tech (tendering/procurement SaaS + marketplace)",
+ "stage": "Series B (2022)",
+ "situation": "scaling",
+ "size_band": "100-150 employees",
+ "geo": "DE (DACH)",
+ "marketing_gating": "sales-led demo, no public pricing for main product",
+ "trigger": "seo_job_post",
+ "finding_pattern": "losing_to_named_competitors",
+ "need": "Find the openings",
+ "recipient_role": "Marketing Lead",
+ "ask_track": "job_application",
+ "opener_type": "job_post",
+ "email_variant": "v5_conversation_core",
+ "subject_style": "role_named_plus_chatgpt",
+ "contact_verified": false
+}

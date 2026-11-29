@@ -1,0 +1,73 @@
+{
+  "researched_on": "2026-11-29",
+  "recommended_recipient": {
+    "name": "Rena Smidt",
+    "title": "Marketing Lead (per RocketReach directory; not confirmed on a Cosuno-owned page)",
+    "why_this_person": "Cosuno's own job posts name a 'Marketing Lead' as the head of a small, newly forming marketing team (the GTM & Growth Engineer post says it works 'alongside our Marketing Lead, Senior Lifecycle & Retention Manager, Demand Generation Manager and product engineers'). Cosuno advertised a 'first dedicated Marketing Lead' about a year ago (arc.dev). A third-party directory lists Rena Smidt as Cosuno's Marketing Lead, and a Google result for her public LinkedIn profile is titled 'Rena Smidt - Cosuno' (Berlin). She was previously Head of CRM at rebuy (Berlin), which fits a growth/lifecycle-minded marketing lead. No job post says outright who the Organic Growth role reports to, so this is inferred, not stated.",
+    "sources": [
+      "https://rocketreach.co/cosuno-marketing-department_b455d1eafc94fc19",
+      "https://www.linkedin.com/in/rena-smidt-220131a6/ (Google search-result title only; the profile was not opened)",
+      "https://jobs.ashbyhq.com/cosuno/3528bf5b-1de7-4760-8e9e-6a466520fb86",
+      "https://arc.dev/remote-jobs/j/cosuno-marketing-lead-n8gg086a9r",
+      "https://medium.com/rebuy-recommerce/navigating-the-digital-marketing-landscape-insights-from-rebuys-head-of-crm-rena-smidt-66801889f2c6"
+    ],
+    "start_date_if_known": "unknown; the Marketing Lead posting on arc.dev was dated about a year ago, so likely late 2025 or early 2026 (inferred)"
+  },
+  "alternates": [
+    {
+      "name": "Christoph (Kiko) Berner",
+      "title": "Co-founder & Managing Director (Geschäftsführer); Cosuno's named press contact",
+      "why_this_person": "He is the founder whose address Cosuno publishes. He is the right fallback if the Marketing Lead can't be confirmed, or as a cc for an AI-search pitch that touches the company's profile and 'founder communications', which the job post puts under this role.",
+      "sources": ["https://cosuno.com/en/press", "https://www.cosuno.com/de/impressum"],
+      "start_date_if_known": "co-founder (company founded 2019)"
+    },
+    {
+      "name": "Fritz Cramer",
+      "title": "Co-founder & Co-CEO / Geschäftsführer",
+      "why_this_person": "Co-CEO. He is a plausible owner of go-to-market if marketing reports to a founder.",
+      "sources": ["https://theorg.com/org/cosuno", "https://www.cosuno.com/de/impressum"],
+      "start_date_if_known": "co-founder (2019)"
+    }
+  ],
+  "email_pattern": {
+    "pattern": "firstname.lastname@cosuno.de",
+    "evidence": [
+      {"address": "christoph.berner@cosuno.de", "source_url": "https://cosuno.com/en/press"},
+      {"address": "info@cosuno.de", "source_url": "https://www.cosuno.com/de/impressum"},
+      {"address": "datenschutz@cosuno.de", "source_url": "https://www.cosuno.com/de/datenschutz"}
+    ],
+    "confidence": "medium: only one personal address is published, and it is firstname.lastname. The role addresses also use @cosuno.de. No @cosuno.com address was found on any public page that was checked. RocketReach says staff addresses exist on cosuno.de, cosuno.com and mail.cosuno.de, but does not give a pattern."
+  },
+  "recipient_email_guess": {
+    "address": "rena.smidt@cosuno.de",
+    "basis": "The published firstname.lastname@cosuno.de pattern (christoph.berner@cosuno.de) applied to the name Rena Smidt. It is not published anywhere.",
+    "verified": false
+  },
+  "linkedin_company_check": {
+    "method": "Fetched only the public company page https://www.linkedin.com/company/cosuno through the Bright Data Web Unlocker (zone content_crawler). The /people/ subpage was refused ('Use only company name in the URL'). No individual profile was opened.",
+    "findings": "9,161 followers; HQ Prinzenstr. 34, 10969 Berlin; 'View 118 employees'. The only employee named logged-out is Matthias Hilpert. Recent posts are sales and SDR welcome posts (the sales team is led by Bastian Bornkessel). There are no posts about marketing hires and no marketing leader is named.",
+    "sources": ["https://www.linkedin.com/company/cosuno"]
+  },
+  "job_post": {
+    "title": "Originally 'Organic Growth Manager (SEO & AI Search)'. Re-posted as 'Organic Growth & Content Manager (m/f/d)'.",
+    "url": "https://jobs.ashbyhq.com/cosuno/f8a6a8d8-30a7-4450-b55b-70f98bbef552 (now HTTP 404). Current posting: https://jobs.ashbyhq.com/cosuno/cef58f9d-3b4c-49b4-a343-83c17adee058",
+    "reports_to_quote": "No explicit 'you report to' line. The closest lines in the current posting are: 'become one of the first members of a growing marketing team'; 'Work with our GTM & Growth Engineer...'; 'Work closely with Sales, Product Marketing, Demand Generation and industry experts'; 'Until our Partnerships & Social Manager joins in mid-2027, you'll also oversee our organic LinkedIn presence and founder communications'. A job aggregator (freehire) paraphrases the original as 'join the marketing lead in a lean marketing team', which is unverified wording.",
+    "published_at": "Original: posted 2026-11-19 and closed 2026-11-27 (per freehire). Current: Ashby publishedAt 2026-11-26T08:26:25.345+00:00",
+    "location": "Berlin/Remote (department: Marketing); compensation €60K – €75K"
+  },
+  "verified": [
+    {"fact": "The original Ashby URL f8a6a8d8-... returns 404. The live Marketing posting is 'Organic Growth & Content Manager', published 2026-11-26, Berlin/Remote, €60K–€75K", "source": "https://api.ashbyhq.com/posting-api/job-board/cosuno"},
+    {"fact": "Cosuno has a 'Marketing Lead' role, named in the GTM & Growth Engineer post: 'working alongside our Marketing Lead, Senior Lifecycle & Retention Manager, Demand Generation Manager and product engineers'", "source": "https://jobs.ashbyhq.com/cosuno/3528bf5b-1de7-4760-8e9e-6a466520fb86"},
+    {"fact": "The other marketing openings are Senior CRM & Lifecycle Manager (2026-11-24) and GTM & Growth Engineer (2026-11-24)", "source": "https://api.ashbyhq.com/posting-api/job-board/cosuno"},
+    {"fact": "Press contact: Christoph Berner, Founder & Managing Director, christoph.berner@cosuno.de, +49 (30) 896 778 739", "source": "https://cosuno.com/en/press"},
+    {"fact": "Imprint lists the Geschäftsführer as Christoph Berner, Fritz Cramer and Maximilian Seifert, with the contact info@cosuno.de", "source": "https://www.cosuno.com/de/impressum"},
+    {"fact": "Maximilian Seifert is CTO and Carmen Pölking is Head of Product (from the Senior Talent Acquisition Manager posting)", "source": "https://api.ashbyhq.com/posting-api/job-board/cosuno"}
+  ],
+  "not_verified": [
+    "That Rena Smidt is the current Marketing Lead. The only sources are RocketReach (third-party) and a Google result title for her LinkedIn profile; nothing on a Cosuno-owned page confirms it.",
+    "That the Organic Growth role reports to the Marketing Lead. This is inferred from the team structure; no posting says so.",
+    "The address rena.smidt@cosuno.de. It is built from the pattern and the mailbox was not checked.",
+    "Her start date at Cosuno."
+  ],
+  "notes": "The brief named the third co-founder 'Christian Seifert'. Cosuno's imprint and job posts say Maximilian Seifert (CTO). Cosuno has two domains: published contact addresses are @cosuno.de and the website is cosuno.com. Other names found but not pursued: Anna Waters (Senior Product Marketing Manager, RocketReach), Jessy Reichardt (Growth Marketing, RocketReach) and Sebastian Ebeling (Senior Content Marketing Manager, TheOrg; may be out of date)."
+}

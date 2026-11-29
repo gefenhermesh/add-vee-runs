@@ -1,12 +1,13 @@
 {
-  "stage": "loop_c",
-  "ts": "2026-11-29T05:49:22Z",
-  "note": "Visibility Report and Conversation Scorecard published; Loop C crawler running",
+  "stage": "done",
+  "ts": "2026-11-29T08:13:33Z",
+  "note": "Audit complete; outreach in output/cosuno/outreach/ (email_1.md, brief.json, contacts.json, features.json, diagnosis.jpg, collage.jpg)",
   "artifacts": {
     "report": "https://claude.ai/artifact/SrjmxD5iTEfW87HdyaGhWB",
     "conversation_scorecard": "https://claude.ai/artifact/E54FhVzF5nLtftKNaqUCHh",
     "scope": "https://claude.ai/artifact/7oBVx2bzRGBMRaRKTszeME",
-    "story": "https://claude.ai/artifact/PbLvyoVTkDeYSA4KgNLoTU"
+    "story": "https://claude.ai/artifact/PbLvyoVTkDeYSA4KgNLoTU",
+    "action_plan": "https://claude.ai/artifact/HiBnDbHNmcRhP2T5UW2cuF"
   },
   "branch": "campaign/cosuno"
 }

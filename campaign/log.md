@@ -3,6 +3,10 @@
 The manager appends one line per tick. Cohort learning notes go under "## Cohorts".
 
 ## Ticks
+- 2026-11-29T08:14:50+00:00 mark cosuno done
+- 2026-11-29T08:14:50+00:00 draft cosuno
+- 2026-11-29T08:14:50+00:00 notify cosuno done
+- 2026-11-29T08:14:50+00:00 start yipitdata
 - 2026-11-29T07:33:08+00:00 nudge cosuno
 - 2026-11-29T03:32:56+00:00 mark cosuno running
 - 2026-11-29T03:31:39+00:00 mark kraken done
@@ -259,3 +263,4 @@ Queue: 400 longlist + 36 hand leads added or merged.
 - 2026-11-29T05:10:02Z sponsor: 'Merge'. add-vee #41 merged.
 - 2026-11-29T06:06:49Z cosuno: Loop B done (220 CONFIRMED, 3 rounds), Report SrjmxD5iTEfW87HdyaGhWB, Conversation Scorecard E54FhVzF5nLtftKNaqUCHh; Loop C running. Job re-posted 2026-11-26 as 'Organic Growth & Content Manager (m/f/d)' (old post 404); email goes to the live title, angle organic growth/AI search.
 - 2026-11-29T07:00:36Z Bay follow-up V sent (scheduled), msg 1a2261afae87938f, to yuval@bay.io; no reply before send. Removed from send_queue.
+- 2026-11-29T08:14:50Z cosuno done (Action Plan HiBnDbHNmcRhP2T5UW2cuF, Report SrjmxD5iTEfW87HdyaGhWB, Scorecard E54FhVzF5nLtftKNaqUCHh). Live check + pitch check clean (3d sentence; persona + SC-S01 conversation bullet). Hunter: rena.smidt@cosuno.de deliverable 100 (0.5 credit). Draft r-273821113632376049. YipitData started: session_01FkmvpNfLLvLRC51Mdn3HoQ (first run on master with scorecard + ChatGPT x2).

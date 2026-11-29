@@ -1,0 +1,72 @@
+{
+ "company": "Cosuno",
+ "domain": "cosuno.com",
+ "track": "seo_job",
+ "job": {
+  "title": "Organic Growth & Content Manager (m/f/d)",
+  "url": "https://jobs.ashbyhq.com/cosuno/cef58f9d-3b4c-49b4-a343-83c17adee058",
+  "published_at": "2026-11-26",
+  "note": "Re-post of 'Organic Growth Manager (SEO & AI Search)' (https://jobs.ashbyhq.com/cosuno/f8a6a8d8-30a7-4450-b55b-70f98bbef552, now 404). Per the campaign manager (2026-11-29): write to the live title, keep the email on organic growth and AI search, not content production."
+ },
+ "situation": "scaling",
+ "need": "Find the openings",
+ "need_secondary": "Make the content count",
+ "finding_pattern": "losing_to_named_competitors",
+ "angle": "AI already treats Cosuno as the leading tendering platform with a bidder network, but in the jobs next to it (pricing per LV position, subcontractor certificates, planners' tendering) it hands buyers to price databases, compliance tools and AVA suites; and on pre-signing facts Google AI Mode gets Cosuno wrong.",
+ "lead_claims": [
+  {
+   "id": "C-087",
+   "figure": "rank 1 share of voice in Tendering (14.9%)"
+  },
+  {
+   "id": "C-021",
+   "figure": "AI pricing blind presence 6.5% (7 of 108 answers); BKI, SIRADOS most named"
+  },
+  {
+   "id": "SC-S01",
+   "figure": "Problem-discovery ChatGPT conversations: 24 of 38 lost to a rival"
+  },
+  {
+   "id": "C-167",
+   "figure": "57 of 64 network-size answers use an older figure, all citing a Cosuno page"
+  },
+  {
+   "id": "C-169",
+   "figure": "Google AI Mode states unsourced price bands as fact (2 answers)"
+  },
+  {
+   "id": "C-171",
+   "figure": "Google AI Mode denies the documented RIB iTWO integration"
+  },
+  {
+   "id": "blog_ia_audit",
+   "figure": "80 of 82 blog posts orphaned (no editorial link in); topic maturity 18/100"
+  }
+ ],
+ "opener": {
+  "type": "job_post",
+  "text": "I saw you're hiring an Organic Growth & Content Manager and wanted to show how I'd start.",
+  "source_url": "https://jobs.ashbyhq.com/cosuno/cef58f9d-3b4c-49b4-a343-83c17adee058"
+ },
+ "contacts": {
+  "recipient": "Rena Smidt",
+  "title": "Marketing Lead (per RocketReach directory; not confirmed on a Cosuno-owned page)",
+  "email_guess": "rena.smidt@cosuno.de",
+  "verified": false,
+  "alternates": [
+   "Christoph (Kiko) Berner",
+   "Fritz Cramer"
+  ]
+ },
+ "image": {
+  "file": "diagnosis.jpg",
+  "why": "The scorecard persona x stage crop was tried first (the conversation bullet is a stage finding) but fails at 600 px: the row-total column is cut off and long persona labels break mid-word. Diagnosis tiles used per 3c/3d."
+ },
+ "artifacts": {
+  "action_plan": "https://claude.ai/artifact/HiBnDbHNmcRhP2T5UW2cuF",
+  "report": "https://claude.ai/artifact/SrjmxD5iTEfW87HdyaGhWB",
+  "scorecard": "https://claude.ai/artifact/E54FhVzF5nLtftKNaqUCHh",
+  "story": "https://claude.ai/artifact/PbLvyoVTkDeYSA4KgNLoTU"
+ },
+ "rationale": "Cosuno's need is finding the openings: it already wins AI answers in its core (tendering, sourcing, finding work) but is nearly absent from pricing, compliance and planners, the territories its growth runs through, and the role being hired is exactly the person who would fix that. The email leads with the sharpest contrast (estimators get BKI and SIRADOS), proves the conversation claim with a confirmed scorecard figure (problem-first ChatGPT conversations end with a rival in 24 of 38), and adds the pre-signing errors a buyer actually sees. The 'Where I'd start' bullets stay on organic growth and AI search (facts on cited pages, findable category pages plus blog linking, third-party comparisons), not content production, per the manager's note. Recipient Rena Smidt (Marketing Lead) rests on third-party sources only; the address rena.smidt@cosuno.de is a pattern guess from one published address and needs Hunter verification. Co-founder Christoph Berner (published address christoph.berner@cosuno.de) is the fallback. Use 'co-founder and Geschäftsführer' for Berner, never 'CEO'."
+}
