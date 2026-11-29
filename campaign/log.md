@@ -254,3 +254,4 @@ Queue: 400 longlist + 36 hand leads added or merged.
 - 2026-11-29T04:57:25Z engineer: ChatGPT x2 (same questions asked twice, no AI Mode) ready as add-vee PR #40, on top of #39. New runs pick it up once merged (company sessions start from master). No session mid-collection; Cosuno keeps its data.
 - 2026-11-29T05:01:32Z sponsor: no agreement measure; the repeat only strengthens conclusions (pooled sample, as the guides recommend). Relayed to the engineer session for PR #40.
 - 2026-11-29T05:06:52Z sponsor merged #37 #39 #40 (via manager). Opened add-vee #41: outreach with the Conversation Scorecard (email 1 conversation bullet from SC- claims, scorecard crop or Diagnosis tiles; follow-ups lead with the scorecard, build it for older threads). Merge is the sponsor's (manager's merge was blocked by the permission check).
+- 2026-11-29T05:10:02Z sponsor: 'Merge'. add-vee #41 merged.

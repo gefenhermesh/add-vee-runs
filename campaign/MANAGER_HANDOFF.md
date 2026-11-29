@@ -29,7 +29,7 @@ Written by manager session `session_01FkmvpLcuCN59ctDmE7xHax` (2026-11-22 to 202
 - **Not a yes-man:** give your own judgment; when you change direction because of something he said, say so.
 - **Job lists:** skip content writer/copywriter roles. Tracker reasons: "Need authorization" (code us_only), "Not remote".
 - Daily block at the first tick after 09:00 US Eastern; post the day's job list in full; refresh the Outreach Board and the Startups tab.
-- 2026-11-29: add-vee #37 (email rules, conversations at the core), #39 (Conversation Scorecard, Loop B 12b) and #40 (ChatGPT only, each question asked twice, pooled) merged by the sponsor. #41 (outreach with the scorecard) open for the sponsor to merge.
+- 2026-11-29: add-vee #37 (email rules, conversations at the core), #39 (Conversation Scorecard, Loop B 12b) and #40 (ChatGPT only, each question asked twice, pooled) merged by the sponsor. #41 (outreach with the scorecard) merged.
 
 ## Links
 - Outreach Board https://claude.ai/artifact/VzeiARzUDia7WhcjG16STK (republish from `campaign/board/outreach_board.html` with `url`)
