@@ -1,6 +1,12 @@
 {
-  "stage": "loop_b",
-  "ts": "2026-11-29T03:31:40Z",
-  "note": "Gate 1-2 approved by sponsor (via manager); Stage 3-4 collection starting from Germany",
+  "stage": "loop_c",
+  "ts": "2026-11-29T05:49:22Z",
+  "note": "Visibility Report and Conversation Scorecard published; Loop C crawler running",
+  "artifacts": {
+    "report": "https://claude.ai/artifact/SrjmxD5iTEfW87HdyaGhWB",
+    "conversation_scorecard": "https://claude.ai/artifact/E54FhVzF5nLtftKNaqUCHh",
+    "scope": "https://claude.ai/artifact/7oBVx2bzRGBMRaRKTszeME",
+    "story": "https://claude.ai/artifact/PbLvyoVTkDeYSA4KgNLoTU"
+  },
   "branch": "campaign/cosuno"
 }
