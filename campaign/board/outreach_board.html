@@ -61,6 +61,7 @@ td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
 .banner{margin:8px 0;padding:10px 12px;border-radius:8px;background:var(--busy-bg);font-size:14px}
 a{color:var(--accent)}
 [hidden]{display:none!important}
+.f-high{background:var(--ok-bg);color:var(--ok)} .f-medium{background:var(--due-bg);color:var(--due)} .f-low{background:var(--calm-bg);color:var(--calm)} .f-unknown{background:var(--calm-bg);color:var(--calm)}
 @media (max-width:560px){.qrow{grid-template-columns:30px minmax(0,1fr)}.qctl{grid-column:1/-1;justify-content:flex-start}}
 </style>
 
@@ -150,6 +151,9 @@ fetch("board.json").then(r=>r.json()).then(b=>{
     if(r.role)m.append(E("span",null,r.role));
     if(r.location)m.append(E("span",null,r.location));
     b.append(m);
+    if(r.fit){const f=E("div","qmeta");
+      [["Hire as employee",r.fit.employee_rating],["Hire as consultant",r.fit.consultant_rating]].forEach(([l,v])=>{if(v)f.append(E("span","pill f-"+v,l+": "+v))});
+      b.append(f);if(r.fit.one_line)b.append(E("div","qwhy",r.fit.one_line));}
     if(r.why)b.append(E("div","qwhy",r.why));
     const ju=safe(r.job_url); if(ju){const a=E("a",null,"Job post ↗");a.href=ju;a.target="_blank";a.rel="noopener";a.style.fontSize="13px";b.append(a)}
     row.append(b);

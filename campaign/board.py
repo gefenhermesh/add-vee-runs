@@ -94,7 +94,11 @@ def next_runs(state):
                 "label": RUN_LABEL.get(p.get("status"), p.get("status")), "position": pos,
                 "track": "job" if p.get("track") == "seo_job" else "prospect",
                 "role": job.get("title"), "location": job.get("location"), "job_url": job.get("url"),
+                "fit": {k: (wf.get(p["slug"]) or {}).get(k) for k in ("employee_rating", "consultant_rating", "one_line", "checked")}
+                       if p["slug"] in wf else None,
                 "why": (lambda w: w if len(w) <= 240 else w[:237].rsplit(" ", 1)[0] + "…")(p.get("reason") or ""), "stage": p.get("stage")}
+    wf_p = os.path.join(HERE, "scout", "work_fit.json")
+    wf = json.load(open(wf_p)) if os.path.exists(wf_p) else {}
     ps = state["prospects"]
     now = [item(p) for p in ps if p.get("status") in ("starting", "running", "released", "waiting_gate", "paused", "stuck")]
     waiting = [p for p in ps if p.get("status") in ("approved_waiting", "queued")]
