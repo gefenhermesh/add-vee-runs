@@ -32,12 +32,12 @@ At most ~15 Bright Data requests for this company. Plain fetches and WebSearch f
 7. Optional AI-visibility hint: you can't query ChatGPT; skip unless Bright Data offers it easily. Never for outreach use.
 8. Situation estimate (3-6 sentences): stage, what is changing, where heading. Thin company -> short + low confidence.
 9. Outreach angle: ONE concrete, citable hook (e.g. the round + a specific gap; a competitor's "vs" page targeting them; the SEO/GEO job post).
-9b. **Work fit for the sponsor (sponsor, 2026-11-29):** where the team sits and whether a Latin America-based person could work with them, as an employee or as a consultant/agency. From step 3's job board and the careers page: HQ, other offices, remote policy (quote it), how many open roles are remote and where they're open to (US only, Americas, anywhere), marketing team shape, and any sign they use outside agencies/freelancers for marketing. Rate `employee_rating` and `consultant_rating` high/medium/low (high = remote roles open to the Americas/anywhere, a distributed team, or visible outside help; low = all office-based in one country, no outside help) and write a plain `one_line`. Put it in scout.json as `work_fit` ({hq, offices, remote_policy, open_roles_remote, marketing_team, contractor_signals, employee_rating, consultant_rating, one_line, sources, checked}); the manager copies it to `campaign/scout/work_fit.json`, which the Outreach Board's Next runs tab shows. Facts only, "unknown" rather than a guess.
+9b. **Work fit for the sponsor (sponsor, 2026-11-29):** where the team sits and whether a Latin America-based person could work with them, as an employee or as a consultant/agency. From step 3's job board and the careers page: HQ, other offices, remote policy (quote it), how many open roles are remote and where they're open to (US only, Americas, anywhere), marketing team shape, and any sign they use outside agencies/freelancers for marketing. Rate `employee_rating` and `consultant_rating` high/medium/low (high = remote roles open to the Americas/anywhere, a distributed team, or visible outside help; low = all office-based in one country, no outside help) and write a plain `one_line`. Put it in scout.json as `work_fit` ({hq, offices, remote_policy, open_roles_remote, marketing_team, contractor_signals, employee_rating, consultant_rating, one_line, sources, checked}); the Outreach Board's Next runs tab reads it from there (board.py). **Required for every recon**, the same as the SEO need. Facts only, "unknown" rather than a guess.
 10. LinkedIn items the sponsor should check personally (logged-in People tab), only if they matter.
 
 ## Output: write /home/user/add-vee-runs/companies/<slug>/scout.json (create dir). JSON with at least:
 {
- "scout_version": 4,
+ "scout_version": 6,
  "reply_odds": {"rating": "high|medium|low", "why": "..."},   (SCOUT.md "Reply odds": SEO need + someone to write to + growing + can pay; a developed blog or an agency is a plus, not a minus)
  "brightdata_requests": 0,
  "company": "...", "domain": "...", "slug": "...", "scouted": "2026-11-19",
@@ -53,6 +53,8 @@ At most ~15 Bright Data requests for this company. Plain fetches and WebSearch f
  "jobs": {...},
  "contacts": [{"name": "...", "role": "...", "email": null or "...", "email_verified": false, "source": "...", "recipient_rank": 1}],
  "outreach_angle": {"hook": "...", "source": "...", "date": "..."},
+ "moment_read": {...per SCOUT.md "Sensing the moment"...},
+ "work_fit": {"hq": "...", "offices": [...], "remote_policy": "...", "open_roles_remote": "...", "marketing_team": "...", "contractor_signals": "...", "employee_rating": "high|medium|low|unknown", "consultant_rating": "high|medium|low|unknown", "one_line": "...", "sources": ["..."], "checked": "YYYY-MM-DD"},   (step 9b)
  "seo_need": {"rating": "high|medium|low", "buyer_research": "...", "competitors": [{"name": "...", "seo_investment": "...", "evidence_url": "..."}], "serp_checks": [{"query": "...", "top_results": ["..."], "date": "..."}], "cost_of_absence": "...", "why_not_yet": "...", "evidence": [...]},
  "features": { every key of learn.FEATURES; feature seo_need = seo_need.rating },
  "sources": [{"url": "...", "date": "YYYY-MM-DD or 'accessed 2026-11-19'", "kind": "direct|inferred|unverified", "result": "what it returned / failed"}],

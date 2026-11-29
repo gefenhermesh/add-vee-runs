@@ -69,6 +69,14 @@ def problems(rec):
                     out.append("moment_read needs at least two signals, each with signal, source and date")
                 if feats.get("moment") != mr.get("stage"):
                     out.append("feature moment must equal moment_read.stage")
+            if rec.get("scout_version", 0) >= 6:  # RECON_BRIEF 9b: work fit for the sponsor (sponsor, 2026-11-29)
+                wf = rec.get("work_fit") or {}
+                for k in ("employee_rating", "consultant_rating"):
+                    if wf.get(k) not in ("high", "medium", "low", "unknown"):
+                        out.append(f"work_fit.{k} must be high/medium/low/unknown (RECON_BRIEF 9b)")
+                out += [f"work_fit.{k} missing (RECON_BRIEF 9b)" for k in ("hq", "remote_policy", "open_roles_remote", "contractor_signals", "one_line", "checked") if not wf.get(k)]
+                if not wf.get("sources"):
+                    out.append("work_fit.sources missing (RECON_BRIEF 9b)")
             if not isinstance(rec.get("brightdata_requests"), int):
                 out.append("brightdata_requests (int) missing: count them (SCOUT.md: Bright Data budget)")
         if feats.get("seo_need") != need.get("rating"):

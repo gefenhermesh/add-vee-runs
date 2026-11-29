@@ -99,6 +99,16 @@ def next_runs(state):
                 "why": (lambda w: w if len(w) <= 240 else w[:237].rsplit(" ", 1)[0] + "…")(p.get("reason") or ""), "stage": p.get("stage")}
     wf_p = os.path.join(HERE, "scout", "work_fit.json")
     wf = json.load(open(wf_p)) if os.path.exists(wf_p) else {}
+    # New scout picks carry their own work_fit in companies/<slug>/scout.json (RECON_BRIEF 9b); it wins when newer.
+    for p in state["prospects"]:
+        sp = os.path.join(os.path.dirname(HERE), "companies", p["slug"], "scout.json")
+        if os.path.exists(sp):
+            try:
+                w = json.load(open(sp)).get("work_fit")
+            except (ValueError, AttributeError):
+                w = None
+            if isinstance(w, dict) and (w.get("checked") or "") >= ((wf.get(p["slug"]) or {}).get("checked") or ""):
+                wf[p["slug"]] = w
     ps = state["prospects"]
     now = [item(p) for p in ps if p.get("status") in ("starting", "running", "released", "waiting_gate", "paused", "stuck")]
     waiting = [p for p in ps if p.get("status") in ("approved_waiting", "queued")]
