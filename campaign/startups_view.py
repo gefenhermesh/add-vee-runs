@@ -19,7 +19,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 OUT = os.path.join(HERE, "scout", "tracker", "startups.json")
 
-RUNNING = {"running", "released", "waiting_gate", "paused"}
+RUNNING = {"starting", "running", "released", "waiting_gate", "paused", "stuck"}
 
 
 def links_for(slug):
