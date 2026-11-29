@@ -1074,16 +1074,22 @@
    "source": "scout",
    "track": "seo_job",
    "job": {
-    "title": "Organic Growth Manager (SEO & AI Search)",
-    "url": "https://jobs.ashbyhq.com/cosuno/f8a6a8d8-30a7-4450-b55b-70f98bbef552",
+    "title": "Organic Growth & Content Manager (m/f/d)",
+    "url": "https://jobs.ashbyhq.com/cosuno/cef58f9d-3b4c-49b4-a343-83c17adee058",
     "linkedin_url": "https://de.linkedin.com/jobs/view/organic-growth-manager-seo-ai-search-at-cosuno-4484715526",
     "posted": "2026-10-28 (LinkedIn); Ashby publishedAt shows 2026-11-24 (republished)",
-    "location": "Berlin (Kreuzberg office) or fully remote",
+    "location": "Berlin or remote",
     "compensation": "EUR 60K-75K (Ashby)",
     "open_checked": "2026-11-24T16:53:29+00:00",
     "open_check_detail": "jobs.py check-open: open (post open; role on Ashby board cosuno)",
     "seniority": "manager (mid; first organic/content hire, 'build the function from the ground up'); requires native-level German",
-    "reports_to": "not stated; inferred the Marketing Lead ('one of the first members of a growing marketing team')"
+    "reports_to": "not stated; inferred the Marketing Lead ('one of the first members of a growing marketing team')",
+    "previous": {
+     "title": "Organic Growth Manager (SEO & AI Search)",
+     "url": "https://jobs.ashbyhq.com/cosuno/f8a6a8d8-30a7-4450-b55b-70f98bbef552",
+     "gone": "2026-11-29 (404)"
+    },
+    "reposted": "2026-11-26"
    },
    "priority": 1,
    "queue_rank": 2,

@@ -255,3 +255,4 @@ Queue: 400 longlist + 36 hand leads added or merged.
 - 2026-11-29T05:01:32Z sponsor: no agreement measure; the repeat only strengthens conclusions (pooled sample, as the guides recommend). Relayed to the engineer session for PR #40.
 - 2026-11-29T05:06:52Z sponsor merged #37 #39 #40 (via manager). Opened add-vee #41: outreach with the Conversation Scorecard (email 1 conversation bullet from SC- claims, scorecard crop or Diagnosis tiles; follow-ups lead with the scorecard, build it for older threads). Merge is the sponsor's (manager's merge was blocked by the permission check).
 - 2026-11-29T05:10:02Z sponsor: 'Merge'. add-vee #41 merged.
+- 2026-11-29T06:06:49Z cosuno: Loop B done (220 CONFIRMED, 3 rounds), Report SrjmxD5iTEfW87HdyaGhWB, Conversation Scorecard E54FhVzF5nLtftKNaqUCHh; Loop C running. Job re-posted 2026-11-26 as 'Organic Growth & Content Manager (m/f/d)' (old post 404); email goes to the live title, angle organic growth/AI search.
