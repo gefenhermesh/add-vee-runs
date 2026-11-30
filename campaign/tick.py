@@ -175,7 +175,22 @@ def plan(state, sessions, now):
             def key(p):
                 return (p.get("queue_rank") or 999, 0 if p.get("status") == "approved_waiting" else 1, -int(p.get("priority") or 0),
                         (p.get("gate_approval") or {}).get("ts") or "9", (p.get("gate_approval") or {}).get("order", 0))
-            p = sorted(waiting, key=key)[0]
+            ranked = sorted(waiting, key=key)
+            p = ranked[0]
+            # Sponsor, 2026-11-30: once the remote-friendly SEO-job startups are done (queue ranks up to
+            # job_mix.protected_through_rank), the rest of the SEO-job backlog mixes in at job_mix.max_per_7d a week
+            # among the scout picks. A job company past that rank waits while the week's quota is used, unless no
+            # scout pick is waiting (never idle the line).
+            mix = state["settings"].get("job_mix") or {}
+            if mix:
+                def started(q):
+                    ts = q.get("started_at") or q.get("released_at")
+                    return ts and (now - parse(ts)).days < 7
+                used = sum(1 for q in state["prospects"] if q.get("track") == "seo_job" and started(q))
+                def held(q):
+                    return (q.get("track") == "seo_job" and (q.get("queue_rank") or 999) > mix.get("protected_through_rank", 0)
+                            and used >= mix.get("max_per_7d", 2))
+                p = next((q for q in ranked if not held(q)), p)
             if p["status"] == "approved_waiting":
                 actions.append({"do": "release_gate", "slug": p["slug"], "session_id": p.get("session_id"),
                                 "branch": f"campaign/{p['slug']}", **(p.get("gate_approval") or {})})

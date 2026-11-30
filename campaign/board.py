@@ -164,6 +164,10 @@ def next_runs(state):
     key = lambda p: (p.get("queue_rank") or 999, 0 if p.get("status") == "approved_waiting" else 1, -int(p.get("priority") or 0),
                      (p.get("gate_approval") or {}).get("ts") or "9", (p.get("gate_approval") or {}).get("order", 0))
     queue = [item(p, i + 1) for i, p in enumerate(sorted(waiting, key=key))]
+    mix = state["settings"].get("job_mix") or {}
+    for r, p in zip(queue, sorted(waiting, key=key)):
+        if mix and p.get("track") == "seo_job" and (p.get("queue_rank") or 999) > mix.get("protected_through_rank", 0):
+            r["label"] += f" · SEO-job backlog: {mix.get('max_per_7d', 2)} a week among the scout picks"
     proposed = [item(p) for p in ps if p.get("status") == "proposed"]
     proposed.sort(key=lambda r: (r["track"] != "job", r["company"].lower()))
     qc = state["settings"].get("queue_control") or {}
