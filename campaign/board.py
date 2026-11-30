@@ -9,6 +9,7 @@ any send, reply, draft or decision, then republish the artifact.
 import datetime as dt
 import json
 import os
+import re
 import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
@@ -76,7 +77,51 @@ def build(state, at):
             })
     order = {"replied": 0, "you_send": 1, "scheduled_send": 2, "due": 2, "drafting": 3, "waiting": 4, "scheduled": 5, "done": 6}
     rows.sort(key=lambda r: (order.get(r["state"], 9), r["next_due"] or "9999"))
-    return {"updated_at": fu.iso(at), "rows": rows, "email1_waiting": waiting_email1, "next_runs": next_runs(state)}
+    return {"updated_at": fu.iso(at), "rows": rows, "email1_waiting": waiting_email1, "next_runs": next_runs(state),
+            "needs_you": needs_you(state)}
+
+
+ART = re.compile(r"https://claude\.ai/artifact/[A-Za-z0-9]+")
+
+
+def needs_you(state):
+    """Everything waiting on the sponsor, as decision cards for the board's "Needs you" tab (sponsor, 2026-11-30:
+    "make it visible in the artifact so I can engage, track and approve without asking you"). Each card has a stable
+    id; the tab writes the sponsor's choice to the db doc decisions/<id>, and campaign/decisions.py hands it to the
+    manager on the next tick. Kinds: gate (Gate 1-2), send (email-1 send time), verify (address check), question."""
+    out = []
+    sq = {q["slug"] for q in state.get("send_queue", [])}
+    root = os.path.dirname(HERE)
+    for p in state["prospects"]:
+        slug, name, st = p["slug"], p.get("company") or p["slug"], p.get("status")
+        job = p.get("job") or {}
+        if st == "waiting_gate":
+            links = []
+            sp = os.path.join(root, "companies", slug, "status.json")
+            if os.path.exists(sp):
+                links = ART.findall(open(sp).read())
+            out.append({"id": f"gate-{slug}", "kind": "gate", "slug": slug, "company": name,
+                        "title": f"{name}: Gate 1-2 approval", "detail": (job.get("title") or "") + (" · " + job["location"] if job.get("location") else ""),
+                        "links": [{"label": "Scope & Prompts", "url": u} for u in links[:1]],
+                        "options": ["Approve", "Request changes"]})
+        elif st in ("done", "sent") and p.get("draft_id") and not p.get("threads"):
+            ev = p.get("email_verified") or {}
+            if slug in sq:
+                continue
+            if ev.get("result") == "deliverable":
+                out.append({"id": f"send-{slug}", "kind": "send", "slug": slug, "company": name,
+                            "title": f"{name}: when to send email 1", "detail": f"To {ev.get('address')} (Hunter verified). Draft in Gmail.",
+                            "links": [], "options": ["Next weekday 09:00 their time", "Hold"], "allow_time": True})
+            else:
+                out.append({"id": f"verify-{slug}", "kind": "verify", "slug": slug, "company": name,
+                            "title": f"{name}: address not verified", "detail": p.get("draft_note") or "",
+                            "links": [], "options": ["Check with Hunter", "Hold"]})
+    for q in state.get("open_questions", []):
+        out.append({"id": f"q-{q['id']}", "kind": "question", "slug": q.get("slug"), "company": q.get("slug"),
+                    "title": q["text"], "detail": "", "links": [], "options": q.get("options", []), "allow_note": True})
+    order = {"gate": 0, "question": 1, "send": 2, "verify": 3}
+    out.sort(key=lambda c: order.get(c["kind"], 9))
+    return out
 
 
 RUN_LABEL = {"starting": "Starting", "running": "Running", "released": "Running (gate approved)", "waiting_gate": "Waiting for your Gate 1-2",

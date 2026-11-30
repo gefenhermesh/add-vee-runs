@@ -60,6 +60,14 @@ td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
 .note{font-size:13px;color:var(--muted);margin:6px 0 0;max-width:70ch}
 .banner{margin:8px 0;padding:10px 12px;border-radius:8px;background:var(--busy-bg);font-size:14px}
 a{color:var(--accent)}
+.ny{display:flex;flex-direction:column;gap:10px}
+.nycard{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 16px;display:grid;gap:8px}
+.nycard.done{border-color:var(--ok)}
+.nykind{font:600 11px var(--body);letter-spacing:.06em;text-transform:uppercase;color:var(--you)}
+.nytitle{font-weight:600;overflow-wrap:anywhere}
+.nyopts{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.nyopts input[type=text],.nyopts input[type=datetime-local]{font:inherit;padding:5px 8px;border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--fg);min-width:0;max-width:100%}
+.nychosen{font-size:14px;background:var(--ok-bg);color:var(--fg);border-radius:8px;padding:8px 10px}
 [hidden]{display:none!important}
 .f-high{background:var(--ok-bg);color:var(--ok)} .f-medium{background:var(--due-bg);color:var(--due)} .f-low{background:var(--calm-bg);color:var(--calm)} .f-unknown{background:var(--calm-bg);color:var(--calm)}
 @media (max-width:560px){.qrow{grid-template-columns:30px minmax(0,1fr)}.qctl{grid-column:1/-1;justify-content:flex-start}}
@@ -69,10 +77,17 @@ a{color:var(--accent)}
 <h1>Outreach board</h1>
 <p class="updated" id="updated">Loading…</p>
 <div class="tabs" role="tablist">
-<button class="tab" role="tab" id="t-fu" aria-selected="true" aria-controls="p-fu">Follow-ups</button>
+<button class="tab" role="tab" id="t-ny" aria-selected="true" aria-controls="p-ny">Needs you <span id="ny-n"></span></button>
+<button class="tab" role="tab" id="t-fu" aria-selected="false" aria-controls="p-fu">Follow-ups</button>
 <button class="tab" role="tab" id="t-runs" aria-selected="false" aria-controls="p-runs">Next add-vee runs</button>
 </div>
-<section id="p-fu" role="tabpanel" aria-labelledby="t-fu">
+<section id="p-ny" role="tabpanel" aria-labelledby="t-ny">
+<h2>Waiting for your decision</h2>
+<p class="note">Choose here instead of in chat. Your choice is saved at once; the campaign manager carries it out at its next hourly check (approval files, scheduled sends, Hunter checks) and the card then disappears.</p>
+<div id="ny-msg"></div>
+<div class="ny" id="ny-list"></div>
+</section>
+<section id="p-fu" role="tabpanel" aria-labelledby="t-fu" hidden>
 
 <h2>Needs you</h2>
 <div class="attn" id="attn"><p class="empty">Loading…</p></div>
@@ -132,7 +147,7 @@ fetch("board.json").then(r=>r.json()).then(b=>{
 
 // --- Next runs tab: the sponsor's view and control of the audit line (control/queue in the db; applied by queue_control.py each tick)
 (function(){
-  const tabs=[["t-fu","p-fu"],["t-runs","p-runs"]];
+  const tabs=[["t-ny","p-ny"],["t-fu","p-fu"],["t-runs","p-runs"]];
   function show(id){tabs.forEach(([t,p])=>{document.getElementById(t).setAttribute("aria-selected",String(t===id));document.getElementById(p).hidden=t!==id});try{localStorage.setItem("board.tab",id)}catch(e){}}
   tabs.forEach(([t])=>document.getElementById(t).addEventListener("click",()=>show(t)));
   try{const t=localStorage.getItem("board.tab");if(t&&document.getElementById(t))show(t)}catch(e){}
@@ -206,6 +221,55 @@ fetch("board.json").then(r=>r.json()).then(b=>{
     db=await (window.claude&&window.claude.use?window.claude.use("db"):null);
     if(db){const t=setTimeout(()=>{},10000);try{const snap=await db.doc("control/queue").get();clearTimeout(t);saved=snap.exists?snap.data():null}catch(e){clearTimeout(t)}}
     reset();
+  }).catch(()=>{});
+})();
+
+// --- Needs you tab: the sponsor's decisions, saved to db decisions/<card id>; applied by the manager each tick.
+(function(){
+  const E=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+  const safe=u=>typeof u==="string"&&u.startsWith("https://")?u:null;
+  const KIND={gate:"Gate 1-2",send:"Send time",verify:"Address",question:"Question"};
+  let cards=[],saved={},db=null,busy=false;
+  function render(){
+    const L=document.getElementById("ny-list");L.replaceChildren();
+    const open=cards.filter(c=>!saved[c.id]);
+    document.getElementById("ny-n").textContent=open.length?"("+open.length+")":"";
+    if(!cards.length){L.append(E("p","empty","Nothing is waiting on you right now."));return}
+    cards.forEach(c=>{
+      const s=saved[c.id];const card=E("div","nycard"+(s?" done":""));
+      card.append(E("div","nykind",KIND[c.kind]||c.kind));card.append(E("div","nytitle",c.title));
+      if(c.detail)card.append(E("div","who",c.detail));
+      (c.links||[]).forEach(l=>{const u=safe(l.url);if(u){const a=E("a",null,l.label+" ↗");a.href=u;a.target="_blank";a.rel="noopener";card.append(a)}});
+      if(s){const d=E("div","nychosen","Your choice: "+s.choice+(s.note?" · "+s.note:"")+(s.when?" · "+new Date(s.when).toLocaleString():"")+". Applies at the next hourly check.");card.append(d);
+        const ch=E("button","qb","Change");ch.type="button";ch.disabled=!db||busy;ch.onclick=()=>{delete saved[c.id];render()};card.append(ch);}
+      else{
+        const o=E("div","nyopts");let note=null,when=null;
+        if(c.allow_note||c.kind==="gate"){note=document.createElement("input");note.type="text";note.placeholder=c.kind==="gate"?"What to change (only for Request changes)":"Note (optional)";note.setAttribute("aria-label","Note for "+c.title);}
+        if(c.allow_time){when=document.createElement("input");when.type="datetime-local";when.setAttribute("aria-label","Send at (your local time)");}
+        (c.options||[]).forEach(opt=>{const b=E("button","qb"+(/approve|keep|send|next/i.test(opt)?" rel":""),opt);b.type="button";b.disabled=!db||busy;
+          b.onclick=()=>save(c,opt,note&&note.value.trim(),null);o.append(b)});
+        if(when){const b=E("button","qb rel","Send at this time");b.type="button";b.disabled=!db||busy;b.onclick=()=>{if(!when.value){when.focus();return}save(c,"Send at a set time",null,new Date(when.value).toISOString())};o.append(when,b)}
+        if(note)o.append(note);
+        card.append(o);
+      }
+      L.append(card);
+    });
+    const m=document.getElementById("ny-msg");m.replaceChildren();
+    if(!db)m.append(E("div","banner","Sign in to claude.ai to make choices here. You can still see what's waiting."));
+  }
+  async function save(c,choice,note,when){
+    if(!db||busy)return;if(c.kind==="gate"&&choice==="Request changes"&&!note){alert("Say what to change in the note box first.");return}
+    busy=true;render();
+    const doc={card:c.id,kind:c.kind,slug:c.slug||null,choice,note:note||null,when:when||null,at:new Date().toISOString()};
+    try{await db.doc("decisions/"+c.id).set(doc);saved[c.id]=doc}catch(e){document.getElementById("ny-msg").replaceChildren(E("div","banner","Couldn't save ("+(e&&e.code||"error")+"). Try again."))}
+    finally{busy=false;render()}
+  }
+  fetch("board.json").then(r=>r.json()).then(async b=>{
+    cards=b.needs_you||[];render();
+    db=await (window.claude&&window.claude.use?window.claude.use("db"):null);render();
+    if(db){const t=setTimeout(()=>{},10000);
+      db.collection("decisions").onSnapshot(snap=>{clearTimeout(t);const ids=new Set(cards.map(c=>c.id));saved={};
+        snap.docs.forEach(d=>{const x=d.data();if(ids.has(d.id)&&!x.applied_at)saved[d.id]=x});render()},()=>clearTimeout(t));}
   }).catch(()=>{});
 })();
 </script>

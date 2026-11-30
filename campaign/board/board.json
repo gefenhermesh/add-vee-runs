@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30T14:33:44+00:00",
+ "updated_at": "2026-11-30T15:29:08+00:00",
  "rows": [
   {
    "company": "Vega Security",
@@ -340,6 +340,25 @@
     "stage": null
    },
    {
+    "slug": "enspired",
+    "company": "enspired",
+    "status": "proposed",
+    "label": "Found, not released",
+    "position": null,
+    "track": "job",
+    "role": "Senior Content Expert (f/m/x)",
+    "location": "Vienna (Wien 1120), Austria; Recruitee flags it hybrid (remote false, hybrid true, on_site false); full-time permanent; salary from EUR 63,000 gross a year",
+    "job_url": "https://enspired.recruitee.com/o/senior-content-expert-fmx",
+    "fit": {
+     "employee_rating": "low",
+     "consultant_rating": "low",
+     "one_line": "Vienna hybrid content/SEO role paying EUR 63k+, not workable from Latin America as an employee unless they bend on location; some roles are flagged remote, but no sign of outside marketing help, so a consultant angle is a long shot.",
+     "checked": "2026-11-30"
+    },
+    "why": "Vienna B2B energy-tech scale-up (AI-driven trading/optimisation of grid-scale batteries in ~10 European markets; Series B extended to \u20ac40M+ in Oct 2025) posted a senior content role today that owns the website, blog, SEO approach and\u2026",
+    "stage": null
+   },
+   {
     "slug": "geomiq",
     "company": "Geomiq",
     "status": "proposed",
@@ -623,5 +642,139 @@
   "max_running": 1,
   "applied_control_at": null,
   "hold_until": null
- }
+ },
+ "needs_you": [
+  {
+   "id": "gate-yipitdata",
+   "kind": "gate",
+   "slug": "yipitdata",
+   "company": "YipitData",
+   "title": "YipitData: Gate 1-2 approval",
+   "detail": "Organic Growth Manager, SEO & AEO \u00b7 US remote (NYC HQ; Greenhouse 'US Remote'; Wellfound says 'Remote (Everywhere)', no visa sponsorship, no relocation)",
+   "links": [
+    {
+     "label": "Scope & Prompts",
+     "url": "https://claude.ai/artifact/6KzKFgPtrF3NKNovSyFWQ7"
+    }
+   ],
+   "options": [
+    "Approve",
+    "Request changes"
+   ]
+  },
+  {
+   "id": "gate-telnyx",
+   "kind": "gate",
+   "slug": "telnyx",
+   "company": "Telnyx",
+   "title": "Telnyx: Gate 1-2 approval",
+   "detail": "Off-Page AEO/SEO Manager (Remote) \u00b7 United States - Remote (Greenhouse office 'United States - Remote'; the JD names no other countries)",
+   "links": [
+    {
+     "label": "Scope & Prompts",
+     "url": "https://claude.ai/artifact/M6u6Cvn3H2H9F2sxyJbi18"
+    }
+   ],
+   "options": [
+    "Approve",
+    "Request changes"
+   ]
+  },
+  {
+   "id": "q-telnyx-scope",
+   "kind": "question",
+   "slug": "telnyx",
+   "company": "telnyx",
+   "title": "Telnyx scope: keep IoT and Model Inference (56 of 216 questions), or drop them? Manager recommends keeping both: inference is Telnyx's new AI positioning, and thin third-party coverage there is itself an off-page finding.",
+   "detail": "",
+   "links": [],
+   "options": [
+    "Keep both (approve as is)",
+    "Drop IoT",
+    "Drop both"
+   ],
+   "allow_note": true
+  },
+  {
+   "id": "q-gambit-address",
+   "kind": "question",
+   "slug": "gambit-security",
+   "company": "gambit-security",
+   "title": "Gambit follow-up: what address did email 1 actually go to? The campaign has morgancole@gambit.security, but the Gmail connector drops dots, so it may have been morgan.cole@. Check your Sent folder.",
+   "detail": "",
+   "links": [],
+   "options": [
+    "morgancole@gambit.security",
+    "morgan.cole@gambit.security"
+   ],
+   "allow_note": true
+  },
+  {
+   "id": "send-cosuno",
+   "kind": "send",
+   "slug": "cosuno",
+   "company": "Cosuno",
+   "title": "Cosuno: when to send email 1",
+   "detail": "To rena.smidt@cosuno.de (Hunter verified). Draft in Gmail.",
+   "links": [],
+   "options": [
+    "Next weekday 09:00 their time",
+    "Hold"
+   ],
+   "allow_time": true
+  },
+  {
+   "id": "send-kraken",
+   "kind": "send",
+   "slug": "kraken",
+   "company": "Kraken",
+   "title": "Kraken: when to send email 1",
+   "detail": "To darius.tabatabai@kraken.com (Hunter verified). Draft in Gmail.",
+   "links": [],
+   "options": [
+    "Next weekday 09:00 their time",
+    "Hold"
+   ],
+   "allow_time": true
+  },
+  {
+   "id": "verify-reducto",
+   "kind": "verify",
+   "slug": "reducto",
+   "company": "Reducto",
+   "title": "Reducto: address not verified",
+   "detail": "Adit Abraham, CEO: address is a guess. Address not verified yet",
+   "links": [],
+   "options": [
+    "Check with Hunter",
+    "Hold"
+   ]
+  },
+  {
+   "id": "verify-synthesia",
+   "kind": "verify",
+   "slug": "synthesia",
+   "company": "Synthesia",
+   "title": "Synthesia: address not verified",
+   "detail": "Borys Khodan, VP of Marketing: address is a guess. Address not verified yet",
+   "links": [],
+   "options": [
+    "Check with Hunter",
+    "Hold"
+   ]
+  },
+  {
+   "id": "verify-cognism",
+   "kind": "verify",
+   "slug": "cognism",
+   "company": "Cognism",
+   "title": "Cognism: address not verified",
+   "detail": "James Bradbury, VP Performance Marketing: address is a guess. Address not verified yet",
+   "links": [],
+   "options": [
+    "Check with Hunter",
+    "Hold"
+   ]
+  }
+ ]
 }
