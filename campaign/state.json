@@ -2051,6 +2051,51 @@
         "reports_to": "not named in JD: 'Report monthly to the leadership team'. At a ~70-person company with no marketing leader found, most likely the founder-CEO Sam Al-Mukhtar (inferred)"
       },
       "priority": 1
+    },
+    {
+      "slug": "enspired",
+      "company": "enspired",
+      "domain": "enspired-trading.com",
+      "status": "proposed",
+      "b2b": true,
+      "reason": "Vienna B2B energy-tech scale-up (AI-driven trading/optimisation of grid-scale batteries in ~10 European markets; Series B extended to €40M+ in Oct 2025) posted a senior content role today that owns the website, blog, SEO approach and the move to AI discovery/AEO. Content-led title, but SEO and AEO are explicitly owned, and the site has gaps an audit can show (country pages missing from the sitemap, thin internal linking).",
+      "gating_rating": "seo_job_opening",
+      "features": {
+        "remote_hiring": "office",
+        "moment": "hiring_seo",
+        "industry": "energy_tech",
+        "stage": "series_b",
+        "situation": "scaling",
+        "size_band": "51_200",
+        "geo": "eu",
+        "marketing_gating": "sweet_spot",
+        "trigger": "job_post",
+        "finding_pattern": "unknown",
+        "recipient_role": "other",
+        "ask_track": "job_application",
+        "opener_type": "their_words",
+        "email_variant": "v4_two_images",
+        "subject_style": "how_ai_sees_x",
+        "send_slot": "sun_thu_morning_local",
+        "contact_verified": "no",
+        "buying_journey": "committee",
+        "seo_need": "medium"
+      },
+      "source": "scout",
+      "track": "seo_job",
+      "job": {
+        "title": "Senior Content Expert (f/m/x)",
+        "url": "https://enspired.recruitee.com/o/senior-content-expert-fmx",
+        "linkedin_url": "https://at.linkedin.com/jobs/view/senior-content-expert-at-enspired-4496314812",
+        "posted": "2026-11-30",
+        "board_published": "2026-11-30",
+        "location": "Vienna (Wien 1120), Austria; Recruitee flags it hybrid (remote false, hybrid true, on_site false); full-time permanent; salary from EUR 63,000 gross a year",
+        "open_checked": "2026-11-30T14:47:55+00:00",
+        "open_check_note": "jobs.py check-open (no --key) on the LinkedIn URL: 'open' at 2026-11-30T14:47:30Z (company_board null: jobs.py doesn't detect Recruitee); on the company's own Recruitee post: 'open' at 2026-11-30T14:47:55Z. The Recruitee API lists the role (published 2026-11-30T07:34Z, created 2026-10-07). LinkedIn guest JD: 5 hours old, first 25 applicants, Mid-Senior level.",
+        "seniority": "senior, hands-on IC ('a hands-on senior role'); 5+ years in B2B content marketing, content strategy, SEO or a comparable role",
+        "reports_to": "not named in the JD ('As part of our handpicked marketing team'); the marketing lead couldn't be verified. Leadership page lists no CMO; Chief Commercial Officer Jürgen Pfalzer is the closest C-level (inferred). LinkedIn names the job poster as Dieter Hoeller (role unknown, likely recruiting; not looked up further)."
+      },
+      "priority": 1
     }
   ],
   "rules": {

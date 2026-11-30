@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30T14:33:44+00:00",
+ "updated_at": "2026-11-30T14:52:18+00:00",
  "hold_until": null,
  "rows": [
   {
@@ -326,6 +326,23 @@
    "reason": "Belgian developer-security unicorn ($60M Series B at $1B, Jan 2026) hiring a Content Engineer whose JD is SEO work: programmatic SEO, AI content workflows, Google + AI search, technical SEO, internal linking, refreshing underperforming pages. Contested category (Snyk runs a 'Snyk"
   },
   {
+   "slug": "enspired",
+   "company": "enspired",
+   "domain": "enspired-trading.com",
+   "role": "Senior Content Expert (f/m/x)",
+   "job_url": "https://enspired.recruitee.com/o/senior-content-expert-fmx",
+   "location": "Vienna (Wien 1120), Austria; Recruitee flags it hybrid (remote false, hybrid true, on_site false); full-time permanent; salary from EUR 63,000 gross a year",
+   "posted": "2026-11-30",
+   "group": "release",
+   "stage": "Found and checked, audit not started",
+   "queue_position": null,
+   "next": "Reply \"release enspired\" to start its audit",
+   "owner": "you",
+   "links": {},
+   "apply_note": "Apply after email 1 goes out",
+   "reason": "Vienna B2B energy-tech scale-up (AI-driven trading/optimisation of grid-scale batteries in ~10 European markets; Series B extended to \u20ac40M+ in Oct 2025) posted a senior content role today that owns the website, blog, SEO approach and the move to AI discovery/AEO. Content-led titl"
+  },
+  {
    "slug": "geomiq",
    "company": "Geomiq",
    "domain": "geomiq.com",
@@ -402,7 +419,7 @@
   "cognition": "In the add-vee pipeline",
   "collectingcars": "not proposed: consumer (jobs route is B2B tech only, sponsor 2026-11-24). car auctions, SEO Lead London",
   "amenitiz": "In the add-vee pipeline",
-  "hellowatt": "not proposed: consumer (jobs route is B2B tech only, sponsor 2026-11-24). energy, Responsable SEO Paris",
+  "hellowatt": "French energy startup, consumer (households): B2C, French-language role, not proposed",
   "muzz": "not proposed: consumer (jobs route is B2B tech only, sponsor 2026-11-24). dating app, SEO Manager",
   "dalma": "not proposed: consumer (jobs route is B2B tech only, sponsor 2026-11-24). pet insurance, SEO/GEO Manager Berlin",
   "enpal": "not proposed: consumer (jobs route is B2B tech only, sponsor 2026-11-24). solar (large), technical SEO lead",
@@ -462,11 +479,18 @@
   "geomiq": "In the add-vee pipeline",
   "quickmail": "QuickMail: bootstrapped B2B cold-email SaaS, fully remote; Growth Marketer is a generalist experiments role, not SEO-led",
   "ixtbv": "IXT\u00c9: small Dutch startup; GEO growth internship, junior",
+  "sequelio": "VC-backed B2B webinar SaaS; Director of Growth is ABM/demand gen, SEO a minor part: not an SEO opening",
+  "doctify": "VC-backed ($30m+) doctor review platform, London; Senior SEO & GEO role but consumer (patient search): B2C, not proposed",
+  "enspired": "In the add-vee pipeline",
+  "malt": "VC-backed freelance marketplace; apprentice role: junior, not proposed",
+  "helin": "Dutch industrial data platform (60+ staff); Senior Digital Marketing Specialist is general demand gen, not SEO",
+  "smartness": "VC-backed Italian hospitality SaaS; Growth Marketing Manager is paid acquisition, not SEO",
   "gc": "In the add-vee pipeline",
   "kraken": "In the add-vee pipeline",
   "payward": "In the add-vee pipeline",
   "paywardinc": "In the add-vee pipeline",
   "pump": "In the add-vee pipeline",
-  "aikido": "In the add-vee pipeline"
+  "aikido": "In the add-vee pipeline",
+  "enspiredtrading": "In the add-vee pipeline"
  }
 }

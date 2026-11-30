@@ -1,0 +1,402 @@
+{
+ "scout_version": 6,
+ "company": "enspired",
+ "domain": "enspired-trading.com",
+ "slug": "enspired",
+ "scouted": "2026-11-30",
+ "b2b": true,
+ "track": "seo_job",
+ "job": {
+  "title": "Senior Content Expert (f/m/x)",
+  "url": "https://enspired.recruitee.com/o/senior-content-expert-fmx",
+  "linkedin_url": "https://at.linkedin.com/jobs/view/senior-content-expert-at-enspired-4496314812",
+  "posted": "2026-11-30",
+  "board_published": "2026-11-30",
+  "location": "Vienna (Wien 1120), Austria; Recruitee flags it hybrid (remote false, hybrid true, on_site false); full-time permanent; salary from EUR 63,000 gross a year",
+  "open_checked": "2026-11-30T14:47:55+00:00",
+  "open_check_note": "jobs.py check-open (no --key) on the LinkedIn URL: 'open' at 2026-11-30T14:47:30Z (company_board null: jobs.py doesn't detect Recruitee); on the company's own Recruitee post: 'open' at 2026-11-30T14:47:55Z. The Recruitee API lists the role (published 2026-11-30T07:34Z, created 2026-10-07). LinkedIn guest JD: 5 hours old, first 25 applicants, Mid-Senior level.",
+  "seniority": "senior, hands-on IC ('a hands-on senior role'); 5+ years in B2B content marketing, content strategy, SEO or a comparable role",
+  "reports_to": "not named in the JD ('As part of our handpicked marketing team'); the marketing lead couldn't be verified. Leadership page lists no CMO; Chief Commercial Officer Jürgen Pfalzer is the closest C-level (inferred). LinkedIn names the job poster as Dieter Hoeller (role unknown, likely recruiting; not looked up further)."
+ },
+ "source_of_lead": "Daily SEO-jobs route, LinkedIn Austria post 4496314812 (2026-11-30); confirmed on enspired's own Recruitee board enspired.recruitee.com (published 2026-11-30)",
+ "reason": "Vienna B2B energy-tech scale-up (AI-driven trading/optimisation of grid-scale batteries in ~10 European markets; Series B extended to €40M+ in Oct 2025) posted a senior content role today that owns the website, blog, SEO approach and the move to AI discovery/AEO. Content-led title, but SEO and AEO are explicitly owned, and the site has gaps an audit can show (country pages missing from the sitemap, thin internal linking).",
+ "gating_rating": "seo_job_opening",
+ "gating_note": "Hiring the role itself, but it is a content role first: of 8 responsibilities, 2 are SEO/AEO ('Own and advance our SEO approach', 'navigate the shift from traditional search to AI-driven discovery and AEO') plus 'continuously optimized' website/blog; of 10 requirements, 2 are SEO ('solid SEO expertise', curiosity about AEO/AI search). Roughly a quarter SEO/AEO, three quarters editorial/content strategy (thought leadership, reports, case studies, SME interviews). It is still the only search owner visible: no SEO person or agency found. A 'handpicked marketing team' exists (Senior Campaign Expert and Senior Communications Expert roles were posted earlier, now closed), but no marketing lead could be named. Role is Vienna hybrid, EUR 63k+, which limits fit for an Americas-based applicant.",
+ "marketing_leadership": {
+  "status": "couldn't verify",
+  "who": [
+   {
+    "name": "Jürgen Pfalzer",
+    "role": "Chief Commercial Officer (marketing likely sits under commercial; inferred). A WebSearch summary called him chief growth officer.",
+    "kind": "direct (title from enspired-trading.com/about-us, 2026-11-30); marketing ownership inferred"
+   },
+   {
+    "name": "Jürgen Mayerhofer",
+    "role": "CEO & Co-founder",
+    "kind": "direct (enspired-trading.com/about-us, 2026-11-30)"
+   }
+  ],
+  "evidence": [
+   "about-us / team page 2026-11-30: leadership = CEO, CIO, Chief Culture Officer, CCO, COO, CTO, CFO; no CMO or head of marketing listed",
+   "JD: 'As part of our handpicked marketing team' (a team exists; its lead isn't named)",
+   "WebSearch 2026-11-30 for enspired head of marketing / marketing manager / CMO: no named marketing leader; past marketing posts (Senior Campaign Expert, Senior Communications Expert) found on Recruitee/join.com, now removed",
+   "about-us testimonial: Maximiliane Resch started in marketing and moved to sales (a marketing team exists)"
+  ]
+ },
+ "seo_team": {
+  "status": "not found (couldn't verify)",
+  "evidence": [
+   "JD makes this hire the owner of the website, blog and SEO approach (direct)",
+   "No SEO/content staff or agency found on the site or in WebSearch 2026-11-30; logged-in People tab not checked"
+  ]
+ },
+ "situation": {
+  "estimate": "Founded 2020 in Vienna; Series A $8.7M (2021); Series B €25.5M (May 2024, Zouk Capital lead) extended to over €40M (Oct 2025, Future Energy Ventures joined) to expand beyond Europe. Claims 2 GW+ under management, KPMG-certified published portfolio revenues, and country pages for France, Spain, Greece, Italy, Netherlands, Poland, Romania (expansion to Spain/Poland/Greece 2025). 7-person C-suite; headcount not confirmed (inferred 51-200). Content-heavy marketing: blog, case studies, white papers, webinars, podcasts, events, newsletter, on HubSpot CMS.",
+  "kind": "inferred",
+  "confidence": "medium"
+ },
+ "trigger": {
+  "type": "job_post",
+  "detail": "Senior Content Expert (owns content strategy, website/blog, SEO and AEO) posted on Recruitee and LinkedIn Austria 2026-11-30",
+  "date": "2026-11-30",
+  "source": "https://enspired.recruitee.com/o/senior-content-expert-fmx"
+ },
+ "fit_evidence": [
+  {
+   "claim": "JD: own content strategy, website and blog; 'Own and advance our SEO approach'; 'navigate the shift from traditional search to AI-driven discovery and AEO'; 5+ years; EUR 63k+",
+   "kind": "direct",
+   "url": "https://enspired.recruitee.com/o/senior-content-expert-fmx",
+   "date": "2026-11-30"
+  },
+  {
+   "claim": "B2B: customers are BESS owners, developers, IPPs, investors and lenders; considered, high-value contracts (optimisation/tolling, bankability)",
+   "kind": "direct",
+   "url": "https://www.enspired-trading.com/bess",
+   "date": "accessed 2026-11-30"
+  },
+  {
+   "claim": "Series B extended to over €40M, Oct 2025",
+   "kind": "direct",
+   "url": "https://www.enspired-trading.com/press-releases/enspired-extends-series-b-to-over-eur-40-million",
+   "date": "2025-10"
+  },
+  {
+   "claim": "Sitemap (170 URLs: 96 blog, 25 case studies, 16 podcasts, 10 press, 9 webinars) omits the 7 country landing pages linked from the homepage (bess-optimization-france/-spain/-greece/-italy/-netherlands/-poland/-romania); robots.txt points to the non-www sitemap",
+   "kind": "direct",
+   "url": "https://www.enspired-trading.com/sitemap.xml",
+   "date": "accessed 2026-11-30"
+  },
+  {
+   "claim": "Site on HubSpot CMS (hubfs, _hcms, HubSpot CTAs)",
+   "kind": "direct",
+   "url": "https://www.enspired-trading.com/",
+   "date": "accessed 2026-11-30"
+  }
+ ],
+ "site_and_content": {
+  "blog": "95 posts under /blog/ (sitemap); sampled publish dates 2021-05 to 2026-05, latest sitemap lastmod 2026-11-30; mix of market analysis (monthly BESS revenues, country markets, ancillary services), glossary, company news and culture posts",
+  "landing_pages": "/bess (platform, markets, revenues, use cases, FAQ), 7 country pages (not in sitemap), portfolio-performance, research-development, VPPs, case studies (25), white papers, webinars, podcasts, events, press releases",
+  "comparison_pages": "none seen; no 'vs' or alternatives pages",
+  "cms": "HubSpot CMS (hubfs assets, HubSpot CTAs, portal 8789901)"
+ },
+ "blog_signal": {
+  "impression": "partly planned",
+  "reading": [
+   "developed blog: 95 posts under /blog/ (blog_sample.py), 57 with lastmod in the last 12 months",
+   "52% of posts in the 6 main topics (bess, market, power, revenue, grid, monthly)",
+   "no blog taxonomy pages or hub posts in the sitemap",
+   "internal linking weak (own link-aware read of 16 posts spread 2021-2026, main-content block before related-posts cards): 1.1 in-body links to other blog/case-study/white-paper pages on average, 8 of 16 with none",
+   "blog_sample.py couldn't read the post bodies itself (0 of 20 fetched), so the linking figures come from the manual read above"
+  ],
+  "tool": "blog_sample.py enspired-trading.com + manual curl read of 16 posts, 2026-11-30"
+ },
+ "jobs": {
+  "board": "https://enspired.recruitee.com (Recruitee; API /api/offers/), 5 open postings 2026-11-30",
+  "marketing_roles": [
+   "Senior Content Expert (f/m/x), Marketing, Wien, hybrid, published 2026-11-30"
+  ],
+  "other_roles": [
+   "Senior Virtual Power Plant Operations Expert (Vienna; Recruitee 'Remote job'; join.com shows 'Remote (worldwide)'; EUR 85k+)",
+   "Asset Optimization Community Lead (Wien; 'Remote job'; EUR 95k+)",
+   "Senior Sales Expert (Vienna; 'Remote job'; EUR 85k+)",
+   "Open application"
+  ]
+ },
+ "seo_need": {
+  "rating": "medium",
+  "buyer_research": "The buyer set is specialised and fairly small: BESS owners, developers, IPPs, infrastructure funds and lenders choosing a route-to-market optimiser. Choice is relationship- and RFP-led, informed by industry press (Energy-Storage.news, pv magazine), Modo Energy optimiser lists and benchmarks, events and webinars. Search and AI answers matter at the research stage (country market explainers, 'how to choose a BESS optimiser', revenue benchmarks), and grow with each new market enspired enters. Not a G2-style category.",
+  "competitors": [
+   {
+    "name": "Entrix (Munich)",
+    "seo_investment": "medium: ~283 URLs DE/EN, 17 English insight articles plus whitepapers/videos, press pages; sitemap updated 2026-11-26",
+    "evidence_url": "https://www.entrixenergy.com/de/sitemap.xml"
+   },
+   {
+    "name": "GridBeyond",
+    "seo_investment": "high: ~997 posts in its post sitemap (2022-2026), 84 in 2026",
+    "evidence_url": "https://gridbeyond.com/post-sitemap.xml"
+   },
+   {
+    "name": "Flexitricity",
+    "seo_investment": "high: 241 sitemap URLs, ~179 blog/insight/news, last modified 2026-11-20 (mainly GB)",
+    "evidence_url": "https://www.flexitricity.com/sitemap.xml"
+   },
+   {
+    "name": "Habitat Energy",
+    "seo_investment": "low-medium: 46 posts + 8 insights, last modified 2026-11-24",
+    "evidence_url": "https://habitat.energy/post-sitemap.xml"
+   },
+   {
+    "name": "Modo Energy (not a rival optimiser, but owns the category research and optimiser lists in search)",
+    "seo_investment": "high (research hub ranks for optimiser and country revenue queries; inferred from WebSearch results)",
+    "evidence_url": "https://modoenergy.com/research/en/germany-optimisers-optimierer-battery-batteriespeicher-tolls-tolling-offtaker-route-to-market-august-2026"
+   }
+  ],
+  "serp_checks": [
+   {
+    "query": "best BESS optimizer Europe battery storage route-to-market optimisation companies (WebSearch, not Google)",
+    "top_results": [
+     "modoenergy.com research: Germany optimisers / Italian optimisers",
+     "energy-storage.news route-to-market tag and 'ten questions to ask your BESS optimiser'",
+     "energy-storage.news: Entrix, GridBeyond raise €55M",
+     "enspired-trading.com homepage ('Europe's leading battery optimizer')",
+     "energy-storage.news: enspired expands to Greece, Spain, Poland"
+    ],
+    "date": "2026-11-30"
+   },
+   {
+    "query": "battery storage optimization Germany BESS trading service provider (WebSearch, not Google)",
+    "top_results": [
+     "arxiv paper",
+     "modoenergy.com Germany optimisers list",
+     "energy-storage.news: Aquila signs up Entrix",
+     "enspired-trading.com/bess",
+     "energy-storage.news Germany BESS firsts"
+    ],
+    "date": "2026-11-30"
+   },
+   {
+    "query": "BESS optimization Spain battery storage revenues optimiser (WebSearch, not Google)",
+    "top_results": [
+     "university theses (Málaga, Comillas)",
+     "modoenergy.com Spain revenue benchmark",
+     "enspired-trading.com/bess-optimization-spain",
+     "pv-magazine: Spain storage could become unviable beyond 32 GWh",
+     "alantra.com BESSTRADE launch"
+    ],
+    "date": "2026-11-30"
+   }
+  ],
+  "cost_of_absence": "enspired already shows up for core optimiser queries, so the risk is not invisibility but who frames the choice: Modo Energy and trade press own 'which optimiser' research, Entrix/GridBeyond publish steadily, and AI answers draw on them. As enspired enters new markets (Spain, Poland, Greece, Italy, Romania, beyond Europe), the country pages are its entry point, yet they are missing from the sitemap and the 95-post blog barely links to them or to the case studies; their own JD names the shift to AI discovery as the challenge.",
+  "why_not_yet": "never_prioritized (inferred): content and thought leadership have been produced by a small marketing team (events, webinars, white papers, KPMG-certified revenue transparency), with no one owning SEO until this role.",
+  "evidence": [
+   "Recruitee + LinkedIn JD 2026-11-30 (direct)",
+   "enspired sitemap and 16-post link-aware read 2026-11-30 (direct)",
+   "competitor sitemaps 2026-11-30 (direct)",
+   "WebSearch results 2026-11-30 (direct, search engine not Google)"
+  ]
+ },
+ "moment_read": {
+  "stage": "hiring_seo",
+  "why_now": "Fresh off a €40M+ Series B extension and a multi-country expansion, enspired opened a senior content role today that explicitly owns SEO and the move to AI discovery/AEO. The person who takes it inherits a 95-post blog with weak internal linking and country pages outside the sitemap.",
+  "signals": [
+   {
+    "signal": "Senior Content Expert JD: own website, blog, SEO approach and the shift to AI-driven discovery and AEO",
+    "source": "https://enspired.recruitee.com/o/senior-content-expert-fmx",
+    "date": "2026-11-30"
+   },
+   {
+    "signal": "Series B extended to over €40M to expand beyond Europe",
+    "source": "https://www.enspired-trading.com/press-releases/enspired-extends-series-b-to-over-eur-40-million",
+    "date": "2025-10-15"
+   },
+   {
+    "signal": "New-market push: 7 country landing pages (France to Romania), Spain/Poland/Greece entry in 2025, but none of these pages are in the sitemap",
+    "source": "https://www.enspired-trading.com/sitemap.xml",
+    "date": "accessed 2026-11-30"
+   },
+   {
+    "signal": "Competitors publish steadily: GridBeyond ~997 posts (84 in 2026), Entrix insights updated 2026-11-26; Modo Energy owns optimiser-list research",
+    "source": "https://gridbeyond.com/post-sitemap.xml",
+    "date": "accessed 2026-11-30"
+   }
+  ],
+  "help_kind": "a senior content+SEO/AEO owner (the role); as an outside offer, an AI-search visibility audit for 'choosing a BESS optimiser' and country-market queries plus a structure/internal-linking audit of the 95-post blog",
+  "confidence": "medium"
+ },
+ "work_fit": {
+  "hq": "Vienna, Austria (Wien 1120)",
+  "offices": [
+   "Vienna (HQ); no other office confirmed"
+  ],
+  "remote_policy": "This role: Recruitee 'hybrid' in Wien (remote false). Benefits page: 'Home office and flexible hours', '60 days of remote work from anywhere'.",
+  "open_roles_remote": "3 of 4 real roles carry Recruitee's 'Remote job' flag (VPP Operations Expert, Asset Optimization Community Lead, Senior Sales Expert) but list Vienna as location; join.com shows the VPP role as 'Remote (worldwide)'. The content role is hybrid Vienna.",
+  "marketing_team": "a 'handpicked marketing team' (JD) of unknown size; earlier Senior Campaign Expert and Senior Communications Expert roles (Vienna hybrid); no marketing lead named",
+  "contractor_signals": "none found: no agency or freelancer named for content or SEO; the JD builds the capability in-house",
+  "employee_rating": "low",
+  "consultant_rating": "low",
+  "one_line": "Vienna hybrid content/SEO role paying EUR 63k+, not workable from Latin America as an employee unless they bend on location; some roles are flagged remote, but no sign of outside marketing help, so a consultant angle is a long shot.",
+  "sources": [
+   "https://enspired.recruitee.com/api/offers/",
+   "https://enspired.recruitee.com/o/senior-content-expert-fmx",
+   "https://www.enspired-trading.com/about-us"
+  ],
+  "checked": "2026-11-30"
+ },
+ "reply_odds": {
+  "rating": "medium",
+  "why": "Funded and growing (€40M+ Series B, new markets), can pay, and the JD asks for exactly SEO/AEO plus content; a strong portfolio-style audit fits 'how I'd start'. Against: the hiring manager is unnamed (CCO or an unnamed marketing lead), the role is Vienna hybrid and content-weighted, and the buyer set is small and relationship-led (SEO need medium). Best route: apply via Recruitee with the audit, plus a note to the CCO."
+ },
+ "brightdata_requests": 0,
+ "features": {
+  "industry": "energy_tech",
+  "stage": "series_b",
+  "situation": "scaling",
+  "size_band": "51_200",
+  "geo": "eu",
+  "marketing_gating": "sweet_spot",
+  "trigger": "job_post",
+  "finding_pattern": "unknown",
+  "recipient_role": "other",
+  "ask_track": "job_application",
+  "opener_type": "their_words",
+  "email_variant": "v4_two_images",
+  "subject_style": "how_ai_sees_x",
+  "send_slot": "sun_thu_morning_local",
+  "contact_verified": "no",
+  "buying_journey": "committee",
+  "seo_need": "medium",
+  "remote_hiring": "office",
+  "moment": "hiring_seo"
+ },
+ "remote_hiring_evidence": "Senior Content Expert is Vienna hybrid (Recruitee remote false, hybrid true). Other roles flagged 'Remote job' but located in Vienna; benefits include 60 days of remote work from anywhere. Recorded as office (hybrid in one city).",
+ "contacts": [
+  {
+   "name": "Jürgen Pfalzer",
+   "role": "Chief Commercial Officer (most likely owner of marketing; inferred, not confirmed as the hiring manager)",
+   "email": null,
+   "email_verified": false,
+   "source": "https://www.enspired-trading.com/about-us (accessed 2026-11-30)",
+   "recipient_rank": 1
+  },
+  {
+   "name": "Head of marketing (name not found)",
+   "role": "Lead of the 'handpicked marketing team' the role joins",
+   "email": null,
+   "email_verified": false,
+   "source": "Recruitee JD 2026-11-30",
+   "recipient_rank": 2
+  },
+  {
+   "name": "Jürgen Mayerhofer",
+   "role": "CEO & Co-founder",
+   "email": null,
+   "email_verified": false,
+   "source": "https://www.enspired-trading.com/about-us (accessed 2026-11-30)",
+   "recipient_rank": 3
+  }
+ ],
+ "outreach_angle": {
+  "hook": "Their own words: 'making sure enspired is found, understood and trusted' and 'content that can be found, understood and referenced by both people and AI platforms'. Show how AI answers and searches for choosing a BESS optimiser and country markets (Spain, Poland, Italy) lean on Modo Energy, trade press and rivals, plus a blog audit (95 posts, ~1 internal link per post, country pages outside the sitemap) as 'how I'd start in the role'.",
+  "source": "https://enspired.recruitee.com/o/senior-content-expert-fmx",
+  "date": "2026-11-30"
+ },
+ "sources": [
+  {
+   "url": "https://enspired.recruitee.com/o/senior-content-expert-fmx",
+   "date": "2026-11-30",
+   "kind": "direct",
+   "result": "Full JD on Recruitee (also via /api/offers/): Marketing, Wien, hybrid, EUR 63k+ min, published 2026-11-30T07:34Z; check-open 'open' 2026-11-30T14:47:55Z"
+  },
+  {
+   "url": "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4496314812",
+   "date": "2026-11-30",
+   "kind": "direct",
+   "result": "Guest JD, same text; 5 hours old, first 25 applicants; Mid-Senior level; poster Dieter Hoeller"
+  },
+  {
+   "url": "https://at.linkedin.com/jobs/view/senior-content-expert-at-enspired-4496314812",
+   "date": "2026-11-30",
+   "kind": "direct",
+   "result": "check-open: open, 2026-11-30T14:47:30Z (company_board null)"
+  },
+  {
+   "url": "https://enspired.recruitee.com/api/offers/",
+   "date": "accessed 2026-11-30",
+   "kind": "direct",
+   "result": "5 postings: Senior Content Expert (only marketing role), VPP Ops Expert, Asset Optimization Community Lead, Senior Sales Expert, Open application"
+  },
+  {
+   "url": "https://www.enspired-trading.com/about-us",
+   "date": "accessed 2026-11-30",
+   "kind": "direct",
+   "result": "Leadership (CEO Mayerhofer, CIO Eichberger, CCuO Habetler, CCO Pfalzer, COO Schütz, CTO Hirst, CFO Schreiber); founded 2020; benefits incl. home office and 60 days remote from anywhere"
+  },
+  {
+   "url": "https://www.enspired-trading.com/sitemap.xml",
+   "date": "accessed 2026-11-30",
+   "kind": "direct",
+   "result": "170 URLs; 95 blog posts; 7 country pages linked from the homepage not listed"
+  },
+  {
+   "url": "https://www.enspired-trading.com/press-releases/enspired-extends-series-b-to-over-eur-40-million",
+   "date": "2025-10",
+   "kind": "unverified",
+   "result": "WebSearch result title: Series B extended to over €40M (not opened)"
+  },
+  {
+   "url": "https://finsmes.com/2024/05/enspired-raises-e-25-5m-in-series-b-funding.html",
+   "date": "2024-05",
+   "kind": "unverified",
+   "result": "WebSearch summary: €25.5M Series B led by Zouk Capital"
+  },
+  {
+   "url": "https://www.energy-storage.news/full-exposure-to-one-market-is-not-sustainable-optimiser-enspired-expands-to-greece-spain-and-poland/",
+   "date": "accessed 2026-11-30",
+   "kind": "unverified",
+   "result": "WebSearch result: expansion to Greece, Spain, Poland"
+  },
+  {
+   "url": "https://gridbeyond.com/post-sitemap.xml",
+   "date": "accessed 2026-11-30",
+   "kind": "direct",
+   "result": "~997 posts, 84 lastmod in 2026"
+  },
+  {
+   "url": "https://www.entrixenergy.com/de/sitemap.xml",
+   "date": "accessed 2026-11-30",
+   "kind": "direct",
+   "result": "283 URLs DE/EN, 17 English insight articles, lastmod 2026-11-26"
+  },
+  {
+   "url": "https://www.flexitricity.com/sitemap.xml",
+   "date": "accessed 2026-11-30",
+   "kind": "direct",
+   "result": "241 URLs, ~179 content, lastmod 2026-11-20"
+  },
+  {
+   "url": "https://habitat.energy/post-sitemap.xml",
+   "date": "accessed 2026-11-30",
+   "kind": "direct",
+   "result": "46 posts, lastmod 2026-11-24"
+  }
+ ],
+ "sources_tried_failed": [
+  "jobs.py check-open didn't detect the Recruitee board (company_board null); read the Recruitee API directly",
+  "enspired-trading.com/careers: 404 (careers on /about-us and enspired.recruitee.com)",
+  "blog_sample.py: 0 of 20 sampled posts read (fetch failed), replaced by a manual curl read of 16 posts",
+  "LinkedIn company page (at.linkedin.com/company/enspired): 403, so headcount not confirmed",
+  "Senior Campaign Expert / Senior Communications Expert posts: 404/410 (removed), so earlier marketing reporting lines couldn't be read",
+  "WebSearch for enspired head of marketing / CMO / marketing manager and for 'Dieter Hoeller enspired': nothing usable",
+  "entrix.de / entrix.energy sitemaps: no response (real domain entrixenergy.com)"
+ ],
+ "linkedin_checks_for_sponsor": [
+  "Logged-in People tab: who leads marketing at enspired (head of marketing / marketing lead) and whether they or the CCO own this hire"
+ ],
+ "open_questions": [
+  "Who leads the marketing team the role joins?",
+  "Would enspired consider a remote/contractor arrangement? Other roles are flagged remote, this one is Vienna hybrid.",
+  "Headcount: not confirmed (size band inferred)."
+ ],
+ "proposed": "2026-11-30"
+}
