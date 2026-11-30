@@ -118,6 +118,8 @@ def learn(docs_dir):
             marks = fb.setdefault("sponsor_marks", {}).setdefault(reason, [])
             entry = {"role": d.get("role"), "company": name, "terms": d.get("terms"), "note": d.get("note"),
                      "marked": d.get("skipped_at")}
+            if d.get("skip_note"):  # the sponsor's own words on why (sponsor, 2026-11-30: "too much growth, not dedicated")
+                entry["why"] = d["skip_note"]
             if d.get("scout_note"):  # the reason behind a scout's mark (sponsor, 2026-11-29: it may learn from them)
                 entry.update({"why": d["scout_note"], "marked_by": "scout"})
             if entry not in marks:
