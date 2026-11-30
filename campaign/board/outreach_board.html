@@ -123,6 +123,7 @@ a{color:var(--accent)}
 <script>
 const LABEL={replied:"Replied",you_send:"Send it",scheduled_send:"Scheduled",due:"Due",drafting:"Drafting",waiting:"Waiting",scheduled:"Scheduled",done:"Done"};
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const lnk=r=>[["Job post",r.job_url],["Report",(r.links||{}).report],["Action Plan",(r.links||{}).action_plan]].filter(([l,u])=>typeof u==="string"&&u.startsWith("https://")).map(([l,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${l} ↗</a>`).join(" · ");
 const fmt=d=>{if(!d)return"–";const t=new Date(d+"T12:00:00Z");return t.toLocaleDateString(undefined,{weekday:"short",day:"numeric",month:"short"})};
 fetch("board.json").then(r=>r.json()).then(b=>{
   document.getElementById("updated").textContent="Updated "+new Date(b.updated_at).toLocaleString(undefined,{weekday:"short",day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"});
@@ -136,13 +137,13 @@ fetch("board.json").then(r=>r.json()).then(b=>{
   document.getElementById("rows").innerHTML=b.rows.map(r=>{
     const dots="●".repeat(r.followups_sent)+"○".repeat(Math.max(0,r.max_followups-r.followups_sent));
     const overdue=r.next_due&&r.next_due<today&&!["done","replied"].includes(r.state);
-    return `<tr><td><strong>${esc(r.company)}</strong><div class="who">${esc(r.contact)}, ${esc(r.role)}</div></td>
+    return `<tr><td><strong>${esc(r.company)}</strong><div class="who">${esc(r.contact)}, ${esc(r.role)}</div><div class="who">${lnk(r)}</div></td>
       <td><span class="pill s-${r.state}">${LABEL[r.state]||esc(r.state)}</span></td>
       <td class="num">${fmt(r.sent_at)}</td>
       <td class="num"><span class="dots" aria-label="${r.followups_sent} of ${r.max_followups}">${dots}</span></td>
       <td class="num">${r.state==="done"||r.state==="replied"?"–":fmt(r.next_due)}${overdue?' <span class="pill s-you_send">late</span>':""}</td>
       <td>${esc(r.action)}</td></tr>`}).join("");
-  document.getElementById("e1").innerHTML=n?b.email1_waiting.map(e=>`<tr><td><strong>${esc(e.company)}</strong></td><td>${esc(e.note)}</td></tr>`).join(""):'<tr><td colspan="2" class="empty">None.</td></tr>';
+  document.getElementById("e1").innerHTML=n?b.email1_waiting.map(e=>`<tr><td><strong>${esc(e.company)}</strong><div class="who">${lnk(e)}</div></td><td>${esc(e.note)}</td></tr>`).join(""):'<tr><td colspan="2" class="empty">None.</td></tr>';
 }).catch(()=>{document.getElementById("updated").textContent="Couldn't load the board data.";});
 
 // --- Next runs tab: the sponsor's view and control of the audit line (control/queue in the db; applied by queue_control.py each tick)
@@ -170,7 +171,7 @@ fetch("board.json").then(r=>r.json()).then(b=>{
       [["Hire as employee",r.fit.employee_rating],["Hire as consultant",r.fit.consultant_rating]].forEach(([l,v])=>{if(v)f.append(E("span","pill f-"+v,l+": "+v))});
       b.append(f);if(r.fit.one_line)b.append(E("div","qwhy",r.fit.one_line));}
     if(r.why)b.append(E("div","qwhy",r.why));
-    const ju=safe(r.job_url); if(ju){const a=E("a",null,"Job post ↗");a.href=ju;a.target="_blank";a.rel="noopener";a.style.fontSize="13px";b.append(a)}
+    const lw=E("div","qmeta");[["Job post",r.job_url],["Report",(r.links||{}).report],["Action Plan",(r.links||{}).action_plan],["Scope",(r.links||{}).scope]].forEach(([l,u])=>{const su=safe(u);if(su){const a=E("a",null,l+" ↗");a.href=su;a.target="_blank";a.rel="noopener";lw.append(a)}});if(lw.children.length)b.append(lw);
     row.append(b);
     const c=E("div","qctl"); (ctl&&ctl.buttons||[]).forEach(x=>c.append(x)); row.append(c);
     return row;

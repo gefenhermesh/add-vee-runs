@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30T15:38:57+00:00",
+ "updated_at": "2026-11-30T16:51:55+00:00",
  "rows": [
   {
    "company": "Gambit Security",
@@ -14,7 +14,13 @@
    "next_due": "2026-11-30",
    "state": "scheduled_send",
    "action": "Follow-up drafted; sends Tue 1 Dec 10:30 ET unless a reply comes in",
-   "draft_id": "r-7218903664957711986"
+   "draft_id": "r-7218903664957711986",
+   "links": {
+    "report": "https://claude.ai/artifact/226w857Sn9pyFvWcBACAhy",
+    "action_plan": "https://claude.ai/artifact/B3QFKqoG7diPJFGiAvx5iv",
+    "story": "https://claude.ai/artifact/XfMydQkKNhnKxK3QTDezcP"
+   },
+   "job_url": null
   },
   {
    "company": "glow.io",
@@ -29,7 +35,13 @@
    "next_due": "2026-12-01",
    "state": "scheduled",
    "action": "Next step due 2026-12-01",
-   "draft_id": null
+   "draft_id": null,
+   "links": {
+    "report": "https://claude.ai/artifact/GpBWy1KzUDPwbQUqrvuWda",
+    "action_plan": "https://claude.ai/artifact/BKMJ4FbHQh9XqpwZBDx3yv",
+    "story": "https://claude.ai/artifact/DyyM6q4SA6GmnU59BbanF3"
+   },
+   "job_url": null
   },
   {
    "company": "Bay",
@@ -44,7 +56,9 @@
    "next_due": "2026-12-03",
    "state": "scheduled",
    "action": "Next step due 2026-12-03",
-   "draft_id": null
+   "draft_id": null,
+   "links": {},
+   "job_url": null
   },
   {
    "company": "Paddle",
@@ -59,7 +73,14 @@
    "next_due": "2026-12-03",
    "state": "scheduled",
    "action": "Next step due 2026-12-03",
-   "draft_id": null
+   "draft_id": null,
+   "links": {
+    "report": "https://claude.ai/artifact/UHFKrSuP7Ygw1HtDDwrqDH",
+    "action_plan": "https://claude.ai/artifact/JC7AS471gsqp1MXTcXPfni",
+    "scope": "https://claude.ai/artifact/2NCjwb25AG4CEh7SyNCHGX",
+    "story": "https://claude.ai/artifact/SpuQizbdWAcTdADGp5kH1F"
+   },
+   "job_url": "https://jobs.ashbyhq.com/paddle/1e918d49-41c6-49b4-98ca-d9dcd6748102"
   },
   {
    "company": "Vega Security",
@@ -74,7 +95,12 @@
    "next_due": "2026-12-04",
    "state": "scheduled",
    "action": "Next step due 2026-12-04",
-   "draft_id": null
+   "draft_id": null,
+   "links": {
+    "report": "https://claude.ai/artifact/A4EWcr9DzJYcu7kfhk5SqB",
+    "action_plan": "https://claude.ai/artifact/2gahMu96wiYP2PDKU1ori5"
+   },
+   "job_url": null
   },
   {
    "company": "Upwind",
@@ -89,7 +115,12 @@
    "next_due": "2026-12-04",
    "state": "scheduled",
    "action": "Next step due 2026-12-04",
-   "draft_id": null
+   "draft_id": null,
+   "links": {
+    "report": "https://claude.ai/artifact/WnaB4ARiioYVbGQxyeeaEA",
+    "action_plan": "https://claude.ai/artifact/HZ6kiRyE1q5De4NsYRi8eU"
+   },
+   "job_url": null
   }
  ],
  "email1_waiting": [
@@ -97,43 +128,91 @@
    "company": "Help Scout",
    "slug": "help-scout",
    "draft_id": "r6512290521638598276",
-   "note": "Addressed to andrea@helpscout.com (Hunter: deliverable, 91). Scheduled Tue 1 Dec 09:00 ET once you confirm the address"
+   "note": "Addressed to andrea@helpscout.com (Hunter: deliverable, 91). Scheduled Tue 1 Dec 09:00 ET once you confirm the address",
+   "links": {
+    "report": "https://claude.ai/artifact/BkVB78WpF3mLWd5kgv1ZZS",
+    "action_plan": "https://claude.ai/artifact/8bBCoMDTc7D4Gr4YZYYRjQ",
+    "scope": "https://claude.ai/artifact/NedhzBtH2kVH7C2dCt9UjL",
+    "story": "https://claude.ai/artifact/JRZVhXrhDG658eeN9eDhJL"
+   },
+   "job_url": "https://jobs.ashbyhq.com/helpscout/124fc642-1462-413e-9999-526ccf717752"
   },
   {
    "company": "GC AI",
    "slug": "gc-ai",
    "draft_id": "r2653118018569881792",
-   "note": "Addressed to julien@getgc.ai (Hunter: deliverable, 90). Scheduled Tue 1 Dec 09:00 PT once you confirm the address"
+   "note": "Addressed to julien@getgc.ai (Hunter: deliverable, 90). Scheduled Tue 1 Dec 09:00 PT once you confirm the address",
+   "links": {
+    "report": "https://claude.ai/artifact/P4WMQJxAsUWX7NpSNxUr4W",
+    "action_plan": "https://claude.ai/artifact/Y8nnwP363E8SE1aFU26A29",
+    "scope": "https://claude.ai/artifact/4hTKyzFjZPBoAfQc3AiW8N",
+    "story": "https://claude.ai/artifact/P982RtxGJFYy1ctRwNLME8"
+   },
+   "job_url": "https://jobs.ashbyhq.com/gc-ai/c1bd9b19-7f1e-4368-9145-3d1b0c39075b"
   },
   {
    "company": "Reducto",
    "slug": "reducto",
    "draft_id": "r2575686556341411631",
-   "note": "Adit Abraham, CEO: address is a guess. Address not verified yet"
+   "note": "Adit Abraham, CEO: address is a guess. Address not verified yet",
+   "links": {
+    "report": "https://claude.ai/artifact/VakJr1a1xRjZSgV4TLQL1A",
+    "action_plan": "https://claude.ai/artifact/F9SdvN8vkTWoWyu93uaBWE",
+    "scope": "https://claude.ai/artifact/XwLunhABoERaV1zcpusw1y",
+    "story": "https://claude.ai/artifact/W7cyYtwxSVotYbe5JfgHTu"
+   },
+   "job_url": "https://jobs.ashbyhq.com/reducto/d8b56657-c660-4619-b918-a65e695b801e"
   },
   {
    "company": "Cosuno",
    "slug": "cosuno",
    "draft_id": "r-273821113632376049",
-   "note": "Email 1 drafted to rena.smidt@cosuno.de (Rena Smidt, Marketing Lead; Hunter verified). Review it in Gmail; say when to send.. Scheduled Wed 2 Dec 09:00 Berlin once you confirm the address"
+   "note": "Email 1 drafted to rena.smidt@cosuno.de (Rena Smidt, Marketing Lead; Hunter verified). Review it in Gmail; say when to send.. Scheduled Wed 2 Dec 09:00 Berlin once you confirm the address",
+   "links": {
+    "report": "https://claude.ai/artifact/SrjmxD5iTEfW87HdyaGhWB",
+    "action_plan": "https://claude.ai/artifact/HiBnDbHNmcRhP2T5UW2cuF",
+    "story": "https://claude.ai/artifact/PbLvyoVTkDeYSA4KgNLoTU"
+   },
+   "job_url": "https://jobs.ashbyhq.com/cosuno/cef58f9d-3b4c-49b4-a343-83c17adee058"
   },
   {
    "company": "Synthesia",
    "slug": "synthesia",
    "draft_id": "r-1691768796872711330",
-   "note": "Borys Khodan, VP of Marketing: address is a guess. Address not verified yet"
+   "note": "Borys Khodan, VP of Marketing: address is a guess. Address not verified yet",
+   "links": {
+    "report": "https://claude.ai/artifact/VU2dYY6RJ7RnkDe662L86k",
+    "action_plan": "https://claude.ai/artifact/UpZT17gtCwepQbyTfFvv6Q",
+    "scope": "https://claude.ai/artifact/TKid9iRHsJzef9Tg4fcBKo",
+    "story": "https://claude.ai/artifact/8yc27WNccfPe45GmUvoW8s"
+   },
+   "job_url": "https://jobs.ashbyhq.com/synthesia/9dca0702-4f87-4b20-942f-369695629590"
   },
   {
    "company": "Cognism",
    "slug": "cognism",
    "draft_id": "r-3940540869938810795",
-   "note": "James Bradbury, VP Performance Marketing: address is a guess. Address not verified yet"
+   "note": "James Bradbury, VP Performance Marketing: address is a guess. Address not verified yet",
+   "links": {
+    "report": "https://claude.ai/artifact/PHSHx1vpnkd7FybxBCyg5D",
+    "action_plan": "https://claude.ai/artifact/LPaBFnfV4kgnuMRw1QcFnV",
+    "scope": "https://claude.ai/artifact/Jfv4b5SE5iW6pBcBr4zGFL",
+    "story": "https://claude.ai/artifact/PuifSoPD82qHrbeFyaddDV"
+   },
+   "job_url": "https://www.cognism.com/careers?gh_jid=5030844101"
   },
   {
    "company": "Kraken",
    "slug": "kraken",
    "draft_id": "r-6805008488516778808",
-   "note": "Email 1 drafted to darius.tabatabai@kraken.com (Hunter verified). Review it in Gmail; say when to send.. Scheduled Wed 2 Dec 09:00 ET once you confirm the address"
+   "note": "Email 1 drafted to darius.tabatabai@kraken.com (Hunter verified). Review it in Gmail; say when to send.. Scheduled Wed 2 Dec 09:00 ET once you confirm the address",
+   "links": {
+    "report": "https://claude.ai/artifact/HBuS49pLLfvTstrMbt8Gg7",
+    "action_plan": "https://claude.ai/artifact/XsKyhheBwzuV4aURecsri4",
+    "scope": "https://claude.ai/artifact/4nGf4STZrRMrykZL4VfB6f",
+    "story": "https://claude.ai/artifact/HQbGH2yV1Ndx2GRQrpvk6K"
+   },
+   "job_url": "https://jobs.ashbyhq.com/kraken.com/fe8ccd40-5fcb-4bd1-bc40-3d145d35121c"
   }
  ],
  "next_runs": {
@@ -141,13 +220,14 @@
    {
     "slug": "yipitdata",
     "company": "YipitData",
-    "status": "released",
-    "label": "Running (gate approved)",
+    "status": "running",
+    "label": "Running",
     "position": null,
     "track": "job",
     "role": "Organic Growth Manager, SEO & AEO",
     "location": "US remote (NYC HQ; Greenhouse 'US Remote'; Wellfound says 'Remote (Everywhere)', no visa sponsorship, no relocation)",
     "job_url": "https://job-boards.greenhouse.io/yipitdata/jobs/8269009",
+    "links": {},
     "fit": null,
     "why": "Alt-data / market-research company ($1B+ valuation, Carlyle Series E up to $475M, Dec 2021) is hiring its first SEO & AEO owner to build organic and AI-answer discovery 'from the ground up', with AI citation share as a success metric. A\u2026",
     "stage": null
@@ -164,6 +244,7 @@
     "role": "Off-Page AEO/SEO Manager (Remote)",
     "location": "United States - Remote (Greenhouse office 'United States - Remote'; the JD names no other countries)",
     "job_url": "https://job-boards.greenhouse.io/telnyx54/jobs/8183128003",
+    "links": {},
     "fit": null,
     "why": "Profitable private CPaaS / voice-AI API company selling to developers, who (its own JD says) ask ChatGPT, Perplexity and Google which voice, messaging, IoT or inference provider to use. It has an AEO team under a Director of AEO and is\u2026",
     "stage": null
@@ -178,6 +259,7 @@
     "role": "Sr. Growth Marketing Manager, AI Discovery",
     "location": "United States - Remote",
     "job_url": "https://job-boards.greenhouse.io/chainguard/jobs/4726046006",
+    "links": {},
     "fit": null,
     "why": "Chainguard ($3.5B, Series D Apr 2025, ARR 7x in FY25) is hiring a Sr. Growth Marketing Manager to 'run Chainguard's SEO program end to end' and get ChatGPT, Claude, Perplexity, Gemini and coding agents to recommend Chainguard. Hardened\u2026",
     "stage": null
@@ -192,6 +274,7 @@
     "role": "SEO Manager",
     "location": "London (hybrid); UK visa sponsorship offered",
     "job_url": "https://jobs.deel.com/colossyan/job-details/f71fd206-3328-43e7-9101-2b2c712c02ca/overview",
+    "links": {},
     "fit": null,
     "why": "Series A AI training-video platform (~50 people, London/Budapest, $22M Series A Feb 2024, G2 Leader) is hiring its first London growth marketer to own SEO and AEO/GEO: 'Traffic arriving from AI assistants already converts better for us\u2026",
     "stage": null
@@ -206,6 +289,7 @@
     "role": "SEO & AEO",
     "location": "San Francisco",
     "job_url": "https://jobs.ashbyhq.com/cognition/7a9d995f-bc55-4347-9db3-1d366308a95e",
+    "links": {},
     "fit": null,
     "why": "Cognition (Devin; bought Windsurf, now 'Devin Desktop') raised $2B at $48B in Sept 2026 and is hiring two search roles: an SEO & AEO leader to build organic from scratch (SF) and a Search & AI Discoverability Lead (NYC). The category is\u2026",
     "stage": null
@@ -220,6 +304,7 @@
     "role": "Senior SEO & GEO Specialist",
     "location": "Holon, Israel (per DealHub careers page and Comeet)",
     "job_url": "https://www.comeet.com/jobs/dealhub/86.005/senior-seo--geo-specialist/B4.572",
+    "links": {},
     "fit": null,
     "why": "Israel/US quote-to-revenue vendor (raised $100M led by Riverwood, Jan 2026; acquired Subskribe Nov 2025) has an open Senior SEO & GEO Specialist role in Holon (posted 2026-11-16, open 2026-11-25), to make DealHub visible in\u2026",
     "stage": null
@@ -234,6 +319,7 @@
     "role": "Senior SEO & AI Search",
     "location": "Barcelona (office-based)",
     "job_url": "https://jobs.ashbyhq.com/amenitiz/efce9e18-59f1-49b4-952b-7291695ec58a",
+    "links": {},
     "fit": null,
     "why": "Barcelona hotel-management SaaS for independent hoteliers ($45M Series B Nov 2025, 15,000+ properties) is hiring a Senior SEO & AI Search owner with New MRR from organic as the north star, across EN/FR/IT/ES/PT. Contested search\u2026",
     "stage": null
@@ -248,6 +334,7 @@
     "role": "SEO Manager",
     "location": "Sofia (office 4 days/week, 5 during probation)",
     "job_url": "https://job-boards.eu.greenhouse.io/payhawkio/jobs/4059930101",
+    "links": {},
     "fit": null,
     "why": "Payhawk (spend management, Bulgaria's first unicorn) raised a $280M Series C at $2B in Nov 2026 and is hiring an SEO Manager to own organic and AI-search visibility for product areas and regions. Contested category (Pleo, Spendesk,\u2026",
     "stage": null
@@ -262,6 +349,7 @@
     "role": "SEO/AEO Manager",
     "location": "San Francisco, on-site 5 days a week",
     "job_url": "https://job-boards.greenhouse.io/pumpcareers/jobs/5457731008",
+    "links": {},
     "fit": null,
     "why": "YC cloud-savings platform (free AWS/GCP/Azure savings, expanding into AI cost optimization, ~$25M revenue est.) wants SEO/AEO so that 'when anyone ... asks an AI assistant about cutting their cloud bill, Pump is the answer'. FinOps\u2026",
     "stage": null
@@ -276,6 +364,7 @@
     "role": null,
     "location": null,
     "job_url": null,
+    "links": {},
     "fit": {
      "employee_rating": "low",
      "consultant_rating": "medium",
@@ -295,6 +384,7 @@
     "role": null,
     "location": null,
     "job_url": null,
+    "links": {},
     "fit": {
      "employee_rating": "low",
      "consultant_rating": "high",
@@ -314,6 +404,7 @@
     "role": null,
     "location": null,
     "job_url": null,
+    "links": {},
     "fit": {
      "employee_rating": "low",
      "consultant_rating": "medium",
@@ -335,6 +426,7 @@
     "role": "Content Engineer",
     "location": "Remote (Recruitee 'Remote job'; locations listed Ghent BE, Chicago US, London UK; LinkedIn lists Belgium)",
     "job_url": "https://aikidosecurity.recruitee.com/o/content-engineer",
+    "links": {},
     "fit": null,
     "why": "Belgian developer-security unicorn ($60M Series B at $1B, Jan 2026) hiring a Content Engineer whose JD is SEO work: programmatic SEO, AI content workflows, Google + AI search, technical SEO, internal linking, refreshing underperforming\u2026",
     "stage": null
@@ -349,6 +441,7 @@
     "role": "Senior Content Expert (f/m/x)",
     "location": "Vienna (Wien 1120), Austria; Recruitee flags it hybrid (remote false, hybrid true, on_site false); full-time permanent; salary from EUR 63,000 gross a year",
     "job_url": "https://enspired.recruitee.com/o/senior-content-expert-fmx",
+    "links": {},
     "fit": {
      "employee_rating": "low",
      "consultant_rating": "low",
@@ -368,6 +461,7 @@
     "role": "Head of Growth \u2013 SEO & AI Search",
     "location": "London (Hackney, E2), UK; hybrid, 2\u20133 days a week in the office (Teamtailor 'Remote status: Hybrid')",
     "job_url": "https://careers.geomiq.com/jobs/8810139-head-of-growth-seo-ai-search",
+    "links": {},
     "fit": {
      "employee_rating": "low",
      "consultant_rating": "medium",
@@ -387,6 +481,7 @@
     "role": "SEO & AI Search Lead",
     "location": "Copenhagen, Hybrid (company board: 'Remote status Hybrid'; final interview in person; Veremark right-to-work check)",
     "job_url": "https://jobs.onomondo.com/jobs/8800155-seo-ai-search-lead",
+    "links": {},
     "fit": null,
     "why": "\u20ac100M+ (Aspirity Partners majority + EIFO, 2026-09-30) Danish IoT connectivity scaleup, ~80 people, hiring its first SEO & AI Search Lead because 'by the time they fill in a form, the shortlist is mostly decided'. In AI/Google answers\u2026",
     "stage": null
@@ -401,6 +496,7 @@
     "role": null,
     "location": null,
     "job_url": null,
+    "links": {},
     "fit": {
      "employee_rating": "low",
      "consultant_rating": "low",
@@ -420,6 +516,7 @@
     "role": null,
     "location": null,
     "job_url": null,
+    "links": {},
     "fit": {
      "employee_rating": "low",
      "consultant_rating": "medium",
@@ -439,6 +536,7 @@
     "role": null,
     "location": null,
     "job_url": null,
+    "links": {},
     "fit": {
      "employee_rating": "low",
      "consultant_rating": "medium",
@@ -458,6 +556,7 @@
     "role": null,
     "location": null,
     "job_url": null,
+    "links": {},
     "fit": {
      "employee_rating": "low",
      "consultant_rating": "medium",
@@ -477,6 +576,7 @@
     "role": null,
     "location": null,
     "job_url": null,
+    "links": {},
     "fit": {
      "employee_rating": "low",
      "consultant_rating": "medium",
@@ -496,6 +596,7 @@
     "role": null,
     "location": null,
     "job_url": null,
+    "links": {},
     "fit": {
      "employee_rating": "low",
      "consultant_rating": "low",
@@ -515,6 +616,7 @@
     "role": null,
     "location": null,
     "job_url": null,
+    "links": {},
     "fit": {
      "employee_rating": "medium",
      "consultant_rating": "medium",
@@ -534,6 +636,7 @@
     "role": null,
     "location": null,
     "job_url": null,
+    "links": {},
     "fit": {
      "employee_rating": "medium",
      "consultant_rating": "medium",
@@ -553,6 +656,7 @@
     "role": null,
     "location": null,
     "job_url": null,
+    "links": {},
     "fit": {
      "employee_rating": "medium",
      "consultant_rating": "medium",
@@ -572,6 +676,7 @@
     "role": null,
     "location": null,
     "job_url": null,
+    "links": {},
     "fit": {
      "employee_rating": "low",
      "consultant_rating": "medium",
@@ -591,6 +696,7 @@
     "role": null,
     "location": null,
     "job_url": null,
+    "links": {},
     "fit": {
      "employee_rating": "low",
      "consultant_rating": "high",
@@ -610,6 +716,7 @@
     "role": null,
     "location": null,
     "job_url": null,
+    "links": {},
     "fit": {
      "employee_rating": "low",
      "consultant_rating": "high",
@@ -629,6 +736,7 @@
     "role": null,
     "location": null,
     "job_url": null,
+    "links": {},
     "fit": {
      "employee_rating": "low",
      "consultant_rating": "medium",

@@ -70,7 +70,7 @@ header p { margin: 0; color: var(--muted); max-width: 65ch }
 <div class="wrap">
   <header>
     <h1>SEO Job Applications</h1>
-    <p>Startup roles tab: startup roles waiting for your decision (their add-vee audits and emails are on the <a href="https://claude.ai/artifact/Af91pSdXoqskToP9HQ8zAf" target="_blank" rel="noopener">Startup pipeline page</a>). Other tabs: roles the daily scout found for you, newest first. Tick a role once you've applied. If you won't apply, mark why: the scout reads those marks and shows you fewer roles like it.</p>
+    <p>Startup roles tab: startup roles waiting for your decision (their add-vee audits and emails are on the <a href="https://claude.ai/artifact/VzeiARzUDia7WhcjG16STK" target="_blank" rel="noopener">Outreach Board</a>). Other tabs: roles the daily scout found for you, newest first. Tick a role once you've applied. If you won't apply, mark why: the scout reads those marks and shows you fewer roles like it.</p>
   </header>
   <div class="bar" role="toolbar" aria-label="Filter">
     <button class="tab" id="tab-startups" data-f="startups" aria-pressed="true">Startup roles<span class="n" id="n-startups">0</span></button>
@@ -125,7 +125,7 @@ header p { margin: 0; color: var(--muted); max-width: 65ch }
     if (startups.hold_until) out.append(el("div", "hold", "New audits are on hold until " + startups.hold_until.slice(0, 16).replace("T", " ") + " UTC (weekly usage limit). The queue starts then, in this order."));
     // The pipeline itself (audits, queue, emails) moved to its own page (sponsor, 2026-11-30: "too confusing").
     const lk = el("p", "sub"); lk.append("Startups already in the add-vee pipeline (audits, queue, emails) are on the ");
-    const pa = el("a", null, "Startup pipeline page ↗"); pa.href = "https://claude.ai/artifact/Af91pSdXoqskToP9HQ8zAf"; pa.target = "_blank"; pa.rel = "noopener";
+    const pa = el("a", null, "Outreach Board ↗"); pa.href = "https://claude.ai/artifact/VzeiARzUDia7WhcjG16STK"; pa.target = "_blank"; pa.rel = "noopener";
     lk.append(pa); lk.append(". Here: startup roles still waiting for your decision."); out.append(lk);
     const pend = rows.filter(r => bucket(r) === "pending" && (!ql || ((r.role || "") + " " + (r.company || "")).toLowerCase().includes(ql)));
     if (pend.length) {

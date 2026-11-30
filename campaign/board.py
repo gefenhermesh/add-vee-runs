@@ -14,6 +14,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
 import followup as fu  # noqa: E402
+from startups_view import links_for  # noqa: E402
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "board", "board.json")
@@ -38,7 +39,8 @@ def build(state, at):
                 note = p.get("draft_note") or "email 1 drafted, waiting for a verified address"
                 if p["slug"] in sq:
                     note += f". Scheduled {sq[p['slug']]['local']} once you confirm the address"
-                waiting_email1.append({"company": name, "slug": p["slug"], "draft_id": p.get("draft_id"), "note": note})
+                waiting_email1.append({"company": name, "slug": p["slug"], "draft_id": p.get("draft_id"), "note": note,
+                                       "links": links_for(p["slug"]), "job_url": (p.get("job") or {}).get("url")})
             continue
         weekend = set(threads[0].get("weekend", [5, 6]))
         tl = fu.touches(p)
@@ -74,6 +76,7 @@ def build(state, at):
                 "next_due": next_due(last, weekend) if (last and not stopped) else None,
                 "state": state_, "action": action,
                 "draft_id": draft.get("draft_id") if draft else None,
+                "links": links_for(p["slug"]), "job_url": (p.get("job") or {}).get("url"),
             })
     order = {"replied": 0, "you_send": 1, "scheduled_send": 2, "due": 2, "drafting": 3, "waiting": 4, "scheduled": 5, "done": 6}
     rows.sort(key=lambda r: (order.get(r["state"], 9), r["next_due"] or "9999"))
@@ -139,6 +142,7 @@ def next_runs(state):
                 "label": RUN_LABEL.get(p.get("status"), p.get("status")), "position": pos,
                 "track": "job" if p.get("track") == "seo_job" else "prospect",
                 "role": job.get("title"), "location": job.get("location"), "job_url": job.get("url"),
+                "links": links_for(p["slug"]),
                 "fit": {k: (wf.get(p["slug"]) or {}).get(k) for k in ("employee_rating", "consultant_rating", "one_line", "checked")}
                        if p["slug"] in wf else None,
                 "why": (lambda w: w if len(w) <= 240 else w[:237].rsplit(" ", 1)[0] + "…")(p.get("reason") or ""), "stage": p.get("stage")}
