@@ -70,10 +70,10 @@ header p { margin: 0; color: var(--muted); max-width: 65ch }
 <div class="wrap">
   <header>
     <h1>SEO Job Applications</h1>
-    <p>Startups tab: every startup hiring for SEO, with where its add-vee audit and email stand, and at the bottom the startup roles still waiting for your decision. Other tabs: roles the daily scout found for you, newest first. Tick a role once you've applied. If you won't apply, mark why: the scout reads those marks and shows you fewer roles like it.</p>
+    <p>Startup roles tab: startup roles waiting for your decision (their add-vee audits and emails are on the <a href="https://claude.ai/artifact/Af91pSdXoqskToP9HQ8zAf" target="_blank" rel="noopener">Startup pipeline page</a>). Other tabs: roles the daily scout found for you, newest first. Tick a role once you've applied. If you won't apply, mark why: the scout reads those marks and shows you fewer roles like it.</p>
   </header>
   <div class="bar" role="toolbar" aria-label="Filter">
-    <button class="tab" id="tab-startups" data-f="startups" aria-pressed="true">Startups<span class="n" id="n-startups">0</span></button>
+    <button class="tab" id="tab-startups" data-f="startups" aria-pressed="true">Startup roles<span class="n" id="n-startups">0</span></button>
     <button class="tab" id="tab-todo" data-f="todo" aria-pressed="false">To apply<span class="n" id="n-todo">0</span></button>
     <button class="tab" id="tab-maybe" data-f="maybe" aria-pressed="false">Maybe<span class="n" id="n-maybe">0</span></button>
     <button class="tab" id="tab-applied" data-f="applied" aria-pressed="false">Applied<span class="n" id="n-applied">0</span></button>
@@ -123,30 +123,10 @@ header p { margin: 0; color: var(--muted); max-width: 65ch }
   function renderStartups(ql) {
     if (!startups) { out.append(el("div", "empty", "Loading startup roles…")); return; }
     if (startups.hold_until) out.append(el("div", "hold", "New audits are on hold until " + startups.hold_until.slice(0, 16).replace("T", " ") + " UTC (weekly usage limit). The queue starts then, in this order."));
-    GROUPS.forEach(([g, title, sub]) => {
-      const rs = startups.rows.filter(r => r.group === g && (!ql || ((r.role || "") + " " + (r.company || "")).toLowerCase().includes(ql)));
-      if (!rs.length) return;
-      const sec = el("section", "sgroup"); sec.append(el("h2", null, title + " (" + rs.length + ")")); if (sub) sec.append(el("p", "sub", sub));
-      const list = el("div", "list");
-      rs.forEach(r => {
-        const row = el("article", "srow");
-        const t = el("p", "title", r.role || "Role"); t.append(" "); t.append(el("span", "co", "at " + r.company)); row.append(t);
-        const meta = el("div", "meta");
-        if (r.queue_position) meta.append(el("span", "qpos", "#" + r.queue_position + " in queue"));
-        meta.append(el("span", "chip src", r.stage));
-        if (r.location) meta.append(el("span", null, r.location));
-        if (r.posted) meta.append(el("span", null, "posted " + r.posted));
-        row.append(meta);
-        const nx = el("p", "next" + (r.owner === "you" ? " you" : "")); nx.append(el("b", null, r.owner === "you" ? "You: " : "Next: ")); nx.append(r.next || ""); row.append(nx);
-        if (r.apply_note) row.append(el("p", "note", r.apply_note));
-        const links = el("div", "links");
-        [["Job post", r.job_url], ["Report", (r.links || {}).report], ["Action Plan", (r.links || {}).action_plan], ["Research story", (r.links || {}).story]].forEach(([label, u]) => {
-          const su = safe(u); if (!su) return; const a = el("a", null, label + " ↗"); a.href = su; a.target = "_blank"; a.rel = "noopener"; links.append(a); });
-        if (links.children.length) row.append(links);
-        list.append(row);
-      });
-      sec.append(list); out.append(sec);
-    });
+    // The pipeline itself (audits, queue, emails) moved to its own page (sponsor, 2026-11-30: "too confusing").
+    const lk = el("p", "sub"); lk.append("Startups already in the add-vee pipeline (audits, queue, emails) are on the ");
+    const pa = el("a", null, "Startup pipeline page ↗"); pa.href = "https://claude.ai/artifact/Af91pSdXoqskToP9HQ8zAf"; pa.target = "_blank"; pa.rel = "noopener";
+    lk.append(pa); lk.append(". Here: startup roles still waiting for your decision."); out.append(lk);
     const pend = rows.filter(r => bucket(r) === "pending" && (!ql || ((r.role || "") + " " + (r.company || "")).toLowerCase().includes(ql)));
     if (pend.length) {
       const sec = el("section", "sgroup"); sec.append(el("h2", null, "Pending decision (" + pend.length + ")"));
@@ -154,11 +134,11 @@ header p { margin: 0; color: var(--muted); max-width: 65ch }
       const list = el("div", "list");
       pend.forEach(r => { const e = rowEl(r); const n = startupNote(r); if (n) { const body = e.children[1]; body.insertBefore(el("p", "note", "Scout: " + n), body.children[2] || null); } list.append(e); });
       sec.append(list); out.append(sec);
-    }
+    } else out.append(el("div", "empty", "No startup roles waiting for your decision."));
   }
 
   function render() {
-    document.getElementById("n-startups").textContent = startups ? startups.rows.filter(r => r.group !== "outreach" && r.group !== "other").length + rows.filter(r => bucket(r) === "pending").length : 0;
+    document.getElementById("n-startups").textContent = startups ? rows.filter(r => bucket(r) === "pending").length : 0;
     if (filter === "startups") {
       document.querySelectorAll(".tab").forEach(t => t.setAttribute("aria-pressed", String(t.dataset.f === filter)));
       out.replaceChildren(); renderStartups(q.toLowerCase()); return;

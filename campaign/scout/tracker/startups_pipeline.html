@@ -1,0 +1,112 @@
+<title>Startup Pipeline</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: header, a sticky row of tabs (one per pipeline stage, with counts), then one card per startup. */
+:root {
+  --bg: #f6f7f5; --surface: #ffffff; --fg: #1c2420; --muted: #5d6a63; --line: #dfe4e0;
+  --accent: #1f7a5a; --accent-soft: #e2f1ea; --you: #9a6a12; --you-soft: #f7eed9;
+  --font-body: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #121614; --surface: #1a201d; --fg: #e4ebe7; --muted: #95a39b; --line: #2b3430;
+  --accent: #5cc79c; --accent-soft: #1d3a2e; --you: #e0b45a; --you-soft: #3a3020; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #121614; --surface: #1a201d; --fg: #e4ebe7; --muted: #95a39b; --line: #2b3430;
+  --accent: #5cc79c; --accent-soft: #1d3a2e; --you: #e0b45a; --you-soft: #3a3020; color-scheme: dark }
+* { box-sizing: border-box }
+body { background: var(--bg); color: var(--fg); font: 15px/1.5 var(--font-body); margin: 0 }
+.wrap { max-width: 860px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 24px 64px }
+h1 { font-size: 1.5rem; font-weight: 600; margin: 0 0 4px }
+header p { margin: 0; color: var(--muted); max-width: 65ch }
+header a { color: var(--accent); font-weight: 500 }
+.bar { position: sticky; top: 0; z-index: 5; background: var(--bg); padding-block: 14px 10px; border-bottom: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px }
+.tab { font: 500 .85rem var(--font-body); border: 1px solid var(--line); background: var(--surface); color: var(--fg); border-radius: 999px; padding: 6px 12px; cursor: pointer }
+.tab[aria-selected="true"] { background: var(--accent); border-color: var(--accent); color: var(--bg) }
+.tab .n { font-family: var(--font-mono); margin-left: 4px; opacity: .8 }
+.tab:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px }
+.sub { color: var(--muted); font-size: .9rem; margin: 14px 0 10px; max-width: 65ch }
+.list { display: grid; gap: 8px }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; display: grid; gap: 4px; min-width: 0 }
+.title { font-weight: 600; margin: 0; overflow-wrap: anywhere }
+.title .co { font-weight: 400; color: var(--muted) }
+.meta { display: flex; flex-wrap: wrap; gap: 6px; font-size: .85rem; color: var(--muted) }
+.chip { font: 500 .72rem var(--font-mono); padding: 2px 7px; border-radius: 6px; border: 1px solid var(--line) }
+.qpos { font: 600 .78rem var(--font-mono); padding: 2px 7px; border-radius: 6px; background: var(--accent-soft); color: var(--accent) }
+.next { font-size: .9rem; margin: 2px 0 0 }
+.next b { color: var(--accent) }
+.next.you b { color: var(--you) }
+.note { color: var(--muted); font-size: .85rem; margin: 0; overflow-wrap: anywhere }
+.links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 4px; font-size: .9rem }
+.links a { color: var(--accent); font-weight: 500 }
+.empty { padding: 24px; border: 1px dashed var(--line); border-radius: 10px; color: var(--muted); text-align: center }
+.updated { color: var(--muted); font-size: .8rem; margin-top: 20px }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>Startup pipeline</h1>
+    <p>Every startup hiring for SEO that is in the add-vee pipeline: where its audit and email stand, and what happens next. Startup roles still waiting for your decision are on the <a id="jobs-link" href="https://claude.ai/artifact/7idQXkKrxYLBpAkVBSdFhj" target="_blank" rel="noopener">job applications page ↗</a>; the order of the queue is set on the <a href="https://claude.ai/artifact/VzeiARzUDia7WhcjG16STK" target="_blank" rel="noopener">Outreach Board ↗</a>.</p>
+  </header>
+  <div class="bar" role="tablist" aria-label="Pipeline stage" id="tabs"></div>
+  <p class="sub" id="sub"></p>
+  <main class="list" id="out" role="tabpanel"></main>
+  <p class="updated" id="updated"></p>
+</div>
+
+<script>
+(function () {
+  const STAGES = [
+    ["email_ready", "Email ready", "Audit done, email 1 drafted in Gmail. Sending is scheduled from the Outreach Board."],
+    ["running", "Audit running", "Being researched now (one audit at a time)."],
+    ["queue", "In the queue", "Gate approved or released, in the order they will start."],
+    ["release", "To release", "Found and checked, no audit yet. Release them on the Outreach Board's Next runs tab."],
+    ["outreach", "Email sent", "Email 1 is out and follow-ups are running. Apply now if you haven't."]];
+  let data = null, tab = "email_ready";
+  try { const t = localStorage.getItem("pipeline.tab"); if (t) tab = t; } catch (e) {}
+  const el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; };
+  const safe = u => typeof u === "string" && u.startsWith("https://") ? u : null;
+
+  function render() {
+    const bar = document.getElementById("tabs"); bar.replaceChildren();
+    STAGES.forEach(([g, label]) => {
+      const n = data ? data.rows.filter(r => r.group === g).length : 0;
+      const b = el("button", "tab"); b.type = "button"; b.setAttribute("role", "tab"); b.setAttribute("aria-selected", String(g === tab));
+      b.append(label); b.append(el("span", "n", String(n)));
+      b.addEventListener("click", () => { tab = g; try { localStorage.setItem("pipeline.tab", g); } catch (e) {} render(); });
+      bar.append(b);
+    });
+    const st = STAGES.find(s => s[0] === tab) || STAGES[0];
+    document.getElementById("sub").textContent = st[2];
+    const out = document.getElementById("out"); out.replaceChildren();
+    if (!data) { out.append(el("div", "empty", "Loading…")); return; }
+    if (data.hold_until) out.append(el("div", "empty", "New audits are on hold until " + data.hold_until.slice(0, 16).replace("T", " ") + " UTC (usage limit)."));
+    const rows = data.rows.filter(r => r.group === st[0]);
+    if (!rows.length) { out.append(el("div", "empty", "Nothing here right now.")); return; }
+    rows.forEach(r => {
+      const c = el("article", "card");
+      const t = el("p", "title", r.role || "Role"); t.append(" "); t.append(el("span", "co", "at " + r.company)); c.append(t);
+      const m = el("div", "meta");
+      if (r.queue_position) m.append(el("span", "qpos", "#" + r.queue_position + " in queue"));
+      if (r.stage) m.append(el("span", "chip", r.stage));
+      if (r.location) m.append(el("span", null, r.location));
+      if (r.posted) m.append(el("span", null, "posted " + r.posted));
+      c.append(m);
+      if (r.next) { const nx = el("p", "next" + (r.owner === "you" ? " you" : "")); nx.append(el("b", null, r.owner === "you" ? "You: " : "Next: ")); nx.append(r.next); c.append(nx); }
+      if (r.apply_note) c.append(el("p", "note", r.apply_note));
+      const links = el("div", "links");
+      [["Job post", r.job_url], ["Report", (r.links || {}).report], ["Action Plan", (r.links || {}).action_plan], ["Research story", (r.links || {}).story]].forEach(([label, u]) => {
+        const s = safe(u); if (!s) return; const a = el("a", null, label + " ↗"); a.href = s; a.target = "_blank"; a.rel = "noopener"; links.append(a); });
+      if (links.children.length) c.append(links);
+      out.append(c);
+    });
+  }
+  render();
+  fetch("startups.json").then(r => r.json()).then(d => {
+    data = d; render();
+    document.getElementById("updated").textContent = "Updated " + new Date(d.updated_at).toLocaleString(undefined, { weekday: "short", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" });
+  }).catch(() => { data = { rows: [] }; render(); });
+})();
+</script>
