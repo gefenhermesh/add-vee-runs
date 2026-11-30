@@ -290,3 +290,4 @@ Queue: 400 longlist + 36 hand leads added or merged.
 - 2026-11-30T18:32:50Z sponsor: merge 45 (brand-extraction check) - merged. Back-check before Tue sends requested from the engineer.
 - 2026-11-30T18:33:14Z yipitdata stopped on the 5-hour limit (reset 18:30); resumed by manager, told to merge master (#43-45).
 - 2026-11-30T18:38:59Z brand back-check (--packets): Help Scout 0/417, Gambit 0/76, GC AI 0 real (5 flags = 4 ads + 1 Gemini mix-up), Upwind 0/138; email claims unchanged; Tue sends go. Vega/Bay/Glow pending. Asked engineer for a follow-up PR with the ads/GC.ai fixes (landed after #45 merge?).
+- 2026-11-30T19:00:26Z sponsor merged add-vee #46 (one content plan, Focused depth default for outreach) and #47 (brand-check fixes). YipitData told to merge master before Loop C.
