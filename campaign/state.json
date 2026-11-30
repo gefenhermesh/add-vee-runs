@@ -1608,7 +1608,7 @@
    "slug": "yipitdata",
    "company": "YipitData",
    "domain": "yipitdata.com",
-   "status": "waiting_gate",
+   "status": "released",
    "b2b": true,
    "reason": "Alt-data / market-research company ($1B+ valuation, Carlyle Series E up to $475M, Dec 2021) is hiring its first SEO & AEO owner to build organic and AI-answer discovery 'from the ground up', with AI citation share as a success metric. A developed but unlinked /resources/ library (443 URLs, 95% of sampled posts link to no other post) gives add-vee's blog audit an obvious 'how I'd start'.",
    "gating_rating": "seo_job_opening",
@@ -1652,6 +1652,10 @@
    "nudges": 0,
    "notified": {
     "gate": "2026-11-29T09:33:05+00:00"
+   },
+   "gate_approval": {
+    "ts": "2026-11-30T15:36:07Z",
+    "sponsor_words": "Approve (Outreach Board)"
    }
   },
   {
@@ -1866,7 +1870,7 @@
    "slug": "telnyx",
    "company": "Telnyx",
    "domain": "telnyx.com",
-   "status": "waiting_gate",
+   "status": "approved_waiting",
    "b2b": true,
    "reason": "Profitable private CPaaS / voice-AI API company selling to developers, who (its own JD says) ask ChatGPT, Perplexity and Google which voice, messaging, IoT or inference provider to use. It has an AEO team under a Director of AEO and is hiring two AEO/SEO roles now, so an add-vee read of how AI answers rank Telnyx vs Twilio, Vonage and Plivo is a direct 'how I'd start in the role'.",
    "gating_rating": "seo_job_opening",
@@ -1923,6 +1927,11 @@
    "nudges": 0,
    "notified": {
     "gate": "2026-11-29T10:32:56+00:00"
+   },
+   "gate_approval": {
+    "ts": "2026-11-30T15:36:16Z",
+    "sponsor_words": "Approve (Outreach Board), scope as is",
+    "order": 1
    }
   },
   {
@@ -2387,16 +2396,5 @@
    "to": "darius.tabatabai@kraken.com"
   }
  ],
- "open_questions": [
-  {
-   "id": "telnyx-scope",
-   "slug": "telnyx",
-   "text": "Telnyx scope: keep IoT and Model Inference (56 of 216 questions), or drop them? Manager recommends keeping both: inference is Telnyx's new AI positioning, and thin third-party coverage there is itself an off-page finding.",
-   "options": [
-    "Keep both (approve as is)",
-    "Drop IoT",
-    "Drop both"
-   ]
-  }
- ]
+ "open_questions": []
 }
