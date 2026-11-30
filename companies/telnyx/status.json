@@ -1,6 +1,6 @@
 {
-  "stage": "waiting_gate_1_2",
-  "ts": "2026-11-29T10:26:03Z",
-  "note": "Loop A approved (round 2); Scope & Prompts published at https://claude.ai/artifact/M6u6Cvn3H2H9F2sxyJbi18; waiting for gate_1_2_approval.json",
+  "stage": "loop_b",
+  "ts": "2026-11-30T20:32:05Z",
+  "note": "Gate 1-2 approved (scope as is); starting Stage 3-4 ChatGPT collection",
   "branch": "campaign/telnyx"
 }
