@@ -100,6 +100,7 @@ SEO_TERMS = re.compile(r"\b(seo|aeo|geo|search engine optimi[sz]ation|generative
                        r"answer engine optimi[sz]ation|ai search|llm (search|visibility)|ai visibility|organic search|"
                        r"organic (traffic|growth)|search console|keyword research|technical seo)\b", re.I)
 SEO_CORE_MIN = 3
+STRETCH_MIN = 1  # a growth role open to LATAM with an SEO/AEO pillar (see _screen)
 # US businesses that, by the sponsor's experience, hire only locally (sponsor, 2026-11-25): stores, local services,
 # health systems, schools, dealerships, real estate, construction, law firms, restaurants, manufacturers; and US
 # staffing / W-2 contract shops.
@@ -232,7 +233,12 @@ def screen(post, desc):
     r = _screen(post, desc)
     if r["lean"] != "skip" and not SEO_ROLE.search(post.get("title", "")):
         n = len(SEO_TERMS.findall(desc or ""))
-        r["why"] = [f"growth/marketing title; SEO/GEO/AEO is the core of the description ({n} mentions)"] + r["why"]
+        if n < SEO_CORE_MIN:  # passed only as a stretch role (see _screen)
+            r["why"] = ["stretch: generalist growth role with an SEO/AEO pillar, open to Latin America (like the AI-First "
+                        "Growth Marketer he applied to, 2026-11-30)"] + r["why"]
+            r["stretch"] = True
+        else:
+            r["why"] = [f"growth/marketing title; SEO/GEO/AEO is the core of the description ({n} mentions)"] + r["why"]
         r["growth_title"] = True
     return r
 
@@ -269,7 +275,12 @@ def _screen(post, desc):
         return {"lean": "skip", "why": ["pay too low"], "quotes": [pay.group(0)]}
     if not SEO_ROLE.search(post.get("title", "")):
         hits = SEO_TERMS.findall(desc or "")
-        if not (GROWTH_ROLE.search(post.get("title", "")) and len(hits) >= SEO_CORE_MIN):
+        # Stretch roles (sponsor, 2026-11-30: applied to "AI-First Growth Marketer", remote Costa Rica, where SEO/AEO is
+        # one of six pillars: "not pure SEO, but a leap I can make and they might want"). A growth/marketing title with a
+        # real SEO/AEO pillar passes with fewer mentions when the post is open to Latin America / Costa Rica.
+        if GROWTH_ROLE.search(post.get("title", "")) and len(hits) >= STRETCH_MIN and STRONG_LATAM.search(desc or ""):
+            pass
+        elif not (GROWTH_ROLE.search(post.get("title", "")) and len(hits) >= SEO_CORE_MIN):
             return {"lean": "skip", "why": ["not an SEO role"], "quotes": []}
     onsite = sentences_with(ONSITE, text)
     if onsite and not re.search(r"\b(fully remote|100% remote|remote[- ]first)\b", text, re.I):

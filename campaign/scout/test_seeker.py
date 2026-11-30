@@ -197,3 +197,12 @@ def test_content_writer_titles_are_skipped():
         assert r["lean"] == "skip", t
     r = seeker.screen({"title": "SEO Manager", "company": "X", "location": "Latin America", "region": "latam"}, desc)
     assert r["lean"] != "skip"
+
+
+def test_stretch_growth_role_open_to_latam():
+    import seeker
+    desc = "Location: Remote - Costa Rica. Fully remote. Own marketing end to end: CRM, email, SEO, AEO, website, PR."
+    r = seeker.screen({"title": "AI-First Growth Marketer", "company": "X", "location": "Council Bluffs, IA", "region": "latam"}, desc)
+    assert r["lean"] != "skip" and r.get("stretch")
+    r = seeker.screen({"title": "Growth Marketer", "company": "X", "location": "US", "region": "us"}, "Remote US. Paid ads, lifecycle, SEO.")
+    assert r["lean"] == "skip"

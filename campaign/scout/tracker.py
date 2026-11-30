@@ -113,6 +113,14 @@ def learn(docs_dir):
         d = json.loads(f.read_text())
         d = d.get("data", d)
         name = (d.get("company") or "").strip()
+        if d.get("applied"):  # what he did apply to is taste too (sponsor, 2026-11-30: "let the scout learn ... a leap I can make")
+            marks = fb.setdefault("sponsor_marks", {}).setdefault("applied", [])
+            entry = {"role": d.get("role"), "company": (d.get("company") or "").strip(), "terms": d.get("terms"),
+                     "note": d.get("note"), "marked": d.get("applied_at")}
+            if entry not in marks:
+                marks.append(entry)
+                added.append(f"{entry['company']} (applied)")
+            continue
         reason = {"field_not_interesting": "not_for_me"}.get(d.get("skip_reason"), d.get("skip_reason"))  # merged 2026-11-25
         if reason in ("salary_low", "not_for_me", "not_remote"):  # not_remote: sponsor, 2026-11-26
             marks = fb.setdefault("sponsor_marks", {}).setdefault(reason, [])
