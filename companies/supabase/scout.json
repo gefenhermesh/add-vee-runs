@@ -1,0 +1,366 @@
+{
+ "scout_version": 6,
+ "company": "Supabase",
+ "domain": "supabase.com",
+ "slug": "supabase",
+ "scouted": "2026-11-30",
+ "b2b": true,
+ "track": "seo_job",
+ "job": {
+  "title": "Growth Manager, GEO / AEO",
+  "url": "https://jobs.ashbyhq.com/supabase/d6af503b-acc4-40c9-83d8-d4fe0dcc2dd5",
+  "linkedin_url": "https://www.linkedin.com/feed/update/urn:li:activity:7533183099531075585/",
+  "source_url": "https://www.linkedin.com/feed/update/urn:li:activity:7533183099531075585/",
+  "posted": "2026-11-05",
+  "board_published": "2026-11-05T23:27:16Z",
+  "location": "Remote, AMER (Ashby: isRemote true, workplaceType Remote, no secondary locations); full-time; compensation not displayed",
+  "open_checked": "2026-11-30T17:31:11+00:00",
+  "open_check_note": "jobs.py check-open (no --key) on the Ashby URL: state 'open', post 'open', company_board ashby:supabase, matching_roles ['Growth Manager, GEO / AEO'], careers_page_mentions_seo true, checked 2026-11-30T17:31:11Z. The Ashby posting API lists it (department/team Marketing).",
+  "seniority": "mid-senior IC/channel owner: 'You'll own that channel', sets strategy and executes; 4+ years SEO/organic growth/content-led acquisition at a developer tool company, 1+ year hands-on GEO/AEO",
+  "reports_to": "not named in the JD (team: Marketing). Couldn't verify the marketing/growth lead from public sources; a Growth.Talent aggregator page says Supabase's growth team reports into product leadership (unverified).",
+  "seo_share_of_jd": "about 90%: of 10 'What you'll do' bullets, 8 are GEO/AEO/SEO work outright (prompt strategy, measurement, citation experiments, content roadmap for LLMs, off-site citations on Reddit/YouTube/review sites/listicles, agent-readable site, competitor gaps, SEO fundamentals) and 2 are adjacent (teaching the company to write citable content, 'stay ahead of the market'); all 4 requirements are SEO/GEO (SEO/organic years, GEO/AEO year, citation/AI-referral track record, technical SEO: crawling, indexing, structured data, log analysis). Counts as an SEO opening."
+ },
+ "source_of_lead": "LinkedIn roundup post https://www.linkedin.com/feed/update/urn:li:activity:7533183099531075585/ (2026-11-30), passed by the manager; not opened here",
+ "reason": "Open-source Postgres backend platform (~350-400 people, $500M Series F at $10B pre-money, June 2026) hiring a fully remote AMER 'Growth Manager, GEO / AEO' that is ~90% GEO/AEO/SEO work, workable from LATAM. Caution: a $10B category leader with a strong brand and big applicant pool is at the far edge of the startup route, and the role wants dev-tool experience.",
+ "gating_rating": "seo_job_opening",
+ "gating_note": "Hiring the search/AI-search owner itself. No SEO team or SEO person found in public sources (couldn't verify), but there is a content team, PMM, a growth product function and web/engineering the role works with; the 448-post blog and docs/KB/library are well built. Not a block on this route. Fit caveat: under 500 people (careers page 350+, JD ~400) but valued at $10B+ with over $1B raised: closer to a category leader than a typical startup; record but let the sponsor decide.",
+ "marketing_leadership": {
+  "status": "couldn't verify",
+  "who": [],
+  "evidence": [
+   "JD names the Marketing team and collaborators (content, growth product, engineering, PMM, leadership) but not the manager: https://api.ashbyhq.com/posting-api/job-board/supabase (accessed 2026-11-30)",
+   "WebSearch for Supabase CMO/VP Marketing/Head of Growth found no named person (2026-11-30); Growth.Talent says the growth team reports into product leadership (unverified, aggregator)"
+  ]
+ },
+ "seo_team": {
+  "status": "couldn't verify",
+  "evidence": [
+   "No SEO-titled person found via WebSearch (2026-11-30); the open role says 'Keep SEO fundamentals compounding', implying no dedicated owner today (inferred)"
+  ]
+ },
+ "situation": {
+  "estimate": "Supabase is the default open-source Postgres backend for app builders and, increasingly, AI app builders and agents (nearly 10M developers, 250k+ customers per its Series F coverage). It raised a $500M Series F at $10B pre-money in June 2026, seven months after a $100M round at $5B, and is hiring 82 roles, almost all remote. Marketing is developer-led (DevRel, new media, video, content) and the company now wants a dedicated owner for AI-answer visibility because 'builders now ask ChatGPT & Claude before they ask Google'. It is scaling fast toward a large-company profile.",
+  "confidence": "medium"
+ },
+ "trigger": {
+  "type": "job_post",
+  "detail": "Growth Manager, GEO / AEO (Remote, AMER) on Supabase's Ashby board, published 2026-11-05; surfaced in a LinkedIn roundup 2026-11-30",
+  "date": "2026-11-05",
+  "source": "https://jobs.ashbyhq.com/supabase/d6af503b-acc4-40c9-83d8-d4fe0dcc2dd5"
+ },
+ "fit_evidence": [
+  {
+   "claim": "Headcount: '350+ team members in 60+ countries' (careers page); '~400 team members' (JD 'About the team')",
+   "kind": "direct",
+   "url": "https://supabase.com/careers",
+   "date": "accessed 2026-11-30"
+  },
+  {
+   "claim": "Latest round: $500M Series F at $10B pre-money, led by GIC, Stripe second investment, Georgian and Salesforce Ventures new (CEO blog post dated 4 Jun 2026)",
+   "kind": "direct",
+   "url": "https://supabase.com/blog/series-f",
+   "date": "2026-06-04"
+  },
+  {
+   "claim": "Press: $10.5B post-money; prior round $100M at $5B in October 2025",
+   "kind": "unverified",
+   "url": "https://techcrunch.com/2026/06/05/supabase-doubles-valuation-to-10b-in-8-months/",
+   "date": "2026-06-05 (WebSearch summary, not opened)"
+  },
+  {
+   "claim": "Over $1B raised total (careers page and JD)",
+   "kind": "direct",
+   "url": "https://supabase.com/careers",
+   "date": "accessed 2026-11-30"
+  },
+  {
+   "claim": "B2B developer platform: buyers are developers and engineering teams choosing a backend; solutions pages for B2B SaaS, agencies, AI builders, enterprise",
+   "kind": "direct",
+   "url": "https://supabase.com/sitemap_www.xml",
+   "date": "accessed 2026-11-30"
+  },
+  {
+   "claim": "buying_journey considered: a developer or small team picks the backend after comparing options (Firebase, Neon, Convex, Appwrite); at enterprise scale a committee, but most signups are self-serve",
+   "kind": "inferred",
+   "url": "https://encore.dev/articles/supabase-alternatives",
+   "date": "2026-11-05"
+  }
+ ],
+ "site_and_content": {
+  "blog": "448 posts under /blog/ (2020-05-01 to 2026-11-23), 78 with lastmod in the last 12 months; sampled 20: median 1,232 words, 4.1 in-body links to other posts, none with zero links; impression 'looks planned' (blog_sample.py, link-aware)",
+  "other_content": "docs, knowledge base (/kb), library sitemaps; 49 customer stories; 18 solutions pages",
+  "comparison_pages": "3 own /alternatives pages (vs Auth0, vs Firebase, vs Heroku Postgres); none vs Neon, Convex or Appwrite found in sitemap_www.xml; /alternatives index 404",
+  "ai_artifacts": "llms.txt present (200, 3.5KB) - weak signal only",
+  "tool": "blog_sample.py supabase.com + curl of sitemap_www.xml, 2026-11-30"
+ },
+ "blog_signal": {
+  "impression": "looks planned",
+  "reading": [
+   "developed blog: 448 posts under /blog/, 78 with lastmod in the last 12 months",
+   "internal linking looks decent: 4.1 in-body links to other posts on average, 0% of 20 sampled posts with none",
+   "29% of posts in the 6 main topics (launch-week/product-update heavy: beta, postgres, launch, hackathon, week, update)",
+   "no blog taxonomy pages in the sitemap; 2 hub-like posts"
+  ],
+  "tool": "blog_sample.py supabase.com, 2026-11-30"
+ },
+ "jobs": {
+  "board": "https://api.ashbyhq.com/posting-api/job-board/supabase",
+  "open_roles": 82,
+  "by_location": "Remote Global 47, Remote AMER 14, Remote APAC 7, Remote EMEA 5, a few city-tagged remote roles, 1 San Francisco",
+  "marketing_roles": "Growth Manager GEO/AEO (Remote AMER), Head of New Media (Remote AMER), Video Producer (SF remote), Dev Experiences and Community Lead (SF), 4 Developer Relations roles, AWS Partner Marketing Manager (Partnerships, Remote AMER)",
+  "checked": "2026-11-30"
+ },
+ "seo_need": {
+  "rating": "high",
+  "buyer_research": "Developers compare backends by search and increasingly by asking ChatGPT/Claude (the JD says so in its first line). The category is covered by many 'best BaaS' and 'Supabase alternatives' listicles, dev.to roundups, Product Hunt and ramp.com vendor pages; self-serve signups, so visibility directly drives revenue.",
+  "competitors": [
+   {
+    "name": "Convex",
+    "seo_investment": "a dedicated 'Convex vs. Supabase' comparison page aimed at them (80 mentions of Supabase) plus Stack blog content",
+    "evidence_url": "https://www.convex.dev/compare/supabase"
+   },
+   {
+    "name": "Appwrite",
+    "seo_investment": "ranks its own 'Best backend as a service platforms (2026)' listicle, 46 Supabase mentions",
+    "evidence_url": "https://appwrite.io/blog/post/best-backend-as-a-service-platforms"
+   },
+   {
+    "name": "Encore",
+    "seo_investment": "'Best Supabase Alternatives in 2026' article updated Nov 5 2026, ranks for 'Supabase alternatives'",
+    "evidence_url": "https://encore.dev/articles/supabase-alternatives"
+   },
+   {
+    "name": "Neon",
+    "seo_investment": "active blog; frequent subject of Supabase-vs-Neon comparisons by third parties",
+    "evidence_url": "https://neon.com/blog"
+   },
+   {
+    "name": "Firebase (Google)",
+    "seo_investment": "brand and Google-backed docs/blog; the incumbent Supabase positions against",
+    "evidence_url": "https://firebase.blog/"
+   }
+  ],
+  "serp_checks": [
+   {
+    "query": "best backend as a service 2026 Supabase alternatives",
+    "top_results": [
+     "dev.to roundups (selfhost, momen_hq)",
+     "northflank.com/blog/supabase-alternative",
+     "appwrite.io best BaaS listicle",
+     "softr.io",
+     "encore.dev",
+     "ramp.com vendors",
+     "tooljet",
+     "uibakery"
+    ],
+    "date": "2026-11-30 (WebSearch, not Google via Bright Data)"
+   },
+   {
+    "query": "Supabase vs Firebase vs Neon vs Convex comparison",
+    "top_results": [
+     "producthunt alternatives",
+     "stack.convex.dev",
+     "dev.to comparisons",
+     "convex.dev/compare/supabase",
+     "metacto",
+     "bejamas",
+     "encore.dev"
+    ],
+    "date": "2026-11-30 (WebSearch)"
+   }
+  ],
+  "cost_of_absence": "Competitors (Convex, Appwrite, Encore and others) write the 'Supabase alternatives' and 'best BaaS' pages that AI answers cite; Supabase has own comparison pages only vs Firebase, Auth0 and Heroku, none vs Neon, Convex or Appwrite. If AI answers to 'which backend for my app/agent' lean on rivals' listicles, Supabase loses signups at the moment of choice, as the JD itself says.",
+  "why_not_yet": "never_prioritized as a dedicated channel: growth has been community/DevRel/launch-week driven; the JD creates the first owner for GEO/AEO and 'SEO fundamentals' (inferred)",
+  "evidence": [
+   "https://jobs.ashbyhq.com/supabase/d6af503b-acc4-40c9-83d8-d4fe0dcc2dd5",
+   "https://www.convex.dev/compare/supabase",
+   "https://supabase.com/sitemap_www.xml"
+  ]
+ },
+ "moment_read": {
+  "stage": "hiring_seo",
+  "why_now": "Fresh from a $500M Series F, Supabase opened its first dedicated GEO/AEO owner role on Nov 5 because developers now pick a backend from ChatGPT/Claude answers; rivals already publish comparison and 'alternatives' pages aimed at them.",
+  "signals": [
+   {
+    "signal": "Growth Manager, GEO / AEO: own GEO/AEO strategy, win citations, make the site agent-readable, close competitor gaps, keep SEO fundamentals",
+    "source": "https://jobs.ashbyhq.com/supabase/d6af503b-acc4-40c9-83d8-d4fe0dcc2dd5",
+    "date": "2026-11-05"
+   },
+   {
+    "signal": "$500M Series F at $10B pre-money, 'to support our growth'",
+    "source": "https://supabase.com/blog/series-f",
+    "date": "2026-06-04"
+   },
+   {
+    "signal": "Competitor comparison page aimed at them: 'Convex vs. Supabase'; Appwrite and Encore listicles rank for Supabase alternatives",
+    "source": "https://www.convex.dev/compare/supabase",
+    "date": "accessed 2026-11-30"
+   },
+   {
+    "signal": "Own comparison coverage thin: only 3 /alternatives pages (Firebase, Auth0, Heroku Postgres)",
+    "source": "https://supabase.com/sitemap_www.xml",
+    "date": "accessed 2026-11-30"
+   }
+  ],
+  "help_kind": "the role itself (remote AMER GEO/AEO owner); as an application portfolio piece, an AI-search visibility audit for 'backend for my app/agent' prompts vs Firebase, Neon, Convex, Appwrite",
+  "confidence": "medium"
+ },
+ "work_fit": {
+  "hq": "no offices: fully remote company ('There are no Supabase offices'); legal entity Supabase Inc., US (inferred)",
+  "offices": [
+   "none (co-working allowance anywhere)"
+  ],
+  "remote_policy": "'Fully Remote. We hire globally. We believe you can do your best work from anywhere. There are no Supabase offices' (JD and careers page)",
+  "open_roles_remote": "81 of 82 roles remote: 47 Remote Global, 14 Remote AMER (incl. this one), 7 APAC, 5 EMEA, a few city-tagged remote; 1 San Francisco on-site",
+  "marketing_team": "Marketing department with content team, PMM, DevRel (4 open roles), new media, video; growth product and web/engineering partners; leader not named",
+  "contractor_signals": "none found for SEO/content; employees across 60+ countries suggests employer-of-record hiring (inferred)",
+  "employee_rating": "high",
+  "consultant_rating": "low",
+  "one_line": "Born-remote, 350-400 people in 60+ countries, and this role is Remote AMER: workable from LATAM as an employee; no sign they use outside SEO help, so consultant odds are low.",
+  "sources": [
+   "https://supabase.com/careers",
+   "https://api.ashbyhq.com/posting-api/job-board/supabase"
+  ],
+  "checked": "2026-11-30"
+ },
+ "reply_odds": {
+  "rating": "medium",
+  "why": "SEO need high, funded, growing and the role is remote AMER and almost all GEO/AEO/SEO: a strong match on paper. Against: no named hiring manager, a $10B well-known brand will draw many strong applicants, and the JD asks for experience at a developer tool company plus a shown GEO/AEO track record. Best route: apply on Ashby with the audit as the portfolio piece."
+ },
+ "remote_hiring_evidence": "Role location 'Remote, AMER' (Ashby isRemote true, workplaceType Remote); company 'Fully Remote. We hire globally ... There are no Supabase offices'; 56 of 82 postings flagged isRemote, 81 of 82 locations start with 'Remote'. Recorded remote_americas for this role (company-wide it is remote_global).",
+ "brightdata_requests": 0,
+ "features": {
+  "industry": "devtools",
+  "stage": "series_c_plus",
+  "situation": "category_leader",
+  "size_band": "201_1000",
+  "geo": "us",
+  "marketing_gating": "sweet_spot",
+  "trigger": "job_post",
+  "finding_pattern": "unknown",
+  "recipient_role": "other",
+  "ask_track": "job_application",
+  "opener_type": "their_words",
+  "email_variant": "v4_two_images",
+  "subject_style": "how_ai_sees_x",
+  "send_slot": "sun_thu_morning_local",
+  "contact_verified": "no",
+  "buying_journey": "considered",
+  "seo_need": "high",
+  "remote_hiring": "remote_americas",
+  "moment": "hiring_seo"
+ },
+ "contacts": [
+  {
+   "name": "Hiring manager (name not found)",
+   "role": "Lead of the Marketing team / growth the role sits in; not named in the JD",
+   "email": null,
+   "email_verified": false,
+   "source": "https://jobs.ashbyhq.com/supabase/d6af503b-acc4-40c9-83d8-d4fe0dcc2dd5 (2026-11-05)",
+   "recipient_rank": 1
+  },
+  {
+   "name": "Paul Copplestone",
+   "role": "CEO and Co-Founder (fallback only; at ~400 people not the natural recipient)",
+   "email": null,
+   "email_verified": false,
+   "source": "https://supabase.com/blog/series-f (2026-06-04)",
+   "recipient_rank": 2
+  }
+ ],
+ "outreach_angle": {
+  "hook": "Their words: 'When someone asks about a backend as a service or a database, Supabase should be in that answer: named, cited, and recommended' and 'Track where competitors get named and we don't'. Show which prompts (backend for an AI app, Supabase alternatives, Supabase vs Neon/Convex) cite Convex's comparison page and Appwrite/Encore listicles, and where Supabase has no own comparison page, as 'how I'd start in the role'.",
+  "source": "https://jobs.ashbyhq.com/supabase/d6af503b-acc4-40c9-83d8-d4fe0dcc2dd5",
+  "date": "2026-11-05"
+ },
+ "sources": [
+  {
+   "url": "https://jobs.ashbyhq.com/supabase/d6af503b-acc4-40c9-83d8-d4fe0dcc2dd5",
+   "date": "2026-11-05 (checked 2026-11-30T17:31:11Z)",
+   "kind": "direct",
+   "result": "jobs.py check-open: open, company_board ashby:supabase"
+  },
+  {
+   "url": "https://api.ashbyhq.com/posting-api/job-board/supabase",
+   "date": "accessed 2026-11-30",
+   "kind": "direct",
+   "result": "82 jobs; full JD of Growth Manager, GEO / AEO; ~400 team members, $500M Series F, fully remote"
+  },
+  {
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7533183099531075585/",
+   "date": "2026-11-30",
+   "kind": "unverified",
+   "result": "LinkedIn roundup post (lead source, passed by the manager; not opened)"
+  },
+  {
+   "url": "https://supabase.com/careers",
+   "date": "accessed 2026-11-30",
+   "kind": "direct",
+   "result": "350+ team members in 60+ countries, $1B raised, fully remote, no offices"
+  },
+  {
+   "url": "https://supabase.com/blog/series-f",
+   "date": "2026-06-04",
+   "kind": "direct",
+   "result": "$500M Series F at $10B pre-money, led by GIC"
+  },
+  {
+   "url": "https://techcrunch.com/2026/06/05/supabase-doubles-valuation-to-10b-in-8-months/",
+   "date": "2026-06-05",
+   "kind": "unverified",
+   "result": "WebSearch summary only: doubled valuation in 8 months; prior $100M at $5B"
+  },
+  {
+   "url": "https://supabase.com/sitemap_www.xml",
+   "date": "accessed 2026-11-30",
+   "kind": "direct",
+   "result": "863 URLs; 3 /alternatives pages; 18 solutions; 49 customers"
+  },
+  {
+   "url": "https://supabase.com/blog",
+   "date": "accessed 2026-11-30",
+   "kind": "direct",
+   "result": "blog_sample.py: 448 posts 2020-05-01..2026-11-23, looks planned"
+  },
+  {
+   "url": "https://www.convex.dev/compare/supabase",
+   "date": "accessed 2026-11-30",
+   "kind": "direct",
+   "result": "'Convex vs. Supabase' comparison page"
+  },
+  {
+   "url": "https://appwrite.io/blog/post/best-backend-as-a-service-platforms",
+   "date": "accessed 2026-11-30",
+   "kind": "direct",
+   "result": "Appwrite listicle 'Best backend as a service platforms (2026)'"
+  },
+  {
+   "url": "https://encore.dev/articles/supabase-alternatives",
+   "date": "2026-11-05",
+   "kind": "direct",
+   "result": "'Best Supabase Alternatives in 2026'"
+  },
+  {
+   "url": "https://www.growthtalent.org/companies/supabase",
+   "date": "accessed 2026-11-30",
+   "kind": "unverified",
+   "result": "WebSearch summary: growth team reports into product leadership"
+  }
+ ],
+ "sources_tried_failed": [
+  "supabase.com/alternatives index: 404",
+  "WebSearch for a named Supabase CMO / VP Marketing / Head of Growth: none found",
+  "WebSearch for Supabase SEO/content staff: only job listings, no named person",
+  "Google via Bright Data not used (free sources only); SERP checks are WebSearch"
+ ],
+ "linkedin_checks_for_sponsor": [
+  "Logged-in People tab: who leads marketing/growth at Supabase (the likely hiring manager), and whether any SEO person already exists"
+ ],
+ "open_questions": [
+  "Who does the role report to (marketing lead, growth lead, or product leadership)?",
+  "Does 'Remote, AMER' include LATAM hires via employer-of-record? Company hires in 60+ countries, so likely yes (inferred).",
+  "Is a $10B, ~400-person category leader inside the sponsor's startup scope for this route?",
+  "Will the 'developer tool company' requirement screen out a B2B-startup SEO without dev-tool experience?"
+ ],
+ "proposed": "2026-11-30"
+}
