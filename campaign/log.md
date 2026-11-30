@@ -3,6 +3,10 @@
 The manager appends one line per tick. Cohort learning notes go under "## Cohorts".
 
 ## Ticks
+- 2026-11-30T20:31:51+00:00 mark yipitdata done
+- 2026-11-30T20:31:51+00:00 draft yipitdata
+- 2026-11-30T20:31:51+00:00 notify yipitdata done
+- 2026-11-30T20:31:51+00:00 release_gate telnyx
 - 2026-11-30T16:33:27+00:00 mark yipitdata running
 - 2026-11-29T10:32:56+00:00 mark telnyx waiting_gate
 - 2026-11-29T10:32:56+00:00 notify telnyx gate
@@ -291,3 +295,4 @@ Queue: 400 longlist + 36 hand leads added or merged.
 - 2026-11-30T18:33:14Z yipitdata stopped on the 5-hour limit (reset 18:30); resumed by manager, told to merge master (#43-45).
 - 2026-11-30T18:38:59Z brand back-check (--packets): Help Scout 0/417, Gambit 0/76, GC AI 0 real (5 flags = 4 ads + 1 Gemini mix-up), Upwind 0/138; email claims unchanged; Tue sends go. Vega/Bay/Glow pending. Asked engineer for a follow-up PR with the ads/GC.ai fixes (landed after #45 merge?).
 - 2026-11-30T19:00:26Z sponsor merged add-vee #46 (one content plan, Focused depth default for outreach) and #47 (brand-check fixes). YipitData told to merge master before Loop C.
+- 2026-11-30T20:31:51Z yipitdata done (Report 1nodiGJHRxFBVJKyeMVZjm, Scorecard EoUYC2mAHXdG2oTumyw9Pu, Action Plan MnnhedrpgTNweszwnMyKk4). Live + pitch check clean (scorecard persona bullet SC-P08/P01). Hunter bmartins@ deliverable. Draft r-4893037651457426245 (manager reworded 'head-to-heads' to plain words, numbers unchanged), sends Thu 3 Dec 09:00 ET. Telnyx released (approval file, session told to merge master). Branch campaign/yipitdata carries system fixes for the sponsor to merge (see its story).

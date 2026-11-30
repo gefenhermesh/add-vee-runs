@@ -1,0 +1,17 @@
+{
+ "industry": "alternative data / market intelligence",
+ "stage": "growth equity, PE-backed (Carlyle), reported sale process",
+ "situation": "established",
+ "size_band": "500-1000",
+ "geo": "US (New York)",
+ "marketing_gating": "demo-led, no public pricing, gated reports",
+ "trigger": "seo_job_post",
+ "finding_pattern": "losing_to_named_competitors",
+ "need": "Find the openings",
+ "recipient_role": "VP Marketing (inferred hiring manager)",
+ "ask_track": "job_application",
+ "opener_type": "job_post",
+ "email_variant": "v5_conversation_core",
+ "subject_style": "role_named_plus_chatgpt",
+ "contact_verified": false
+}

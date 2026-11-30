@@ -1,6 +1,6 @@
 {
-  "stage": "report",
-  "ts": "2026-11-30T18:43:37Z",
-  "note": "Visibility Report published https://claude.ai/artifact/1nodiGJHRxFBVJKyeMVZjm; Conversation Scorecard review next",
+  "stage": "done",
+  "ts": "2026-11-30T20:30:23Z",
+  "note": "Audit complete; outreach (seo_job) in output/yipitdata/outreach/: email_1.md, brief.json, contacts.json (email unverified), features.json, diagnosis_tiles.jpg, collage.jpg",
   "branch": "campaign/yipitdata"
 }

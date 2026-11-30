@@ -1,0 +1,89 @@
+{
+ "company": "YipitData (yipitdata.com), New York, NY; 750+ team members per its About page",
+ "job": {
+  "title": "Organic Growth Manager, SEO & AEO",
+  "url": "https://job-boards.greenhouse.io/yipitdata/jobs/8269009",
+  "posted": "2026-10-22 (Greenhouse API first_published 2026-10-22T12:35:52-04:00; still listed as open on 2026-11-30, updated 2026-11-24)",
+  "reports_to_quote": "NOT STATED. The post names no manager or reporting line. Closest lines, quoted: \"We're hiring an Associate SEO and AEO Manager to build the foundation of YipitData's discoverability and organic growth engine.\" / \"You'll partner closely with the YipitAgent team to produce and verify content at scale, and with marketing, product, and sales to connect organic traffic to pipeline.\" Greenhouse API department for the job: \"Marketing\". A sibling role posted the same day (8269008, \"Associate Demand Generation Manager\") is also in department \"Marketing\" and also names no manager.",
+  "title_note": "The Greenhouse posting title (boards-api.greenhouse.io job 8269009, read 2026-11-30) is 'Organic Growth Manager, SEO & AEO'; the body text says 'We're hiring an Associate SEO and AEO Manager'. Email 1 uses the posting title."
+ },
+ "recipient": {
+  "name": "Becky Martins",
+  "title": "VP of Marketing",
+  "why_this_person": "The role sits in the Marketing department (Greenhouse API) and the post is pitched at associate level ($108K-123K base). Becky Martins is the only marketing leader on YipitData's own leadership list, so she is the most senior person the role can roll up to and the most likely hiring manager or hiring decision-maker. Caveat: the post does not say who the role reports to. A director or manager could sit between her and this role (a past YipitData 'Director of Marketing' listing reportedly reported to the 'VP Marketing'; see not_verified), and no such person's name was found on any public page. A SpendHound author page describes her as leading marketing for YipitData's SpendHound division, so her day-to-day scope may be narrower than the About-page title suggests.",
+  "sources": [
+   {
+    "url": "https://www.yipitdata.com/about",
+    "quote": "LEADERSHIP / The team behind the data ... Becky Martins / VP of Marketing",
+    "kind": "company leadership page (first-party, read directly 2026-11-30)"
+   },
+   {
+    "url": "https://www.yipitdata.com/careers-teams/marketing-team",
+    "quote": "we are a dynamic, data-driven team that is made up of our Investor, Corporate and Brand/Comms verticals",
+    "kind": "company careers page (first-party, read directly); describes the team structure, names no leader"
+   },
+   {
+    "url": "https://www.spendhound.com/authors/becky-martins",
+    "quote": "VP Marketing ... Currently leading marketing strategy for YipitData's SpendHound division ... Former VP of Marketing at Jellyfish ... Prior leadership roles at Zuora (Chief of Staff to the CMO, Head of Field Marketing & ABM) and Dell EMC.",
+    "kind": "author bio on YipitData's SpendHound property (read via WebFetch summary, quotes as returned)"
+   }
+  ],
+  "email": "bmartins@yipitdata.com",
+  "email_status": "pattern-inferred, unverified (first initial + last name; the address itself was not seen published anywhere)",
+  "linkedin_check": "No personal profile opened. Two site:linkedin.com/in web searches returned no profile snippets for YipitData marketing staff, so LinkedIn adds nothing here. The LinkedIn company page was not fetched."
+ },
+ "fallback": {
+  "name": "Vinicius Vacanti",
+  "title": "Co-Founder & CEO",
+  "why_this_person": "He is the co-founder and CEO on the company's own leadership list. No CMO is listed, and no public page says who the VP of Marketing reports to, so the CEO is the safest senior fallback. The CRO, Jamie Melzer, is the other plausible line manager for marketing, but nothing public confirms it.",
+  "sources": [
+   {
+    "url": "https://www.yipitdata.com/about",
+    "quote": "Vinicius Vacanti / Co-Founder & CEO",
+    "kind": "company leadership page (first-party, read directly 2026-11-30)"
+   }
+  ],
+  "email": "vvacanti@yipitdata.com",
+  "email_status": "pattern-inferred, unverified. One third-party directory (Clay CEO dossier, search-result summary only, not opened) lists vin@yipitdata.com instead, so founder-era addresses may not follow the pattern (compare jenny@yipitdata.com below). Neither address was seen on a first-party page.",
+  "linkedin_check": "No personal profile opened; no LinkedIn search snippet used."
+ },
+ "email_pattern": {
+  "pattern": "{first initial}{last name}@yipitdata.com (lowercase), e.g. Becky Martins -> bmartins@. One exception was seen (jenny@ for Jenny Liu, Director of Product), so first-name-only addresses also exist for some staff.",
+  "evidence": [
+   {
+    "url": "https://www.yipitdata.com/resources/july-2026-compute-market-update-q8mcf",
+    "quote": "by Nick Shields, Senior Manager - Corporate Tech Growth ... don't hesitate to reach out to me at nshields@yipitdata.com"
+   },
+   {
+    "url": "https://www.yipitdata.com/prepared-for/oracle",
+    "quote": "Brett Ferry, Director of Sales, YipitData ... bferry@yipitdata.com"
+   },
+   {
+    "url": "https://www.yipitdata.com/resources/consumer-electronics-2026-pricing-trends",
+    "quote": "by Alek Sanchez, Senior Go To Market Associate / Noah Eiseman, Insights Analyst (page contains asanchez@yipitdata.com and neiseman@yipitdata.com)"
+   },
+   {
+    "url": "https://www.yipitdata.com/resources/corporate-webcast-lawngarden",
+    "quote": "Join YipitData analyst Chelsey Birgisdottir ... (page contains cbirgisdottir@yipitdata.com)"
+   },
+   {
+    "url": "https://www.yipitdata.com/resources/ai-software-companies-losing-momentum",
+    "quote": "by Jenny Liu, Director of Product ... email me at jenny@yipitdata.com (exception to the pattern)"
+   },
+   {
+    "url": "https://www.yipitdata.com/press-release",
+    "quote": "press@yipitdata.com (press contact, role address)"
+   }
+  ]
+ },
+ "not_verified": [
+  "Who the role reports to: the job post does not say. Becky Martins is inferred as the most senior marketing leader, not confirmed as hiring manager.",
+  "Whether a director or manager sits between the VP of Marketing and this role. A web-search summary (not a page read directly) quoted a past YipitData 'Director of Marketing' (Investor) listing as saying 'This position reports to the VP Marketing'; the original posting is closed and that line was not read on a page.",
+  "Becky Martins' scope: the About page says 'VP of Marketing' (company-wide by implication), while the SpendHound author page says she leads marketing for the SpendHound division.",
+  "Both email addresses (bmartins@, vvacanti@) are pattern-inferred and were not seen published; no mailbox verification was done (by instruction). vin@yipitdata.com for the CEO comes from a third-party directory summary only.",
+  "Who the VP of Marketing reports to (CEO vs. CRO Jamie Melzer vs. President James Hart) is not public.",
+  "Nick Shields ('Senior Manager - Corporate Tech Growth', byline on yipitdata.com) is a growth-titled employee but appears to be in the Corporate Tech go-to-market area; no evidence ties him to this role, so he is not used.",
+  "No LinkedIn data used: the site:linkedin.com/in searches returned no profile snippets, and the LinkedIn company page was not fetched."
+ ],
+ "checked_on": "2026-11-30"
+}

@@ -1616,7 +1616,7 @@
    "slug": "yipitdata",
    "company": "YipitData",
    "domain": "yipitdata.com",
-   "status": "running",
+   "status": "done",
    "b2b": true,
    "reason": "Alt-data / market-research company ($1B+ valuation, Carlyle Series E up to $475M, Dec 2021) is hiring its first SEO & AEO owner to build organic and AI-answer discovery 'from the ground up', with AI citation share as a success metric. A developed but unlinked /resources/ library (443 URLs, 95% of sampled posts link to no other post) gives add-vee's blog audit an obvious 'how I'd start'.",
    "gating_rating": "seo_job_opening",
@@ -1659,11 +1659,23 @@
    "started_at": "2026-11-29T08:14:50+00:00",
    "nudges": 0,
    "notified": {
-    "gate": "2026-11-29T09:33:05+00:00"
+    "gate": "2026-11-29T09:33:05+00:00",
+    "done": "2026-11-30T20:31:51+00:00"
    },
    "gate_approval": {
     "ts": "2026-11-30T15:36:07Z",
     "sponsor_words": "Approve (Outreach Board)"
+   },
+   "gmail_draft_id": "r-4893037651457426245",
+   "draft_id": "r-4893037651457426245",
+   "draft_note": "Email 1 drafted to bmartins@yipitdata.com (Becky Martins, VP Marketing; Hunter verified). Sends Thu 3 Dec 09:00 ET.",
+   "email_verified": {
+    "address": "bmartins@yipitdata.com",
+    "by": "Hunter email-verifier",
+    "result": "deliverable",
+    "score": 100,
+    "accept_all": false,
+    "at": "2026-11-30"
    }
   },
   {
@@ -1878,7 +1890,7 @@
    "slug": "telnyx",
    "company": "Telnyx",
    "domain": "telnyx.com",
-   "status": "approved_waiting",
+   "status": "released",
    "b2b": true,
    "reason": "Profitable private CPaaS / voice-AI API company selling to developers, who (its own JD says) ask ChatGPT, Perplexity and Google which voice, messaging, IoT or inference provider to use. It has an AEO team under a Director of AEO and is hiring two AEO/SEO roles now, so an add-vee read of how AI answers rank Telnyx vs Twilio, Vonage and Plivo is a direct 'how I'd start in the role'.",
    "gating_rating": "seo_job_opening",
@@ -1940,7 +1952,8 @@
     "ts": "2026-11-30T15:36:16Z",
     "sponsor_words": "Approve (Outreach Board), scope as is",
     "order": 1
-   }
+   },
+   "released_at": "2026-11-30T20:31:51+00:00"
   },
   {
    "slug": "onomondo",
@@ -2193,7 +2206,7 @@
   "usage_hold": "Sponsor, 2026-11-25: \"see if cognism makes it and after hold until usage renews\". Cognism finishes; then no gate release and no new start until the 7-day usage limit resets (2026-11-28 05:00 UTC). Daily mail check, follow-ups and jobs scout continue.",
   "scheduled_sending": "sponsor 2026-11-26: the manager may send drafts the sponsor has seen, at the times in send_queue, via send_message with draftId. Before each send: no reply in the thread, the draft still exists, and for an email 1 the sponsor has given a verified address. Never change an address on its own."
  },
- "last_tick": "2026-11-30T16:33:27+00:00",
+ "last_tick": "2026-11-30T20:31:51+00:00",
  "manager": {
   "session_id": "session_01FkmvpLcuCN59ctDmE7xHax",
   "trigger_id": "trig_01SgYw1mCwWPzdu79SqKqafZ",
@@ -2446,6 +2459,14 @@
    "local": "Wed 2 Dec 09:00 ET",
    "trigger_id": "trig_018VUixF8wuHdoJbcLiaV9zw",
    "to": "darius.tabatabai@kraken.com"
+  },
+  {
+   "slug": "yipitdata",
+   "kind": "email1",
+   "send_at": "2026-12-03T14:00:00Z",
+   "local": "Thu 3 Dec 09:00 ET",
+   "trigger_id": "trig_01KpVdbsB6nxe5AMqhBjLXBS",
+   "to": "bmartins@yipitdata.com"
   }
  ],
  "open_questions": [

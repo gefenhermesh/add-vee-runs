@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30T17:48:15+00:00",
+ "updated_at": "2026-11-30T20:31:51+00:00",
  "rows": [
   {
    "company": "Gambit Security",
@@ -202,6 +202,19 @@
    "job_url": "https://www.cognism.com/careers?gh_jid=5030844101"
   },
   {
+   "company": "YipitData",
+   "slug": "yipitdata",
+   "draft_id": "r-4893037651457426245",
+   "note": "Email 1 drafted to bmartins@yipitdata.com (Becky Martins, VP Marketing; Hunter verified). Sends Thu 3 Dec 09:00 ET.. Scheduled Thu 3 Dec 09:00 ET once you confirm the address",
+   "links": {
+    "report": "https://claude.ai/artifact/1nodiGJHRxFBVJKyeMVZjm",
+    "action_plan": "https://claude.ai/artifact/MnnhedrpgTNweszwnMyKk4",
+    "scope": "https://claude.ai/artifact/6KzKFgPtrF3NKNovSyFWQ7",
+    "story": "https://claude.ai/artifact/SpD5w64USkudeovY5aPJhL"
+   },
+   "job_url": "https://job-boards.greenhouse.io/yipitdata/jobs/8269009"
+  },
+  {
    "company": "Kraken",
    "slug": "kraken",
    "draft_id": "r-6805008488516778808",
@@ -218,28 +231,11 @@
  "next_runs": {
   "running": [
    {
-    "slug": "yipitdata",
-    "company": "YipitData",
-    "status": "running",
-    "label": "Running",
-    "position": null,
-    "track": "job",
-    "role": "Organic Growth Manager, SEO & AEO",
-    "location": "US remote (NYC HQ; Greenhouse 'US Remote'; Wellfound says 'Remote (Everywhere)', no visa sponsorship, no relocation)",
-    "job_url": "https://job-boards.greenhouse.io/yipitdata/jobs/8269009",
-    "links": {},
-    "fit": null,
-    "why": "Alt-data / market-research company ($1B+ valuation, Carlyle Series E up to $475M, Dec 2021) is hiring its first SEO & AEO owner to build organic and AI-answer discovery 'from the ground up', with AI citation share as a success metric. A\u2026",
-    "stage": null
-   }
-  ],
-  "queue": [
-   {
     "slug": "telnyx",
     "company": "Telnyx",
-    "status": "approved_waiting",
-    "label": "Gate approved, waiting its turn",
-    "position": 1,
+    "status": "released",
+    "label": "Running (gate approved)",
+    "position": null,
     "track": "job",
     "role": "Off-Page AEO/SEO Manager (Remote)",
     "location": "United States - Remote (Greenhouse office 'United States - Remote'; the JD names no other countries)",
@@ -248,13 +244,15 @@
     "fit": null,
     "why": "Profitable private CPaaS / voice-AI API company selling to developers, who (its own JD says) ask ChatGPT, Perplexity and Google which voice, messaging, IoT or inference provider to use. It has an AEO team under a Director of AEO and is\u2026",
     "stage": null
-   },
+   }
+  ],
+  "queue": [
    {
     "slug": "chainguard",
     "company": "Chainguard",
     "status": "queued",
     "label": "Released, waiting its turn",
-    "position": 2,
+    "position": 1,
     "track": "job",
     "role": "Sr. Growth Marketing Manager, AI Discovery",
     "location": "United States - Remote",
@@ -269,7 +267,7 @@
     "company": "Supabase",
     "status": "queued",
     "label": "Released, waiting its turn",
-    "position": 3,
+    "position": 2,
     "track": "job",
     "role": "Growth Manager, GEO / AEO",
     "location": "Remote, AMER (Ashby: isRemote true, workplaceType Remote, no secondary locations); full-time; compensation not displayed",
@@ -289,7 +287,7 @@
     "company": "Colossyan",
     "status": "queued",
     "label": "Released, waiting its turn",
-    "position": 4,
+    "position": 3,
     "track": "job",
     "role": "SEO Manager",
     "location": "London (hybrid); UK visa sponsorship offered",
@@ -304,7 +302,7 @@
     "company": "Cognition",
     "status": "approved_waiting",
     "label": "Gate approved, waiting its turn",
-    "position": 5,
+    "position": 4,
     "track": "job",
     "role": "SEO & AEO",
     "location": "San Francisco",
@@ -319,7 +317,7 @@
     "company": "DealHub",
     "status": "queued",
     "label": "Released, waiting its turn \u00b7 SEO-job backlog: 2 a week among the scout picks",
-    "position": 6,
+    "position": 5,
     "track": "job",
     "role": "Senior SEO & GEO Specialist",
     "location": "Holon, Israel (per DealHub careers page and Comeet)",
@@ -334,7 +332,7 @@
     "company": "Amenitiz",
     "status": "queued",
     "label": "Released, waiting its turn \u00b7 SEO-job backlog: 2 a week among the scout picks",
-    "position": 7,
+    "position": 6,
     "track": "job",
     "role": "Senior SEO & AI Search",
     "location": "Barcelona (office-based)",
@@ -349,7 +347,7 @@
     "company": "Payhawk",
     "status": "approved_waiting",
     "label": "Gate approved, waiting its turn \u00b7 SEO-job backlog: 2 a week among the scout picks",
-    "position": 8,
+    "position": 7,
     "track": "job",
     "role": "SEO Manager",
     "location": "Sofia (office 4 days/week, 5 during probation)",
@@ -364,7 +362,7 @@
     "company": "Pump.co",
     "status": "queued",
     "label": "Released, waiting its turn \u00b7 SEO-job backlog: 2 a week among the scout picks",
-    "position": 9,
+    "position": 8,
     "track": "job",
     "role": "SEO/AEO Manager",
     "location": "San Francisco, on-site 5 days a week",
@@ -379,7 +377,7 @@
     "company": "Buildots",
     "status": "queued",
     "label": "Released, waiting its turn",
-    "position": 10,
+    "position": 9,
     "track": "prospect",
     "role": null,
     "location": null,
@@ -399,7 +397,7 @@
     "company": "Daylight Security",
     "status": "queued",
     "label": "Released, waiting its turn",
-    "position": 11,
+    "position": 10,
     "track": "prospect",
     "role": null,
     "location": null,
@@ -419,7 +417,7 @@
     "company": "Pliant",
     "status": "queued",
     "label": "Released, waiting its turn",
-    "position": 12,
+    "position": 11,
     "track": "prospect",
     "role": null,
     "location": null,

@@ -1,0 +1,83 @@
+{
+ "company": "YipitData",
+ "slug": "yipitdata",
+ "track": "seo_job",
+ "job": {
+  "title": "Organic Growth Manager, SEO & AEO",
+  "url": "https://job-boards.greenhouse.io/yipitdata/jobs/8269009",
+  "posted": "2026-10-22",
+  "body_title": "Associate SEO and AEO Manager"
+ },
+ "situation": "established (founded 2010; 650+ customers; valuation over $1B; ~$280M ARR and a reported sale process, Aug 2026)",
+ "finding_pattern": "losing_to_named_competitors",
+ "need": "Find the openings",
+ "need_why": "Mixed presence: investors meet YipitData first in alternative-data and private-company questions, while corporate buyers (retail insights teams, AI/SaaS strategy leads) mostly meet NielsenIQ, Circana, Numerator, Ramp and HG Insights; YipitData wins most comparisons once included. The openings are the corporate questions next to where AI already brings it up.",
+ "angle": "Investors already find YipitData; the corporate buyers behind its growth push (brand and retail insights teams, AI and SaaS strategy leads) mostly meet Circana, NielsenIQ, Numerator, Ramp and HG Insights instead, even though YipitData wins nearly every head-to-head once it is in the comparison.",
+ "lead_claims": [
+  {
+   "id": "SC-P08",
+   "figure": "recommended in 9 of 46 conversations with the AI/SaaS strategy lead",
+   "verdict": "CONFIRMED"
+  },
+  {
+   "id": "SC-P01",
+   "figure": "recommended in 30 of 60 conversations with the hedge-fund analyst",
+   "verdict": "CONFIRMED"
+  },
+  {
+   "id": "C-011",
+   "figure": "30.9% of unprompted retail answers name YipitData (n=136)",
+   "verdict": "CONFIRMED"
+  },
+  {
+   "id": "C-016",
+   "figure": "retail losses go most to NielsenIQ, Circana, Numerator",
+   "verdict": "CONFIRMED"
+  },
+  {
+   "id": "C-065",
+   "figure": "39 of 46 head-to-heads won",
+   "verdict": "CONFIRMED"
+  }
+ ],
+ "recommendation_claims": [
+  "C-123",
+  "C-105",
+  "C-125",
+  "C-104"
+ ],
+ "blog_figures": {
+  "posts": 133,
+  "post_to_post_links": 27,
+  "legal_review_cluster_posts": 0,
+  "source": "link_graph.json + blog_cluster_completeness.json, blog_ia_review_log.json round 2 APPROVE"
+ },
+ "opener": {
+  "text": "I saw you're hiring an Organic Growth Manager, SEO & AEO, and wanted to show how I'd start.",
+  "source_url": "https://job-boards.greenhouse.io/yipitdata/jobs/8269009",
+  "type": "job_post"
+ },
+ "moment_read": null,
+ "moment_read_note": "The scout's moment_read lives in the campaign repo (companies/yipitdata/scout.json), which this session doesn't have; the manager can merge it in. Why-now signals from the audit itself: the open SEO & AEO role, the Reuters-reported sale process (Aug 2026), the corporate push (Ulta partnership, four corporate customer stories Sep-Oct 2026) and the Anthropic Pre-IPO Overview (Oct 2026).",
+ "image": {
+  "file": "diagnosis_tiles.jpg",
+  "what": "Action Plan #diagnosisTiles at a 600 px viewport, 2x, light",
+  "why_not_scorecard": "The scorecard's persona x stage matrix overflows 600 px (640 vs 568 px); its totals column is cut off, so per company-session.md 3d the Diagnosis tiles are used."
+ },
+ "contacts": {
+  "recipient": "Becky Martins",
+  "recipient_title": "VP of Marketing",
+  "email": "bmartins@yipitdata.com",
+  "email_status": "pattern-inferred, unverified (first initial + last name; the address itself was not seen published anywhere)",
+  "fallback": "Vinicius Vacanti",
+  "fallback_title": "Co-Founder & CEO"
+ },
+ "deliverables": {
+  "report": "https://claude.ai/artifact/1nodiGJHRxFBVJKyeMVZjm",
+  "scorecard": "https://claude.ai/artifact/EoUYC2mAHXdG2oTumyw9Pu",
+  "action_plan": "https://claude.ai/artifact/MnnhedrpgTNweszwnMyKk4",
+  "story": "https://claude.ai/artifact/SpD5w64USkudeovY5aPJhL",
+  "scope": "https://claude.ai/artifact/6KzKFgPtrF3NKNovSyFWQ7"
+ },
+ "rationale": "YipitData is hiring its first SEO & AEO owner, so the email shows the first moves rather than describing them. The audit's sharpest pattern is who hears about YipitData: investors do, the corporate buyers behind its newer lines mostly don't, and the conversation-level contrast (30 of 60 vs 9 of 46) is something a prompt tracker wouldn't show. Head-to-head strength (39 of 46) frames this as an opening, not a product problem. The three moves are the ones a person in this role would own: the retail comparison guides, a citable AI-spend tracker built on data YipitData already has, and fixing a blog whose 133 posts barely link to each other and don't yet answer the privacy reviewer. Recipient is inferred (the post names no manager); verify the address with Hunter before sending."
+}
