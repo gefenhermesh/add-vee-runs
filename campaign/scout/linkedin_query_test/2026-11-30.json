@@ -1,0 +1,672 @@
+{
+  "date": "2026-11-30",
+  "test_day": 2,
+  "plan": "campaign/scout/LINKEDIN_QUERY_TEST.md",
+  "searches": [
+    {
+      "id": "D1",
+      "query": "hiring SEO GEO AEO remote",
+      "role": "daily search 1",
+      "posts_loaded": 17,
+      "oldest": "22h",
+      "stopped": "list ended",
+      "seo_openings": 13,
+      "noise": 4,
+      "good": [
+        "Delver (e-commerce recruiter): SEO Strategist, part-time contract",
+        "Single Grain (in Dmitrij Żatuchin's roundup): Director of SEO & AEO"
+      ],
+      "unique_good": 1,
+      "precision": 0.76
+    },
+    {
+      "id": "D2",
+      "query": "hiring SEO GEO AEO",
+      "role": "daily search 2",
+      "posts_loaded": 33,
+      "oldest": "6h",
+      "stopped": "list ended",
+      "seo_openings": 26,
+      "noise": 7,
+      "good": [
+        "Delver (e-commerce recruiter): SEO Strategist, part-time contract",
+        "Replit and Supabase (in Aidan S.'s roundup)"
+      ],
+      "unique_good": 1,
+      "precision": 0.79
+    },
+    {
+      "id": "N4",
+      "query": "\"we're hiring\" SEO remote NOT \"open to work\"",
+      "role": "narrow",
+      "posts_loaded": 11,
+      "oldest": "8h",
+      "stopped": "list ended",
+      "seo_openings": 4,
+      "noise": 7,
+      "good": [],
+      "unique_good": 0,
+      "precision": 0.36
+    },
+    {
+      "id": "N5",
+      "query": "SEO hiring LATAM NOT \"open to work\"",
+      "role": "narrow",
+      "posts_loaded": 2,
+      "oldest": "12h",
+      "stopped": "list ended",
+      "seo_openings": 1,
+      "noise": 1,
+      "good": [
+        "(via Jobmeter): B2B SEO Content Strategist"
+      ],
+      "unique_good": 1,
+      "precision": 0.5
+    },
+    {
+      "id": "N6",
+      "query": "\"hiring\" SEO AEO GEO NOT \"open to work\"",
+      "role": "narrow (startup version of D2)",
+      "posts_loaded": 18,
+      "oldest": "1h",
+      "stopped": "list ended",
+      "seo_openings": 13,
+      "noise": 5,
+      "good": [],
+      "unique_good": 0,
+      "precision": 0.72
+    }
+  ],
+  "posts": [
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7533186332190351361/",
+      "found_by": [
+        "D1",
+        "D2"
+      ],
+      "verdict": "maybe",
+      "what": "Delver (e-commerce recruiter): SEO Strategist, part-time contract",
+      "reason": "'All positions are fully remote'; ~20 h/week, 3-6 months, may convert"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7533185594697375744/",
+      "found_by": [
+        "D1",
+        "D2"
+      ],
+      "verdict": "seo-other",
+      "what": "MasterBrand: Specialist, Web Marketing",
+      "reason": "US cabinet manufacturer; the job board's 'Remote - Worldwide' tag isn't from the employer"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7533174133178654722/",
+      "found_by": [
+        "D1",
+        "D2"
+      ],
+      "verdict": "seo-other",
+      "what": "VINIO Marketing: Local SEO/AEO/GEO Specialist",
+      "reason": "USA only; $18-26/hr"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533143753906241536/",
+      "found_by": [
+        "D1",
+        "D2"
+      ],
+      "verdict": "noise",
+      "what": "Sagar Bhavsar",
+      "reason": "open-to-work post"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7533167561866244096/",
+      "found_by": [
+        "D1",
+        "D2"
+      ],
+      "verdict": "seo-other",
+      "what": "BestoSEO: SEO role",
+      "reason": "Thane, India"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7531975642502889472/",
+      "found_by": [
+        "D1",
+        "D2"
+      ],
+      "verdict": "noise",
+      "what": "N & M App Store Solutions",
+      "reason": "conference post"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7533133494248689664/",
+      "found_by": [
+        "D1",
+        "D2"
+      ],
+      "verdict": "seo-other",
+      "what": "Sarbaani Perfumes: SEO Specialist",
+      "reason": "on-site, India"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7533093201289703424/",
+      "found_by": [
+        "D1"
+      ],
+      "verdict": "seo-other",
+      "what": "TDM (The Digital Marketing): SEO Manager",
+      "reason": "Pakistan (pay in PKR)"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7533088174672166912/",
+      "found_by": [
+        "D1",
+        "N4"
+      ],
+      "verdict": "noise",
+      "what": "(GEO agency): Business Development Manager",
+      "reason": "sales role; India"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7533079270294900736/",
+      "found_by": [
+        "D1"
+      ],
+      "verdict": "seo-other",
+      "what": "Digital4Local: AI Search & SEO Specialist",
+      "reason": "hybrid Bhopal"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7533070376118022144/",
+      "found_by": [
+        "D1"
+      ],
+      "verdict": "apply",
+      "what": "Single Grain (in Dmitrij Żatuchin's roundup): Director of SEO & AEO",
+      "reason": "'remote with 4 hours of US overlap', $150-185k"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7533069492386709504/",
+      "found_by": [
+        "D1"
+      ],
+      "verdict": "seo-other",
+      "what": "Clearout: SEO & Partnerships Intern",
+      "reason": "intern; India"
+    },
+    {
+      "post_url": null,
+      "found_by": [
+        "D1"
+      ],
+      "verdict": "seo-other",
+      "what": "IntoReach: Senior Digital Marketing Specialist",
+      "reason": "Egypt-based; broad digital"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7533062135216689152/",
+      "found_by": [
+        "D1"
+      ],
+      "verdict": "seo-other",
+      "what": "Mover Search Marketing: Off-Page SEO Manager",
+      "reason": "Remote (Pakistan); also 7532998589636321280, 7532870701456904193"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7533059861345992705/",
+      "found_by": [
+        "D1"
+      ],
+      "verdict": "noise",
+      "what": "Rahul Jangra",
+      "reason": "open-to-work post"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7532998589636321280/",
+      "found_by": [
+        "D1"
+      ],
+      "verdict": "seo-other",
+      "what": "Mover Search Marketing (repost)",
+      "reason": "Pakistan"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7532870701456904193/",
+      "found_by": [
+        "D1"
+      ],
+      "verdict": "seo-other",
+      "what": "Mover Search Marketing (repost)",
+      "reason": "Pakistan"
+    },
+    {
+      "post_url": null,
+      "found_by": [
+        "D2"
+      ],
+      "verdict": "seo-other",
+      "what": "Delbang India: Technical SEO / GEO Specialist",
+      "reason": "India, under 28 (same post in 7 groups/accounts)"
+    },
+    {
+      "post_url": null,
+      "found_by": [
+        "D2"
+      ],
+      "verdict": "seo-other",
+      "what": "Delbang India (repost)",
+      "reason": "India"
+    },
+    {
+      "post_url": null,
+      "found_by": [
+        "D2",
+        "N6"
+      ],
+      "verdict": "seo-other",
+      "what": "Delbang India (repost)",
+      "reason": "India"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7533207625765838849/",
+      "found_by": [
+        "D2",
+        "N6"
+      ],
+      "verdict": "seo-other",
+      "what": "TalentXO client: GEO Specialist",
+      "reason": "Pune, office"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7533209848222736384/",
+      "found_by": [
+        "D2",
+        "N6"
+      ],
+      "verdict": "seo-other",
+      "what": "Delbang India (repost)",
+      "reason": "India"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7533207164614586369/",
+      "found_by": [
+        "D2",
+        "N6"
+      ],
+      "verdict": "seo-other",
+      "what": "TalentXO client: GEO Specialist (repost)",
+      "reason": "Pune, office"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7533206417340809216/",
+      "found_by": [
+        "D2",
+        "N6"
+      ],
+      "verdict": "seo-other",
+      "what": "SkillCentric client: Technical SEO (GB04)",
+      "reason": "India (INR)"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7533208994790879232/",
+      "found_by": [
+        "D2",
+        "N6"
+      ],
+      "verdict": "seo-other",
+      "what": "Delbang India (repost)",
+      "reason": "India"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7533205607508512768/",
+      "found_by": [
+        "D2",
+        "N6"
+      ],
+      "verdict": "noise",
+      "what": "Kevin Noyes",
+      "reason": "job-search post"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7533203152049745920/",
+      "found_by": [
+        "D2",
+        "N6"
+      ],
+      "verdict": "seo-other",
+      "what": "PRISMUS: SEO / AEO / GEO Specialist",
+      "reason": "New Delhi (also 7533201935382888449)"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7533201935382888449/",
+      "found_by": [
+        "D2",
+        "N6"
+      ],
+      "verdict": "seo-other",
+      "what": "PRISMUS (repost)",
+      "reason": "New Delhi"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7533192427432501248/",
+      "found_by": [
+        "D2",
+        "N6"
+      ],
+      "verdict": "seo-other",
+      "what": "Elite Virtual Employee: Content Writer",
+      "reason": "writing role; on-site Noida"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7533183099531075585/",
+      "found_by": [
+        "D2"
+      ],
+      "verdict": "startup",
+      "what": "Replit and Supabase (in Aidan S.'s roundup)",
+      "reason": "startup SEO/AEO roles; links in the post's comments weren't visible"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7533179791512883200/",
+      "found_by": [
+        "D2"
+      ],
+      "verdict": "seo-other",
+      "what": "TalentXO: several roles",
+      "reason": "Pune/Mumbai, office"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7533159049304023041/",
+      "found_by": [
+        "D2"
+      ],
+      "verdict": "noise",
+      "what": "Jaydu: B2B Digital Marketing Specialist",
+      "reason": "not SEO; office"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7533152160717475841/",
+      "found_by": [
+        "D2"
+      ],
+      "verdict": "seo-other",
+      "what": "PYIE Solutions: SEO Marketing Manager",
+      "reason": "Gurugram"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7533146166277066753/",
+      "found_by": [
+        "D2"
+      ],
+      "verdict": "seo-other",
+      "what": "(Indonesia): SEO & GEO Specialist",
+      "reason": "West Jakarta office"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7533143064350224384/",
+      "found_by": [
+        "D2"
+      ],
+      "verdict": "seo-other",
+      "what": "Reddit Reputation Repair: SEO role",
+      "reason": "Jaipur/Gurgaon hybrid"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533142870527201280/",
+      "found_by": [
+        "D2"
+      ],
+      "verdict": "seo-other",
+      "what": "Zaillor: Operations Manager (AI SEO / AEO)",
+      "reason": "on-site Greater Noida"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7533141435978792960/",
+      "found_by": [
+        "D2"
+      ],
+      "verdict": "noise",
+      "what": "Fetelo",
+      "reason": "AI tools list"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7533139879569018880/",
+      "found_by": [
+        "D2"
+      ],
+      "verdict": "seo-other",
+      "what": "Tekshapers: GEO",
+      "reason": "Pune"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7533120543886041088/",
+      "found_by": [
+        "D2"
+      ],
+      "verdict": "seo-other",
+      "what": "SEO Content Specialist (e-commerce)",
+      "reason": "Mumbai office; writing"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7533118889371766784/",
+      "found_by": [
+        "D2"
+      ],
+      "verdict": "noise",
+      "what": "Digital Marketing Executive",
+      "reason": "not SEO; Ahmedabad"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7533116110985125888/",
+      "found_by": [
+        "D2"
+      ],
+      "verdict": "seo-other",
+      "what": "Reelotek: SEO Executive",
+      "reason": "Delhi NCR"
+    },
+    {
+      "post_url": null,
+      "found_by": [
+        "D2"
+      ],
+      "verdict": "noise",
+      "what": "Elizabeth Salguero",
+      "reason": "opinion post"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7533114137971843072/",
+      "found_by": [
+        "D2"
+      ],
+      "verdict": "seo-other",
+      "what": "TalentXO: marketing roles",
+      "reason": "Pune/Mumbai, office"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7533182896883453953/",
+      "found_by": [
+        "N4"
+      ],
+      "verdict": "noise",
+      "what": "US MSP: Marketing Manager",
+      "reason": "Pakistan; general marketing; $700-1,000/month"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7533168730365714432/",
+      "found_by": [
+        "N4"
+      ],
+      "verdict": "seo-other",
+      "what": "DTrue Tech: SEO interns and executives",
+      "reason": "Noida on-site"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7533166094556172288/",
+      "found_by": [
+        "N4"
+      ],
+      "verdict": "noise",
+      "what": "AdMedia: AdOps Executive",
+      "reason": "not SEO"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7533144062908895232/",
+      "found_by": [
+        "N4"
+      ],
+      "verdict": "seo-other",
+      "what": "BeBran Digital: SEO Intern",
+      "reason": "intern; India"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7533133733625819136/",
+      "found_by": [
+        "N4"
+      ],
+      "verdict": "noise",
+      "what": "AI Tech Innovation: Digital Marketing Intern",
+      "reason": "intern"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7533113269893435392/",
+      "found_by": [
+        "N4"
+      ],
+      "verdict": "noise",
+      "what": "Digital Marketing Specialist",
+      "reason": "ads-led"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7533168842655653888/",
+      "found_by": [
+        "N4"
+      ],
+      "verdict": "seo-other",
+      "what": "AdMedia Digital Labs: SEO Executive",
+      "reason": "Remote, anywhere in India, IST (also 7533104494356795393)"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7533104446105399296/",
+      "found_by": [
+        "N4"
+      ],
+      "verdict": "noise",
+      "what": "Abedin Tech: Front-End Developer",
+      "reason": "not SEO; Bangladesh"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7533104494356795393/",
+      "found_by": [
+        "N4"
+      ],
+      "verdict": "seo-other",
+      "what": "AdMedia Digital Labs (repost)",
+      "reason": "India"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7533088802391724032/",
+      "found_by": [
+        "N4"
+      ],
+      "verdict": "noise",
+      "what": "GAO Group: WordPress intern",
+      "reason": "intern; not SEO"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7533072756389711873/",
+      "found_by": [
+        "N5"
+      ],
+      "verdict": "noise",
+      "what": "iGaming affiliate partners",
+      "reason": "not a job"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7533034972274786304/",
+      "found_by": [
+        "N5"
+      ],
+      "verdict": "maybe",
+      "what": "(via Jobmeter): B2B SEO Content Strategist",
+      "reason": "'Remote (LATAM, Africa, Eastern Europe)'"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7533217396724154368/",
+      "found_by": [
+        "N6"
+      ],
+      "verdict": "noise",
+      "what": "Stewart Labs",
+      "reason": "ad"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7533216416875937793/",
+      "found_by": [
+        "N6"
+      ],
+      "verdict": "seo-other",
+      "what": "Technical SEO Specialist",
+      "reason": "Pune office, under 28"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7533216448421277696/",
+      "found_by": [
+        "N6"
+      ],
+      "verdict": "seo-other",
+      "what": "ByteNetwork: SEO & AI Search Optimization Specialist",
+      "reason": "on-site Lahore"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7533213370670497813/",
+      "found_by": [
+        "N6"
+      ],
+      "verdict": "noise",
+      "what": "(service ad)",
+      "reason": "not a job"
+    },
+    {
+      "post_url": null,
+      "found_by": [
+        "N6"
+      ],
+      "verdict": "seo-other",
+      "what": "Delbang India (repost)",
+      "reason": "India"
+    },
+    {
+      "post_url": null,
+      "found_by": [
+        "N6"
+      ],
+      "verdict": "seo-other",
+      "what": "Delbang India (repost)",
+      "reason": "India"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7533203286926082048/",
+      "found_by": [
+        "N6"
+      ],
+      "verdict": "noise",
+      "what": "Pranav Piyush (OpenRouter marketing)",
+      "reason": "not a job"
+    },
+    {
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7533202432282202112/",
+      "found_by": [
+        "N6"
+      ],
+      "verdict": "noise",
+      "what": "(service ad)",
+      "reason": "not a job"
+    }
+  ],
+  "notes": [
+    "Searches ran 3 minutes apart; no throttling.",
+    "D2 reached only 6h today (22h on day 1). N6 is a firehose: 18 posts in 1 hour, mostly India reposts.",
+    "Two good finds came from roundup posts (Single Grain, Replit/Supabase): someone listing other companies' AI-search roles, not the employer."
+  ]
+}
