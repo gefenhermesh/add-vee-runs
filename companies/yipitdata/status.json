@@ -1,6 +1,6 @@
 {
-  "stage": "loop_b",
-  "ts": "2026-11-30T17:26:43Z",
-  "note": "Stage 3-4 done (2 ChatGPT runs, 440 conversations); analyst running",
+  "stage": "report",
+  "ts": "2026-11-30T18:43:37Z",
+  "note": "Visibility Report published https://claude.ai/artifact/1nodiGJHRxFBVJKyeMVZjm; Conversation Scorecard review next",
   "branch": "campaign/yipitdata"
 }
