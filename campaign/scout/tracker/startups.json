@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30T15:38:57+00:00",
+ "updated_at": "2026-11-30T17:34:14+00:00",
  "hold_until": null,
  "rows": [
   {
@@ -164,7 +164,7 @@
    "location": "US remote (NYC HQ; Greenhouse 'US Remote'; Wellfound says 'Remote (Everywhere)', no visa sponsorship, no relocation)",
    "posted": "2026-10-22",
    "group": "running",
-   "stage": "Audit running (released)",
+   "stage": "Audit running (running)",
    "queue_position": null,
    "next": "Audit in progress",
    "owner": "campaign",
@@ -377,6 +377,23 @@
    "reason": "\u20ac100M+ (Aspirity Partners majority + EIFO, 2026-09-30) Danish IoT connectivity scaleup, ~80 people, hiring its first SEO & AI Search Lead because 'by the time they fill in a form, the shortlist is mostly decided'. In AI/Google answers for its own category (IoT SIM, SGP.32 eIM) ri"
   },
   {
+   "slug": "supabase",
+   "company": "Supabase",
+   "domain": "supabase.com",
+   "role": "Growth Manager, GEO / AEO",
+   "job_url": "https://jobs.ashbyhq.com/supabase/d6af503b-acc4-40c9-83d8-d4fe0dcc2dd5",
+   "location": "Remote, AMER (Ashby: isRemote true, workplaceType Remote, no secondary locations); full-time; compensation not displayed",
+   "posted": "2026-11-05",
+   "group": "release",
+   "stage": "Found and checked, audit not started",
+   "queue_position": null,
+   "next": "Reply \"release supabase\" to start its audit",
+   "owner": "you",
+   "links": {},
+   "apply_note": "Apply after email 1 goes out",
+   "reason": "Open-source Postgres backend platform (~350-400 people, $500M Series F at $10B pre-money, June 2026) hiring a fully remote AMER 'Growth Manager, GEO / AEO' that is ~90% GEO/AEO/SEO work, workable from LATAM. Caution: a $10B category leader with a strong brand and big applicant po"
+  },
+  {
    "slug": "paddle",
    "company": "Paddle",
    "domain": "paddle.com",
@@ -491,6 +508,7 @@
   "paywardinc": "In the add-vee pipeline",
   "pump": "In the add-vee pipeline",
   "aikido": "In the add-vee pipeline",
-  "enspiredtrading": "In the add-vee pipeline"
+  "enspiredtrading": "In the add-vee pipeline",
+  "supabase": "In the add-vee pipeline"
  }
 }

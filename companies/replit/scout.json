@@ -1,0 +1,427 @@
+{
+ "scout_version": 6,
+ "company": "Replit",
+ "domain": "replit.com",
+ "slug": "replit",
+ "scouted": "2026-11-30",
+ "b2b": false,
+ "track": "seo_job",
+ "job": {
+  "title": "AEO/GEO/SEO Lead",
+  "url": "https://jobs.ashbyhq.com/replit/72866fb1-d377-4d3e-9851-f3d705449190",
+  "linkedin_url": "https://www.linkedin.com/feed/update/urn:li:activity:7533183099531075585/",
+  "source_url": "https://www.linkedin.com/feed/update/urn:li:activity:7533183099531075585/",
+  "posted": "2026-08-20",
+  "board_published": "2026-08-20T23:11:23Z",
+  "location": "Foster City, CA (Ashby: isRemote true, workplaceType 'Hybrid'); the JD itself states no remote or in-office terms; benefits list '401(k) ... (US Only)' and 'Commuter Benefits (In-Office & US Only)'",
+  "open_checked": "2026-11-30T17:31:14+00:00",
+  "open_check_note": "jobs.py check-open (no --key) on the Ashby post: state open, company_board ashby:replit, careers page mentions SEO, checked 2026-11-30T17:31:14Z (an earlier check returned open at 17:30:35Z). Post has been open since 2026-08-20, i.e. over 3 months.",
+  "seniority": "lead, senior IC ('zero-to-one role. You'll define the strategy, then execute it yourself'); 4+ years; salary $125K-$170K",
+  "reports_to": "not named in JD; works 'in partnership with our Head of Web' and with Web, Growth, Brand, Content teams. Likely the Head of Growth Marketing or Head of Web under the CMO (inferred, couldn't verify)"
+ },
+ "source_of_lead": "LinkedIn roundup post 2026-11-30 (https://www.linkedin.com/feed/update/urn:li:activity:7533183099531075585/); confirmed on Replit's own Ashby board (published 2026-08-20)",
+ "reason": "Replit is hiring a zero-to-one AEO/GEO/SEO Lead to make AI answers a primary acquisition channel, in a hard-contested category (Lovable, Bolt, v0, Cursor, Base44). But it is far beyond startup scale (~400-630 people, $9B valuation, ~$500M+ ARR) and mostly a self-serve prosumer product with an enterprise push: an outside-the-route pick, recorded but weak for add-vee.",
+ "gating_rating": "seo_job_opening",
+ "gating_note": "Hiring the role itself. JD: 'This is a zero-to-one role'; the hire will 'Own our agency and vendor relationships across search and AI visibility', so agencies already run part of search today, and SEO is done 'in partnership with our Head of Web' through 'a major site relaunch'. Marketing grew to ~25 people in 2026 (per an aggregator copy of a Head of Marketing Strategy & Ops posting) with a CMO, Head of Growth Marketing and Head of Web; no in-house SEO team found. Scale caveat: SCOUT.md 'Who fits' excludes enterprises and established incumbents; at $9B and 400+ people Replit is closer to that than to the route's B2B startups up to ~500 people.",
+ "marketing_leadership": {
+  "status": "found (roles), names couldn't verify",
+  "who": [
+   {
+    "name": "(not identified)",
+    "role": "CMO (VP Product Marketing and VP Consumer & Brand Marketing postings report to the CMO)",
+    "kind": "unverified (job aggregators, 2026)"
+   },
+   {
+    "name": "(not identified)",
+    "role": "Head of Growth Marketing (several marketing postings report to this role)",
+    "kind": "unverified (job aggregators)"
+   },
+   {
+    "name": "(not identified)",
+    "role": "Head of Web (named in the SEO Lead JD as the SEO partner)",
+    "kind": "direct (Ashby JD)"
+   },
+   {
+    "name": "Ghazi Masood",
+    "role": "Chief Revenue Officer",
+    "kind": "unverified (Gainsight podcast listing, 2026)"
+   },
+   {
+    "name": "Amjad Masad",
+    "role": "Co-founder & CEO",
+    "kind": "unverified (press, 2026-03)"
+   }
+  ],
+  "evidence": [
+   "Ashby SEO Lead JD 2026-08-20: partners with Head of Web; works with Web, Growth, Brand, Content, Product, Engineering, Analytics",
+   "WebSearch 2026-11-30: VP Product Marketing and VP Consumer & Brand Marketing postings report to the CMO; Head of Marketing Strategy & Operations posting (Oct 2026) says marketing went from 2 to 25 people this year in four functions (product marketing, brand & consumer, enterprise, growth). Aggregator copies, unverified",
+   "David Hoang blog: joined Replit as VP of Marketing and Design, Oct 2023 (may be stale)"
+  ]
+ },
+ "seo_team": {
+  "status": "not found (couldn't verify)",
+  "evidence": [
+   "JD calls the role 'zero-to-one' and has the hire direct existing agencies/vendors for search and AI visibility (direct)",
+   "An aggregator lists an earlier 'Senior Marketing Manager, SEO & Organic Growth' posting at Replit (tealhq, date unknown, unverified): an earlier attempt to staff SEO"
+  ]
+ },
+ "situation": {
+  "estimate": "Replit (Foster City, CA; CEO Amjad Masad) is an AI 'agentic software creation' platform with ~50M users. It raised a $400M Series D at a $9B valuation in March 2026 (led by Georgian per Built In; Databricks Ventures, Okta Ventures, YC among investors), tripling the Sept 2025 $3B mark. Aggregators put ARR at ~$525M (Apr 2026) with a $1B year-end target, and headcount at ~390-630. It is pushing hard into enterprise (self-serve Enterprise tier May 2026, enterprise demand gen, enterprise AEs in London, government business Oct 2026) while the volume is individual builders. Marketing scaled from 2 to ~25 people in 2026 and a site relaunch is coming.",
+  "kind": "inferred",
+  "confidence": "medium"
+ },
+ "trigger": {
+  "type": "job_post",
+  "detail": "AEO/GEO/SEO Lead on Replit's Ashby board (published 2026-08-20), surfaced in a LinkedIn roundup post 2026-11-30",
+  "date": "2026-08-20",
+  "source": "https://jobs.ashbyhq.com/replit/72866fb1-d377-4d3e-9851-f3d705449190"
+ },
+ "fit_evidence": [
+  {
+   "claim": "JD is AEO/GEO/SEO work end to end: AI-answer strategy, citations on Reddit/YouTube/publications, technical SEO through a site relaunch, comparison pages, measurement, agencies",
+   "kind": "direct",
+   "url": "https://jobs.ashbyhq.com/replit/72866fb1-d377-4d3e-9851-f3d705449190",
+   "date": "2026-08-20"
+  },
+  {
+   "claim": "$400M Series D at $9B valuation, March 2026",
+   "kind": "direct",
+   "url": "https://siliconangle.com/2026/03/12/vibe-coding-startup-replit-closes-400m-round-9b-valuation/",
+   "date": "2026-03-12"
+  },
+  {
+   "claim": "Headcount estimates: ~393 (Revelio, Mar 2026), 404 (Q1 2026), 595-634 (TipRanks, Jun-Jul 2026)",
+   "kind": "unverified",
+   "url": "https://www.reveliolabs.com/companies/replit/employees",
+   "date": "2026"
+  },
+  {
+   "claim": "~$525M annualized run rate (Apr 2026), $240M 2025 revenue, target $1B ARR by end of 2026; 150,000 paying customers",
+   "kind": "unverified",
+   "url": "https://sacra.com/research/replit-passes-500m-year/",
+   "date": "2026"
+  },
+  {
+   "claim": "Mostly individuals by volume ('millions of individual users'), with an enterprise push: 'Enterprise Marketing is responsible for driving B2B pipeline'; 'adopted by employees at 85% of the Fortune 500' (company claim)",
+   "kind": "direct",
+   "url": "https://api.ashbyhq.com/posting-api/job-board/replit",
+   "date": "2026-11-17 (Demand Gen JD)"
+  },
+  {
+   "claim": "buying_journey considered: individual builders buy self-serve ($20-25/mo plans), enterprise seats go through a committee; mixed, consumer/prosumer by volume",
+   "kind": "inferred",
+   "url": "https://www.superblocks.com/blog/lovable-vs-replit",
+   "date": "accessed 2026-11-30"
+  }
+ ],
+ "site_and_content": {
+  "blog": "385 posts under /blog/ (2017-05 to 2026-11-21), 82 with lastmod in the last 12 months, median 807 words (blog_sample.py 2026-11-30)",
+  "landing_pages": "marketing sitemap 360 URLs: 222 /gallery, 42 /guides, 19 /usecases, 7 /products; main sitemap has 56 /languages pages and templates",
+  "comparison_pages": "3: /comparisons/replit-vs-bolt, replit-vs-lovable, replit-vs-supabase (marketing sitemap, 2026-11-30)",
+  "notes": "JD mentions 'a major site relaunch' ahead and programmatic SEO at scale as a bonus skill"
+ },
+ "blog_signal": {
+  "impression": "looks unplanned",
+  "reading": [
+   "developed blog: 385 posts under /blog/ (2017-05-18 to 2026-11-21)",
+   "internal linking looks weak: 1.2 in-body links to other posts on average, 50% of sampled posts link to none",
+   "13% of posts sit in the 6 main topics (scattered)",
+   "blog taxonomy pages: author, category",
+   "4 hub-like posts",
+   "82 posts with lastmod in the last 12 months, median 807 words"
+  ],
+  "tool": "blog_sample.py replit.com, 2026-11-30"
+ },
+ "jobs": {
+  "board": "https://jobs.ashbyhq.com/replit (38 open roles 2026-11-30: 22 Engineering, 4 GTM, 4 User Ops, 4 G&A, 3 Corporate Affairs, 1 Brand & Creative)",
+  "marketing_roles": [
+   "AEO/GEO/SEO Lead (2026-08-20, $125K-$170K)",
+   "Senior Manager, Demand Generation (2026-11-17, enterprise B2B pipeline, in office M/W/F)",
+   "Senior/Product Marketing Manager (2025-11-11, in office M/W/F)",
+   "Head of Creative (2026-11-17, Brand & Creative, in office M/W/F)"
+  ],
+  "remote_note": "All 38 roles carry workplaceType 'Hybrid'; most JDs say 'in-office requirement of Monday, Wednesday, and Friday'; the SEO Lead JD has no such line"
+ },
+ "seo_need": {
+  "rating": "high",
+  "buyer_research": "AI app builders / vibe coding is one of the most-searched and most-listicled software categories of 2026: G2, Zapier, Hostinger, Elementor 'best AI app builder' lists, dozens of 'Replit alternatives' and 'Lovable vs Replit' pages. Individuals sign up self-serve after searching or asking ChatGPT; the JD says 'the answer they get decides which products they try'.",
+  "competitors": [
+   {
+    "name": "Lovable",
+    "seo_investment": "high: its own /guides/ comparison hub incl. 'Lovable vs Replit' in several languages",
+    "evidence_url": "https://lovable.dev/en/guides/lovable-vs-replit-platform-comparison"
+   },
+   {
+    "name": "Emergent",
+    "seo_investment": "high: comparison pages aimed at Replit ('lovable-vs-replit', 'lovable-vs-replit-vs-emergent')",
+    "evidence_url": "https://emergent.sh/learn/lovable-vs-replit"
+   },
+   {
+    "name": "Bolt (StackBlitz)",
+    "seo_investment": "medium (inferred; named in most alternatives lists)",
+    "evidence_url": "https://zapier.com/blog/replit-alternatives/"
+   },
+   {
+    "name": "Base44",
+    "seo_investment": "medium (inferred; named in 'best AI app builder' lists)",
+    "evidence_url": "https://www.hostinger.com/tutorials/best-ai-tools-for-web-app-development"
+   },
+   {
+    "name": "Superblocks / Softr",
+    "seo_investment": "high: publish 'Replit vs Lovable' and 'Replit alternatives' pages",
+    "evidence_url": "https://www.softr.io/blog/replit-alternatives"
+   }
+  ],
+  "serp_checks": [
+   {
+    "query": "best AI app builder 2026 (WebSearch, not Google)",
+    "top_results": [
+     "Zapier best AI app builder",
+     "G2 Learn best AI app builder (Lovable top pick)",
+     "Hostinger 13 best AI app builders",
+     "Elementor best AI app builders"
+    ],
+    "date": "2026-11-30"
+   },
+   {
+    "query": "Replit alternatives (WebSearch)",
+    "top_results": [
+     "DigitalOcean Top 6 Replit Alternatives",
+     "AlternativeTo",
+     "Zapier Replit alternatives",
+     "ClickUp Top 15",
+     "Jotform",
+     "Softr",
+     "Balsamiq",
+     "Builder.io"
+    ],
+    "date": "2026-11-30"
+   },
+   {
+    "query": "Lovable vs Replit (WebSearch)",
+    "top_results": [
+     "G2 Learn Replit vs Lovable",
+     "Jotform",
+     "lovable.dev guide",
+     "ClickUp",
+     "Elementor",
+     "Softr",
+     "emergent.sh"
+    ],
+    "date": "2026-11-30"
+   }
+  ],
+  "cost_of_absence": "Listicles and rivals' pages frame Replit as 'made with developers in mind' / 'code-first' while Lovable is framed as the pick for non-technical people (Softr, Superblocks, Zapier): exactly the audience Replit's 'anyone can build' positioning targets. If AI answers repeat that framing, Replit loses the prompts 'how do I build an app' its JD names.",
+  "why_not_yet": "agency_run: search and AI visibility are run through agencies/vendors today with no owner; marketing only grew from 2 to ~25 in 2026 and the role has been open since August.",
+  "evidence": [
+   "Ashby JD 2026-08-20 (direct)",
+   "WebSearch results 2026-11-30 (direct, not Google)",
+   "blog_sample 2026-11-30 (direct)",
+   "replit.com marketing sitemap 2026-11-30 (direct)"
+  ]
+ },
+ "moment_read": {
+  "stage": "hiring_seo",
+  "why_now": "Replit wants AI answers to become one of its largest sources of new builders and has had a zero-to-one AEO/GEO/SEO Lead open since August, with a major site relaunch coming. Rivals and listicles already frame the 'build an app with AI' answer around Lovable.",
+  "signals": [
+   {
+    "signal": "AEO/GEO/SEO Lead role, zero-to-one, own AI answers + SEO through a site relaunch",
+    "source": "https://jobs.ashbyhq.com/replit/72866fb1-d377-4d3e-9851-f3d705449190",
+    "date": "2026-08-20"
+   },
+   {
+    "signal": "Competitive gap: Lovable and Emergent publish 'Lovable vs Replit' pages; Lovable is G2's top pick in 'best AI app builder'; Replit has only 3 comparison pages",
+    "source": "https://lovable.dev/en/guides/lovable-vs-replit-platform-comparison",
+    "date": "accessed 2026-11-30"
+   },
+   {
+    "signal": "Blog of 385 posts looks unplanned: 1.2 links/post, 50% with none, scattered topics",
+    "source": "blog_sample.py replit.com",
+    "date": "2026-11-30"
+   },
+   {
+    "signal": "$400M Series D at $9B, marketing team 2 -> ~25 in 2026",
+    "source": "https://siliconangle.com/2026/03/12/vibe-coding-startup-replit-closes-400m-round-9b-valuation/",
+    "date": "2026-03-12"
+   }
+  ],
+  "help_kind": "a senior AEO/GEO/SEO lead (the role); an AI-answer visibility audit vs Lovable/Bolt/Base44 and a blog audit of 385 posts as the 'how I'd start' piece",
+  "confidence": "medium"
+ },
+ "work_fit": {
+  "hq": "Foster City, CA, USA",
+  "offices": [
+   "Foster City, CA (HQ)",
+   "NYC (SoHo)",
+   "London",
+   "Japan (hybrid)"
+  ],
+  "remote_policy": "SEO Lead: Ashby isRemote true but workplaceType 'Hybrid', location Foster City; the JD states no remote or in-office terms. Other marketing JDs: 'The role has an in-office requirement of Monday, Wednesday, and Friday'. Benefits: '401(k) ... (US Only)', 'Commuter Benefits (In-Office & US Only)'.",
+  "open_roles_remote": "0 of 38 clearly remote: all 38 tagged Hybrid (33 Foster City, 2 London, 1 Remote-UK, 1 NYC, 1 Japan); one London AE 'will begin as remote'. Nothing open to the Americas/anywhere.",
+  "marketing_team": "~25 people (aggregator, Oct 2026) across product marketing, brand & consumer, enterprise, growth; CMO, Head of Growth Marketing, Head of Web",
+  "contractor_signals": "JD: 'Own our agency and vendor relationships across search and AI visibility' and execute 'with ... agency partners' (direct)",
+  "employee_rating": "low",
+  "consultant_rating": "medium",
+  "one_line": "US (Foster City) hybrid company; the SEO Lead is flagged remote on Ashby but no terms are stated and the benefits are US-only, so a Latin America-based hire looks unlikely; agencies are already used for search, so outside help is plausible in principle.",
+  "sources": [
+   "https://jobs.ashbyhq.com/replit/72866fb1-d377-4d3e-9851-f3d705449190",
+   "https://api.ashbyhq.com/posting-api/job-board/replit"
+  ],
+  "checked": "2026-11-30"
+ },
+ "reply_odds": {
+  "rating": "low",
+  "why": "By SCOUT.md's rubric: high SEO need, growing fast and can pay ($9B, ~$500M+ ARR, role at $125K-$170K), but no named person to write to (hiring manager, Head of Growth Marketing and CMO names couldn't be verified), so medium. Weighing against it beyond the rubric: a ~400-630-person company with ~25 marketers is outside this route's startup scale, the post has been open 3+ months (likely a deep candidate pool), and remote terms look US-bound."
+ },
+ "brightdata_requests": 0,
+ "features": {
+  "industry": "devtools",
+  "stage": "series_c_plus",
+  "situation": "category_leader",
+  "size_band": "201_1000",
+  "geo": "us",
+  "marketing_gating": "sweet_spot",
+  "trigger": "job_post",
+  "finding_pattern": "unknown",
+  "recipient_role": "head_of_growth",
+  "ask_track": "job_application",
+  "opener_type": "their_words",
+  "email_variant": "v4_two_images",
+  "subject_style": "how_ai_sees_x",
+  "send_slot": "sun_thu_morning_local",
+  "contact_verified": "no",
+  "buying_journey": "considered",
+  "seo_need": "high",
+  "remote_hiring": "unknown",
+  "moment": "hiring_seo"
+ },
+ "remote_hiring_evidence": "Ashby isRemote true but workplaceType Hybrid (Foster City); JD silent on remote; US-only benefits; other marketing JDs in office M/W/F. Recorded unknown rather than remote_us_only.",
+ "contacts": [
+  {
+   "name": "Head of Growth Marketing (name not found)",
+   "role": "likely manager of the AEO/GEO/SEO Lead (inferred)",
+   "email": null,
+   "email_verified": false,
+   "source": "job aggregator postings reporting to Head of Growth Marketing (2026); Ashby JD",
+   "recipient_rank": 1
+  },
+  {
+   "name": "Head of Web (name not found)",
+   "role": "SEO partner named in the JD",
+   "email": null,
+   "email_verified": false,
+   "source": "Ashby JD 2026-08-20",
+   "recipient_rank": 2
+  },
+  {
+   "name": "Amjad Masad",
+   "role": "Co-founder & CEO (fallback only; at this scale not a realistic recipient)",
+   "email": null,
+   "email_verified": false,
+   "source": "SiliconANGLE / Built In, March 2026",
+   "recipient_rank": 3
+  }
+ ],
+ "outreach_angle": {
+  "hook": "Their own words: 'When someone asks how to build an app, a website, or a tool for their business, Replit needs to be the answer.' Show how AI answers and listicles currently put Lovable first for non-technical builders and call Replit 'code-first', plus the blog audit of 385 posts, as 'how I'd start in the role'.",
+  "source": "https://jobs.ashbyhq.com/replit/72866fb1-d377-4d3e-9851-f3d705449190",
+  "date": "2026-08-20"
+ },
+ "sources": [
+  {
+   "url": "https://jobs.ashbyhq.com/replit/72866fb1-d377-4d3e-9851-f3d705449190",
+   "date": "2026-08-20",
+   "kind": "direct",
+   "result": "AEO/GEO/SEO Lead JD via Ashby API; open per jobs.py 2026-11-30T17:31:14Z"
+  },
+  {
+   "url": "https://api.ashbyhq.com/posting-api/job-board/replit",
+   "date": "accessed 2026-11-30",
+   "kind": "direct",
+   "result": "38 open roles, all Hybrid; marketing JDs read"
+  },
+  {
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7533183099531075585/",
+   "date": "2026-11-30",
+   "kind": "unverified",
+   "result": "LinkedIn roundup post naming the role (source of lead; not opened)"
+  },
+  {
+   "url": "https://siliconangle.com/2026/03/12/vibe-coding-startup-replit-closes-400m-round-9b-valuation/",
+   "date": "2026-03-12",
+   "kind": "direct",
+   "result": "$400M at $9B; 85% of Fortune 500 employees (company claim)"
+  },
+  {
+   "url": "https://builtin.com/articles/replit-rasies-400m-series-d-9b-valuation-20260313",
+   "date": "2026-03-13",
+   "kind": "direct",
+   "result": "Series D $400M, $9B, led by Georgian; 50M users"
+  },
+  {
+   "url": "https://sacra.com/research/replit-passes-500m-year/",
+   "date": "2026",
+   "kind": "unverified",
+   "result": "WebSearch summary: ~$525M run rate Apr 2026, $240M 2025 revenue, 150k paying customers"
+  },
+  {
+   "url": "https://www.reveliolabs.com/companies/replit/employees",
+   "date": "2026-03",
+   "kind": "unverified",
+   "result": "WebSearch summary: ~393 employees"
+  },
+  {
+   "url": "https://www.tipranks.com/private-companies/replit",
+   "date": "2026-07-27",
+   "kind": "unverified",
+   "result": "WebSearch summary: 634 employees"
+  },
+  {
+   "url": "https://jobs.a16z.com/jobs/repl.it/9394684e-814c-4a3c-b5ed-19612e4331bc--head-of-marketing-strategy-operations",
+   "date": "2026-10-01",
+   "kind": "unverified",
+   "result": "WebSearch snippet: marketing 2 -> 25 people this year, partners with CMO (page itself: 'Role unavailable')"
+  },
+  {
+   "url": "https://www.gainsight.com/episode/why-replits-cro-is-hiring-200-gtm-people-in-12-months-ft-ghazi-masood-replit/",
+   "date": "2026-05",
+   "kind": "unverified",
+   "result": "Ghazi Masood, CRO; hiring 200 GTM people in 12 months"
+  },
+  {
+   "url": "https://replit.com/marketing-sitemap/sitemap.xml",
+   "date": "accessed 2026-11-30",
+   "kind": "direct",
+   "result": "360 URLs, 3 comparison pages"
+  },
+  {
+   "url": "https://replit.com/blog/sitemap.xml (blog_sample.py)",
+   "date": "2026-11-30",
+   "kind": "direct",
+   "result": "385 posts, looks unplanned"
+  },
+  {
+   "url": "https://lovable.dev/en/guides/lovable-vs-replit-platform-comparison",
+   "date": "accessed 2026-11-30",
+   "kind": "direct",
+   "result": "Lovable comparison page aimed at Replit (seen in WebSearch results)"
+  }
+ ],
+ "sources_tried_failed": [
+  "a16z jobs page for Head of Marketing Strategy & Operations: 'Role unavailable' (content only from WebSearch snippet)",
+  "WebSearch for Replit CMO / Head of Growth Marketing / Head of Web names: no names found",
+  "Google SERPs not run (no Bright Data); serp_checks are WebSearch results"
+ ],
+ "linkedin_checks_for_sponsor": [
+  "Who is Replit's CMO, Head of Growth Marketing and Head of Web now, and whom the AEO/GEO/SEO Lead reports to"
+ ],
+ "open_questions": [
+  "Remote terms: is the AEO/GEO/SEO Lead open to remote outside the US? Ashby says isRemote but Hybrid and benefits are US-only.",
+  "Who is the hiring manager?",
+  "Does a $9B, 400-630-person company fit the route at all? It is beyond the ~500-person startup line and mostly individual/self-serve by volume."
+ ],
+ "not_proposed": {
+  "date": "2026-11-30",
+  "reason": "Jobs route, LinkedIn posts: role open, but Replit is mostly a consumer/prosumer product by volume (~50M self-serve users), past startup scale ($9B Series D, Mar 2026; ~400-630 staff, aggregators) and the role is hybrid Foster City with US-only benefits. B2B-and-tech startups only on this route."
+ }
+}
