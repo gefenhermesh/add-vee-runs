@@ -134,6 +134,7 @@ The manager appends one line per tick. Cohort learning notes go under "## Cohort
 - 2026-11-30T14:01:37+00:00 followup: upwind/1 step 1 (V) sent
 - 2026-11-30T14:33:44+00:00 followup: strategist started for gambit-security/1 (session_01FkmvpMvwvwsXY6bYL4Fj3f)
 - 2026-11-30T15:31:12+00:00 followup: vega-security/1 step 1 (V) sent
+- 2026-11-30T15:38:28+00:00 followup: gambit-security/1 decision send V (Tom Chen DORA post trigger + scorecard (SC-T03 6 of 10) + V)
 
 ## Cohorts
 
@@ -278,3 +279,4 @@ Queue: 400 longlist + 36 hand leads added or merged.
 - 2026-11-30T15:31:13Z Vega follow-up V sent (scheduled) to scott@vega.io, msg 1a22d14ce514c892; no reply before send.
 - 2026-11-30T15:33:24Z gambit strategist: scorecard built (21 SC CONFIRMED, https://claude.ai/artifact/5Xj37vrrqBCNHeTBmH8vc9), email V with trigger (Tom Chen DORA post) approved with patches. Manager: drop scorecard link; defer the 90%->85% correction (C-? 'unprompted conversations name another vendor') until before the report is shared; trim to guide. Open: Gambit report 90%->85% before sharing.
 - 2026-11-30T15:34:46Z gambit strategist done: decision send V (T+V) send_on 2026-12-01, reviewer APPROVE round 2, narrative_check clean. Gmail draft held until the sponsor answers the address question (board card q-gambit-address). Open: C-025 90%->85% (+C-026/030/031/050/042) before the report is shared.
+- 2026-11-30T15:38:28Z sponsor: 'work send times by best practice'. Hunter: morgancole@ undeliverable, morgan.cole@ deliverable (Gmail sent record agrees); Gambit thread address fixed. Gambit FU draft r-7218903664957711986 sends Tue 1 Dec 10:30 ET; Cosuno e1 Wed 2 Dec 09:00 Berlin; Kraken e1 Wed 2 Dec 09:00 ET (ramp: max ~3 cold sends/day, recipient's morning, Tue-Thu).

@@ -1,0 +1,37 @@
+{
+  "decision": "send",
+  "type": "V",
+  "type_detail": "T + V: a short trigger (Gambit's 25 Nov DORA post) tied to one finding, then the new Conversation Scorecard as the proof of a system the team can question, three engagement bullets and two team moves (trimmed to the length guide at the campaign manager's request)",
+  "to": {
+    "name": "Morgan Cole",
+    "role": "VP of Marketing",
+    "email": "",
+    "email_status": "the address email 1 was sent to on 2026-11-24 (held by the campaign manager; contacts.json has no address, so not verified from this repo)"
+  },
+  "send_on": "2026-12-01",
+  "wait_until": "",
+  "angle": "Gambit's own DORA post argues supervisors want current evidence that recovery works; AI doesn't link recoverability measurement to examiner-ready evidence yet, and the new Conversation Scorecard shows ChatGPT naming other vendors and never Gambit in 6 of 10 compliance-evidence conversations.",
+  "why": "I read email 1 as sent (7.5% unprompted coverage, 90% of unprompted conversations naming another vendor, Gemini's 'fictional' line), the brief (early, finding pattern absent, VP Marketing recipient, no moment_read so the close stays as written), the Action Plan narrative and the ledger. New since 24 Nov on gambit.security: two blog posts on 25 Nov, 'Operational Resilience Under DORA' (Tom Chen) and 'When Digital Outages Disrupt The Real World', and a 15 Dec webinar; the DORA post maps directly onto the territory where Gambit is weakest unprompted (C-113, SC-T03), so it opens the email. This is the first follow-up, so V is the default; the new evidence is the Conversation Scorecard, built for this step (scorecard review: round 1 REJECT for a missing accuracy census and two mislabelled conversations, fixed by the analyst, round 2 APPROVE with all 21 SC- claims CONFIRMED), with a crop of its outcomes and matrix as the image. The plan peek uses two teams (web C-123/C-105, security C-122/C-104; PR/analysts and partnerships were cut to meet the length guide, at the campaign manager's request); I live-checked on 30 Nov that the homepage and /platform still list different frameworks and that no crawlable security page exists. Send Tuesday 1 Dec, early in the week for both New York and Tel Aviv and clear of the US Thanksgiving week that email 1 landed in. The campaign learning (6 sent, 0 settled) got no weight: too early.",
+  "evidence": [
+    "C-113",
+    "SC-T03",
+    "SC-001",
+    "C-123",
+    "C-105",
+    "C-122",
+    "C-104",
+    "https://gambit.security/blog-posts/operational-resilience-dora (datePublished 2026-11-25)",
+    "https://gambit.security/blog (listing, read 2026-11-30)",
+    "https://gambit.security/newsroom (read 2026-11-30: nothing after 19 Nov)"
+  ],
+  "subject": "",
+  "needs_sponsor": [
+    "Correct C-025 (90% → 85%, 34 of 40) and republish the report before it is shared with Gambit. Fixing ChatGPT #2 and #3 for the scorecard also leaves C-026 (12 → 10 of 14), C-030, C-031, C-050 and possibly C-042 needing rewording in the same analysis revision round. Not used in this email."
+  ],
+  "checks": {
+    "narrative_check": "clean after the trim (now also verifies SC- ids against scorecard_claims.json)",
+    "reviewer": "APPROVE_WITH_PATCH applied (round 1; 4 exact wording patches applied as single-occurrence string replacements, since apply_review_patch.py handles only JSON), then the campaign manager's removals-only trim (scorecard link dropped, 3 engagement bullets and 2 team bullets removed), scoped re-check round 2 APPROVE (email_review_log.json, reviewed sha256 a090bbac96f0be652a0c9b3751dc720eff07e8d4ea5332821ae576d21331d20d). Advisory: the plan peek now has 2 teams, below V's 3-4.",
+    "scorecard": "Conversation Scorecard built for this step: scorecard_review_log.json round 1 REJECT, round 2 APPROVE (21 of 21 SC- claims CONFIRMED); published privately at https://claude.ai/artifact/5Xj37vrrqBCNHeTBmH8vc9, kept private and not linked in the email",
+    "rules": "follow-up 1 of max 2 for Morgan Cole; 1 person of max 2 at Gambit; no reply in the thread per the campaign manager"
+  }
+}
