@@ -288,3 +288,4 @@ Queue: 400 longlist + 36 hand leads added or merged.
 - 2026-11-30T17:48:15Z sponsor: merge 43 (done). Supabase checked (post open 2026-11-30, Remote AMER, ~90% GEO/AEO/SEO JD; risk: category leader) -> released at #3: Telnyx, Chainguard, Supabase, Colossyan, Cognition, then backlog. job_mix protected_through_rank 5.
 - 2026-11-30T18:01:16Z sponsor: 'go ahead with both'. PR #44 (extraction guardrails) merged. Engineer asked to build the brand-extraction plausibility check (own PR) and say whether a back-check on finished audits is cheap.
 - 2026-11-30T18:32:50Z sponsor: merge 45 (brand-extraction check) - merged. Back-check before Tue sends requested from the engineer.
+- 2026-11-30T18:33:14Z yipitdata stopped on the 5-hour limit (reset 18:30); resumed by manager, told to merge master (#43-45).
