@@ -1,21 +1,6 @@
 {
- "updated_at": "2026-11-30T15:29:08+00:00",
+ "updated_at": "2026-11-30T15:31:13+00:00",
  "rows": [
-  {
-   "company": "Vega Security",
-   "slug": "vega-security",
-   "contact": "Scott Simkin",
-   "role": "CMO",
-   "email": "scott@vega.io",
-   "sent_at": "2026-11-20",
-   "followups_sent": 0,
-   "max_followups": 2,
-   "last_touch": "2026-11-20",
-   "next_due": "2026-11-26",
-   "state": "scheduled_send",
-   "action": "Follow-up drafted; sends Mon 30 Nov 10:30 ET unless a reply comes in",
-   "draft_id": "r5234066638017946011"
-  },
   {
    "company": "Gambit Security",
    "slug": "gambit-security",
@@ -74,6 +59,21 @@
    "next_due": "2026-12-03",
    "state": "scheduled",
    "action": "Next step due 2026-12-03",
+   "draft_id": null
+  },
+  {
+   "company": "Vega Security",
+   "slug": "vega-security",
+   "contact": "Scott Simkin",
+   "role": "CMO",
+   "email": "scott@vega.io",
+   "sent_at": "2026-11-20",
+   "followups_sent": 1,
+   "max_followups": 2,
+   "last_touch": "2026-11-30",
+   "next_due": "2026-12-04",
+   "state": "scheduled",
+   "action": "Next step due 2026-12-04",
    "draft_id": null
   },
   {
