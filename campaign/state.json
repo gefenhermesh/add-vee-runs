@@ -10,9 +10,9 @@
   "queue_rule": "sponsor 2026-11-26: one queue ranked by how likely the company is to hire the sponsor remotely (remote anywhere/LATAM > fully remote > US remote > hybrid small > office/on-site); queue_rank in each prospect, gate-approved or not",
   "paused_note": "resumed 2026-11-28 05:05Z after the weekly usage reset",
   "job_mix": {
-   "protected_through_rank": 4,
+   "protected_through_rank": 5,
    "max_per_7d": 2,
-   "why": "sponsor 2026-11-30: after #4 (Cognition), 1-2 SEO-job startups a week among the scout picks"
+   "why": "sponsor 2026-11-30: after #4 (Cognition), 1-2 SEO-job startups a week among the scout picks; Supabase inserted at #3 (sponsor 2026-11-30), so the protected head is now ranks 1-5 (through Cognition)"
   }
  },
  "prospects": [
@@ -320,7 +320,8 @@
     "by": "sponsor",
     "words": "release cognism, buildots, daylight-security, pliant",
     "at": "2026-11-24T17:08:31+00:00"
-   }
+   },
+   "queue_rank": 10
   },
   {
    "slug": "darrow",
@@ -501,7 +502,8 @@
     "by": "sponsor",
     "words": "release cognism, buildots, daylight-security, pliant",
     "at": "2026-11-24T17:08:31+00:00"
-   }
+   },
+   "queue_rank": 11
   },
   {
    "slug": "edelbyte",
@@ -826,7 +828,8 @@
     "by": "sponsor",
     "words": "release cognism, buildots, daylight-security, pliant",
     "at": "2026-11-24T17:08:31+00:00"
-   }
+   },
+   "queue_rank": 12
   },
   {
    "slug": "help-scout",
@@ -1059,7 +1062,7 @@
     "reports_to": "not stated; Head of Marketing (open since 2024) would own SEO/AEO per its JD; today inferred CEO"
    },
    "priority": 1,
-   "queue_rank": 11,
+   "queue_rank": 9,
    "queued_at": "2026-11-26T15:15:00+00:00",
    "release_note": "sponsor 2026-11-26: release all six, ordered by how likely they are to hire remotely"
   },
@@ -1264,7 +1267,7 @@
     "recruiter_repost": "Haystack (wearehaystack) reposted it on LinkedIn 2026-11-27: https://www.linkedin.com/jobs/view/growth-marketing-manager-at-haystack-4495059676"
    },
    "priority": 1,
-   "queue_rank": 5,
+   "queue_rank": 2,
    "queued_at": "2026-11-26T15:15:00+00:00",
    "release_note": "sponsor 2026-11-26: release all six, ordered by how likely they are to hire remotely"
   },
@@ -1308,7 +1311,7 @@
     "reports_to": "not stated (Marketing team; marketing heads report to the VP of Marketing)"
    },
    "priority": 1,
-   "queue_rank": 9,
+   "queue_rank": 7,
    "queued_at": "2026-11-26T15:15:00+00:00",
    "release_note": "sponsor 2026-11-26: release all six, ordered by how likely they are to hire remotely"
   },
@@ -1504,7 +1507,7 @@
     "order": 2,
     "sponsor_words": "Approve all but maybe we can create a que so one audit at a time?"
    },
-   "queue_rank": 7
+   "queue_rank": 5
   },
   {
    "slug": "payhawk",
@@ -1564,7 +1567,7 @@
     "order": 0,
     "sponsor_words": "approve payhawk"
    },
-   "queue_rank": 10
+   "queue_rank": 8
   },
   {
    "slug": "profound",
@@ -1745,7 +1748,7 @@
     "reports_to": "Head of Growth (per JD); JD also says 'working directly with our CEO'"
    },
    "priority": 1,
-   "queue_rank": 6,
+   "queue_rank": 4,
    "queued_at": "2026-11-26T15:15:00+00:00",
    "release_note": "sponsor 2026-11-26: release all six, ordered by how likely they are to hire remotely"
   },
@@ -1795,7 +1798,7 @@
     "words": "release dealhub",
     "at": "2026-11-25T18:38:02+00:00"
    },
-   "queue_rank": 8
+   "queue_rank": 6
   },
   {
    "slug": "kraken",
@@ -1924,7 +1927,7 @@
     "linkedin_posted": "2026-11-25"
    },
    "priority": 1,
-   "queue_rank": 4,
+   "queue_rank": 1,
    "queued_at": "2026-11-26T20:10:00+00:00",
    "release_note": "sponsor 2026-11-26: add Telnyx, maybe prioritize; US-remote roles, named hiring manager (Andy Muns, Director of AEO)",
    "session_id": "session_01FkmvpPeNLfgR7fMYUFr2wr",
@@ -2121,7 +2124,7 @@
    "slug": "supabase",
    "company": "Supabase",
    "domain": "supabase.com",
-   "status": "proposed",
+   "status": "queued",
    "b2b": true,
    "reason": "Open-source Postgres backend platform (~350-400 people, $500M Series F at $10B pre-money, June 2026) hiring a fully remote AMER 'Growth Manager, GEO / AEO' that is ~90% GEO/AEO/SEO work, workable from LATAM. Caution: a $10B category leader with a strong brand and big applicant pool is at the far edge of the startup route, and the role wants dev-tool experience.",
    "gating_rating": "seo_job_opening",
@@ -2162,7 +2165,13 @@
     "reports_to": "not named in the JD (team: Marketing). Couldn't verify the marketing/growth lead from public sources; a Growth.Talent aggregator page says Supabase's growth team reports into product leadership (unverified).",
     "seo_share_of_jd": "about 90%: of 10 'What you'll do' bullets, 8 are GEO/AEO/SEO work outright (prompt strategy, measurement, citation experiments, content roadmap for LLMs, off-site citations on Reddit/YouTube/review sites/listicles, agent-readable site, competitor gaps, SEO fundamentals) and 2 are adjacent (teaching the company to write citable content, 'stay ahead of the market'); all 4 requirements are SEO/GEO (SEO/organic years, GEO/AEO year, citation/AI-referral track record, technical SEO: crawling, indexing, structured data, log analysis). Counts as an SEO opening."
    },
-   "priority": 1
+   "priority": 1,
+   "released": {
+    "by": "sponsor",
+    "words": "check Supabase ... if goes well put in top #3 in the run list",
+    "at": "2026-11-30T17:48:15+00:00"
+   },
+   "queue_rank": 3
   }
  ],
  "rules": {
