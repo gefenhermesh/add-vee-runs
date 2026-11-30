@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T14:33:27+00:00",
+ "updated_at": "2026-11-30T14:01:42+00:00",
  "rows": [
   {
    "company": "Vega Security",
@@ -17,21 +17,6 @@
    "draft_id": "r5234066638017946011"
   },
   {
-   "company": "Upwind",
-   "slug": "upwind",
-   "contact": "Joel Minnick",
-   "role": "CMO",
-   "email": "joel.minnick@upwind.io",
-   "sent_at": "2026-11-23",
-   "followups_sent": 0,
-   "max_followups": 2,
-   "last_touch": "2026-11-23",
-   "next_due": "2026-11-27",
-   "state": "scheduled_send",
-   "action": "Follow-up drafted; sends Mon 30 Nov 09:00 ET unless a reply comes in",
-   "draft_id": "r3972642650547094863"
-  },
-  {
    "company": "Gambit Security",
    "slug": "gambit-security",
    "contact": "Morgan Cole",
@@ -42,8 +27,8 @@
    "max_followups": 2,
    "last_touch": "2026-11-24",
    "next_due": "2026-11-30",
-   "state": "scheduled",
-   "action": "Next step due 2026-11-30",
+   "state": "due",
+   "action": "Next step due now",
    "draft_id": null
   },
   {
@@ -89,6 +74,21 @@
    "next_due": "2026-12-03",
    "state": "scheduled",
    "action": "Next step due 2026-12-03",
+   "draft_id": null
+  },
+  {
+   "company": "Upwind",
+   "slug": "upwind",
+   "contact": "Joel Minnick",
+   "role": "CMO",
+   "email": "joel.minnick@upwind.io",
+   "sent_at": "2026-11-23",
+   "followups_sent": 1,
+   "max_followups": 2,
+   "last_touch": "2026-11-30",
+   "next_due": "2026-12-04",
+   "state": "scheduled",
+   "action": "Next step due 2026-12-04",
    "draft_id": null
   }
  ],
@@ -337,6 +337,25 @@
     "job_url": "https://aikidosecurity.recruitee.com/o/content-engineer",
     "fit": null,
     "why": "Belgian developer-security unicorn ($60M Series B at $1B, Jan 2026) hiring a Content Engineer whose JD is SEO work: programmatic SEO, AI content workflows, Google + AI search, technical SEO, internal linking, refreshing underperforming\u2026",
+    "stage": null
+   },
+   {
+    "slug": "geomiq",
+    "company": "Geomiq",
+    "status": "proposed",
+    "label": "Found, not released",
+    "position": null,
+    "track": "job",
+    "role": "Head of Growth \u2013 SEO & AI Search",
+    "location": "London (Hackney, E2), UK; hybrid, 2\u20133 days a week in the office (Teamtailor 'Remote status: Hybrid')",
+    "job_url": "https://careers.geomiq.com/jobs/8810139-head-of-growth-seo-ai-search",
+    "fit": {
+     "employee_rating": "low",
+     "consultant_rating": "medium",
+     "one_line": "London office-hybrid role (2\u20133 days in Hackney), not workable from Latin America as an employee; a small team with no visible SEO owner and a JD open to freelancers/agencies makes a consultant or audit engagement plausible.",
+     "checked": "2026-11-29"
+    },
+    "why": "London AI-powered B2B manufacturing marketplace (CNC, sheet metal, injection moulding, 3D printing; Series A $8.5M, 2022; ~70 people) hiring a senior Head of Growth to own organic search, GEO/AI answers, digital PR and paid search.\u2026",
     "stage": null
    },
    {

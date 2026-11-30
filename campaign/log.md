@@ -131,6 +131,7 @@ The manager appends one line per tick. Cohort learning notes go under "## Cohort
 - 2026-11-26T14:57:43+00:00 followup: bay/1 decision send V (Trigger: Bay's Skills over MCP post; AI gets rescanning wrong; full engagement + one move per team; send Mon 2026-11-30)
 - 2026-11-27T12:22:21+00:00 followup: paddle/1 email1 sent to Head of Web
 - 2026-11-29T07:00:42+00:00 followup: bay/1 step 1 (V) sent
+- 2026-11-30T14:01:37+00:00 followup: upwind/1 step 1 (V) sent
 
 ## Cohorts
 
@@ -270,3 +271,4 @@ Queue: 400 longlist + 36 hand leads added or merged.
 - 2026-11-29T07:00:36Z Bay follow-up V sent (scheduled), msg 1a2261afae87938f, to yuval@bay.io; no reply before send. Removed from send_queue.
 - 2026-11-29T08:14:50Z cosuno done (Action Plan HiBnDbHNmcRhP2T5UW2cuF, Report SrjmxD5iTEfW87HdyaGhWB, Scorecard E54FhVzF5nLtftKNaqUCHh). Live check + pitch check clean (3d sentence; persona + SC-S01 conversation bullet). Hunter: rena.smidt@cosuno.de deliverable 100 (0.5 credit). Draft r-273821113632376049. YipitData started: session_01FkmvpNfLLvLRC51Mdn3HoQ (first run on master with scorecard + ChatGPT x2).
 - 2026-11-29T14:33:27Z daily block: no replies, no bounces (inbox: only DMARC/Google notices); sends already recorded (Paddle 27th, Bay today); no follow-ups due. Jobs scout started session_01FkmvpPTnqbjpdanRnDBGEC. Weekly scout skipped this week (manager's call: 15 proposed waiting, weekly usage at warning until Sat 5 Dec); sponsor can say 'run scout'.
+- 2026-11-30T14:01:43Z Upwind follow-up (type N, blog) sent (scheduled) to joel.minnick@upwind.io, msg 1a22cc2c569123bc; no reply before send. Removed from send_queue.
