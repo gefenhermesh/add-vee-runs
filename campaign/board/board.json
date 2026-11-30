@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30T14:01:42+00:00",
+ "updated_at": "2026-11-30T14:33:44+00:00",
  "rows": [
   {
    "company": "Vega Security",
@@ -27,8 +27,8 @@
    "max_followups": 2,
    "last_touch": "2026-11-24",
    "next_due": "2026-11-30",
-   "state": "due",
-   "action": "Next step due now",
+   "state": "drafting",
+   "action": "Strategist is writing the next step",
    "draft_id": null
   },
   {

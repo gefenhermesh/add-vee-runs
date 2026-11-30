@@ -132,6 +132,7 @@ The manager appends one line per tick. Cohort learning notes go under "## Cohort
 - 2026-11-27T12:22:21+00:00 followup: paddle/1 email1 sent to Head of Web
 - 2026-11-29T07:00:42+00:00 followup: bay/1 step 1 (V) sent
 - 2026-11-30T14:01:37+00:00 followup: upwind/1 step 1 (V) sent
+- 2026-11-30T14:33:44+00:00 followup: strategist started for gambit-security/1 (session_01FkmvpMvwvwsXY6bYL4Fj3f)
 
 ## Cohorts
 
@@ -272,3 +273,4 @@ Queue: 400 longlist + 36 hand leads added or merged.
 - 2026-11-29T08:14:50Z cosuno done (Action Plan HiBnDbHNmcRhP2T5UW2cuF, Report SrjmxD5iTEfW87HdyaGhWB, Scorecard E54FhVzF5nLtftKNaqUCHh). Live check + pitch check clean (3d sentence; persona + SC-S01 conversation bullet). Hunter: rena.smidt@cosuno.de deliverable 100 (0.5 credit). Draft r-273821113632376049. YipitData started: session_01FkmvpNfLLvLRC51Mdn3HoQ (first run on master with scorecard + ChatGPT x2).
 - 2026-11-29T14:33:27Z daily block: no replies, no bounces (inbox: only DMARC/Google notices); sends already recorded (Paddle 27th, Bay today); no follow-ups due. Jobs scout started session_01FkmvpPTnqbjpdanRnDBGEC. Weekly scout skipped this week (manager's call: 15 proposed waiting, weekly usage at warning until Sat 5 Dec); sponsor can say 'run scout'.
 - 2026-11-30T14:01:43Z Upwind follow-up (type N, blog) sent (scheduled) to joel.minnick@upwind.io, msg 1a22cc2c569123bc; no reply before send. Removed from send_queue.
+- 2026-11-30T14:33:44Z daily block: no replies or bounces. Gambit strategist started session_01FkmvpMvwvwsXY6bYL4Fj3f (builds its scorecard first). Jobs scout session_01FkmvpM6hHMp8qnhMsn2KPs. Note: Gambit thread address on record is morgancole@ (connector form; real address may have a dot) - check before drafting.

@@ -1,4 +1,4 @@
-# What the campaign has learned (2026-11-29)
+# What the campaign has learned (2026-11-30)
 
 Emails sent: 6 · settled: 0 (a reply, or 14 days without one)
 
