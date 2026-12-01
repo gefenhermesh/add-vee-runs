@@ -314,6 +314,11 @@ def facts(p, key):
                      f"status {t.get('status')}" + (f", reply {t['reply']['class']}" if t.get("reply") else ""))
         for s in t.get("steps", []):
             lines.append(f"    step {s['n']} type {s['type']}: " + (f"sent {s['sent_at']}" if s.get("sent_at") else "drafted, not sent"))
+    must = p.get("followup_must_include")
+    if must:
+        lines.append(f"- The sponsor asked that a follow-up to this company include: {must['what']} "
+                     f"(status: {must['status']}). If the status is \"ready\", put it in this step or say in decision.json why "
+                     f"a later step is better; if it isn't ready, don't quote it, and plan room for it later.")
     lines.append(f"- This decision: {'a committee email to a second person' if key == 'committee' else 'the next step in ' + key}.")
     sent = len(sent_steps(thread(p, key))) if key != "committee" else 0
     lines.append(f"- Rules: at most {MAX_FOLLOWUPS} follow-ups per person (this person has had {sent}), "
