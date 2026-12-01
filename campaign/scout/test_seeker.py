@@ -137,6 +137,25 @@ class PagingTest(unittest.TestCase):
         got, pages, err = S.search_all("us", fetcher, max_pages=5)
         self.assertEqual((len(got), pages), (5, 5))
 
+    def test_time_budget_defers_posts_unseen(self):
+        tmp = Path(tempfile.mkdtemp())
+        S.OUT, S.SEEN = tmp, tmp / "seen.jsonl"
+        page = (FX / "li_seeker_latam_remote.html").read_text(errors="ignore")
+        detail = (FX / "li_job_detail_blacksmith.html").read_text(errors="ignore")
+        now = dt.datetime(2026, 11, 24, 12, tzinfo=dt.timezone.utc)
+        S.time.sleep = lambda s: None
+        budget, S.DETAIL_BUDGET_S = S.DETAIL_BUDGET_S, -1  # no time at all: every relevant post is deferred
+        try:
+            cov, posts = S.fetch(now, fetcher=lambda u: page if "start=0" in u else "", detail_fetcher=lambda u: detail,
+                                 paid=lambda u: ("", "dry_run"))
+        finally:
+            S.DETAIL_BUDGET_S = budget
+        self.assertEqual(posts, [])
+        self.assertTrue(any("left for the next run" in c for c in cov))
+        cov2, posts2 = S.fetch(now, fetcher=lambda u: page if "start=0" in u else "", detail_fetcher=lambda u: detail,
+                               paid=lambda u: ("", "dry_run"))
+        self.assertGreater(len(posts2), 0)  # picked up by the next run
+
     def test_title_filter(self):
         self.assertTrue(S.title_relevant({"title": "Senior SEO Manager", "location": "United States"}))
         self.assertFalse(S.title_relevant({"title": "Senior Data Analyst", "location": "United States"}))

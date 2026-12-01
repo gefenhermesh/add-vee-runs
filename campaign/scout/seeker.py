@@ -49,6 +49,9 @@ MAX_DETAILS = 600          # detail pages opened per run (relevant titles only, 
 # nothing new, capped at MAX_PAGES per region.
 PAGE_SIZE = 10
 MAX_PAGES = 60             # 600 cards per region, far above a normal day
+# Opening posts is the slow part (LinkedIn slows bursts down). A run opens posts for at most DETAIL_BUDGET_S, SEO
+# titles first, then growth titles; posts it didn't reach aren't stored or marked seen, so the next run picks them up.
+DETAIL_BUDGET_S = 35 * 60
 
 LATAM = r"latin america|latam|south america|central america|costa rica|the americas|americas|north and south america"
 POS = re.compile(rf"\b({LATAM}|worldwide|anywhere in the world|work from anywhere|globally remote|remote[- ]first,? global|"
@@ -428,9 +431,14 @@ def fetch(now=None, fetcher=get, detail_fetcher=get, paid=None):
         pass
     except Exception as e:
         coverage.append(f"seojobs: FAILED ({type(e).__name__}: {str(e)[:120]})")
+    posts.sort(key=lambda p: 0 if SEO_ROLE.search(p["title"]) else 1)  # SEO titles first; stable, so newest first within
+    t0, deferred = time.monotonic(), set()
     for i, p in enumerate(posts):
         desc = ""
         relevant = title_relevant(p)
+        if p["region"] != "seojobs" and relevant and time.monotonic() - t0 > DETAIL_BUDGET_S:
+            deferred.add(p["job_id"])  # out of time: left unseen for the next run
+            continue
         if p["region"] == "seojobs" and not SEO_ROLE.search(p["title"]):
             relevant = False  # seojobs pages are paid: growth titles there aren't opened
         if p["region"] != "seojobs" and relevant and i < MAX_DETAILS:
@@ -441,7 +449,7 @@ def fetch(now=None, fetcher=get, detail_fetcher=get, paid=None):
                     break
                 except Exception as e:
                     p["detail_error"] = str(e)[:80]
-                    time.sleep(5 * (attempt + 1))
+                    time.sleep(20 * (attempt + 1))  # a 429 needs a real pause, not a quick retry
             time.sleep(2)
         elif p["region"] != "seojobs" and relevant:
             p["detail_error"] = "over the daily detail-page limit"
@@ -459,6 +467,9 @@ def fetch(now=None, fetcher=get, detail_fetcher=get, paid=None):
         p["screen"] = screen(p, desc)
         p["apply_url"] = p.get("apply_link") or p.get("url")
         p["excerpt"] = desc[:600]
+    if deferred:
+        posts = [p for p in posts if p["job_id"] not in deferred]
+        coverage.append(f"time budget ({DETAIL_BUDGET_S // 60} min) reached: {len(deferred)} posts left for the next run")
     day = now.date().isoformat()
     path = OUT / f"{day}.json"
     if path.exists():  # a second run the same day adds to that day's list instead of replacing it
@@ -470,7 +481,7 @@ def fetch(now=None, fetcher=get, detail_fetcher=get, paid=None):
                                ensure_ascii=False) + "\n")
     with SEEN.open("a") as f:
         for jid, role in dict(all_ids).items():
-            if jid not in known:
+            if jid not in known and jid not in deferred:
                 f.write(json.dumps({"job_id": jid, "role": role, "seen_at": now.isoformat(timespec="seconds")}) + "\n")
     return coverage, posts
 
