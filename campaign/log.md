@@ -3,6 +3,9 @@
 The manager appends one line per tick. Cohort learning notes go under "## Cohorts".
 
 ## Ticks
+- 2026-12-01T04:33:18+00:00 mark supabase waiting_gate
+- 2026-12-01T04:33:18+00:00 notify supabase gate
+- 2026-12-01T04:33:18+00:00 release_gate chainguard
 - 2026-12-01T03:29:25+00:00 mark chainguard waiting_gate
 - 2026-12-01T03:29:25+00:00 notify chainguard gate
 - 2026-12-01T03:29:25+00:00 start supabase

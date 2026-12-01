@@ -1,6 +1,8 @@
 {
-  "stage": "loop_a",
-  "ts": "2026-12-01T03:29:37Z",
-  "note": "Audit started; researcher running (Loop A).",
-  "branch": "campaign/supabase"
+ "stage": "waiting_gate_1_2",
+ "ts": "2026-12-01T04:06:05Z",
+ "note": "Loop A approved (round 2). Scope & Prompts: https://claude.ai/artifact/C3hyoWv6mgfr8wg31FrnL4 . Waiting for gate_1_2_approval.json.",
+ "branch": "campaign/supabase",
+ "scope_url": "https://claude.ai/artifact/C3hyoWv6mgfr8wg31FrnL4",
+ "story_url": "https://claude.ai/artifact/UaU8VowTowwyGxYJK82J5D"
 }
