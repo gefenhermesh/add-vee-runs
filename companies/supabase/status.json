@@ -1,6 +1,6 @@
 {
-  "stage": "loop_b",
-  "ts": "2026-12-01T08:34:34Z",
-  "note": "Gate 1-2 approved by sponsor; Stage 3-4 data collection (ChatGPT, one run) starting.",
+  "stage": "report",
+  "ts": "2026-12-01T10:05:12Z",
+  "note": "Loop B approved; report narrative and conversation scorecard under review.",
   "branch": "campaign/supabase"
 }
