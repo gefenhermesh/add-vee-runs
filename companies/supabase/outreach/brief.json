@@ -1,0 +1,127 @@
+{
+  "company": "Supabase",
+  "domain": "supabase.com",
+  "track": "seo_job",
+  "job": {
+    "title": "Growth Manager, GEO / AEO",
+    "url": "https://jobs.ashbyhq.com/supabase/d6af503b-acc4-40c9-83d8-d4fe0dcc2dd5",
+    "posted": "2026-11-05",
+    "status": "open on Ashby's posting API, 2026-12-01",
+    "note": "Remote, AMER; no manager named; Marketing department."
+  },
+  "situation": "category_leader ($500M Series F at $10B pre-money Jun 2026, $150M Oct 2026; default backend for Lovable, Bolt.new, v0, Figma Make)",
+  "need": "Find the openings",
+  "finding_pattern": "losing_to_named_competitors in adjacent categories (vector, auth, pure Postgres hosting); strong in the core backend topics",
+  "angle": "ChatGPT already treats Supabase as the default backend; the openings are the questions buyers phrase as a category of their own (vector database, enterprise auth, pure Postgres hosting), where specialists win on capabilities Supabase already ships.",
+  "lead_claims": [
+    {
+      "id": "SC-P08",
+      "figure": "AI/RAG engineer: 22 conversations, 10 lost to a rival, avg 2.09/5",
+      "email_words": "loses Supabase to a rival in 10 of 22 conversations"
+    },
+    {
+      "id": "SC-P02",
+      "figure": "Non-developer AI builder: 26 conversations, 15 recommended, 0 lost, avg 4.12/5",
+      "email_words": "a non-developer building with AI tools never does"
+    },
+    {
+      "id": "C-025",
+      "figure": "Vector/RAG: 10 of 19 blind buying conversations lost to Pinecone, Qdrant, Weaviate, Milvus",
+      "email_words": "it lists Pinecone and Qdrant"
+    },
+    {
+      "id": "C-074",
+      "figure": "Supabase wins 3 of 3 named vector head-to-heads",
+      "email_words": "wins every vector comparison a buyer asks for by name"
+    },
+    {
+      "id": "C-133",
+      "figure": "4 lost blind auth questions on documented features; confirmed by name: SAML SSO (#189), OAuth 2.1 server (#190), leaked-password protection (#193)",
+      "email_words": "customer SSO or an OAuth provider ... Supabase Auth does both"
+    }
+  ],
+  "blog_line": {
+    "source": "blog_cluster_completeness.json (blog_ia_review_log.json round 1)",
+    "figure": "Vector cluster core gaps: filtered search, hybrid search, multi-tenant access control in retrieval (core completeness 46%)",
+    "email_words": "the filtered and hybrid search posts the blog lacks"
+  },
+  "opener": {
+    "text": "I saw you're hiring a Growth Manager, GEO / AEO, and wanted to show how I'd start.",
+    "source_url": "https://jobs.ashbyhq.com/supabase/d6af503b-acc4-40c9-83d8-d4fe0dcc2dd5"
+  },
+  "image": {
+    "file": "diagnosis.jpg",
+    "what": "Action Plan #diagnosisTiles at a 600 px viewport, 2x, light",
+    "why": "The scorecard persona x stage matrix has 8 roles with long names, too dense to read at 600 px, so the Diagnosis tiles were used; they name the same problems as the bullets."
+  },
+  "moment_read": null,
+  "moment_read_note": "No campaign-repo scout.json available in this session (no other repository attached); the why-now is the open job post itself.",
+  "contacts": {
+    "recipient": {
+      "name": "Craig Cannon",
+      "title": "Head of Developer Relations and Marketing (blog author position: 'Marketing')",
+      "why": "The role sits in the Marketing department, and Craig is the only identifiable public head of Marketing at Supabase: hired in 2024 as 'head of DevRel and marketing' (co-founder/CTO Ant Wilson on Scaling DevTools), called 'Head of Marketing & DevRel' by Craft Ventures (Oct 2025), and 'Head Of Developer Relations And Marketing ... since June 2024' on TheOrg. His bio: 'I lead the Developer Relations and Marketing teams at Supabase.' The post names no manager, so this is an inference from org structure, not a confirmed reporting line. Supabase is ~400 people (per the post), so not the CEO; not a recruiter.",
+      "sources": [
+        "https://theorg.com/org/supabase/org-chart/craig-cannon ('Head Of Developer Relations And Marketing', 'since June 2024')",
+        "https://craftventures.com/articles/inside-supabase-breakout-growth (Oct 7, 2025: 'Craig (Head of Marketing & DevRel)'; the author 'partnered with' Craig, Ant and Rory on organic growth)",
+        "https://share.transistor.fm/s/888efafd/transcription (Scaling DevTools ep. 100, Sept 2024, Ant Wilson: 'recently, we hired, this guy, Craig Cannon, to be our, like, head of DevRel and marketing')",
+        "https://yespress.io/craig-cannon (secondary profile: 'I lead the Developer Relations and Marketing teams at Supabase'; ex-Y Combinator Director of Marketing and Content)",
+        "https://raw.githubusercontent.com/supabase/supabase/master/apps/www/lib/authors.json (craig_cannon, position 'Marketing', author_url https://x.com/CraigCannon)"
+      ],
+      "still_in_role_evidence": "Moderate. (1) Listed on supabase.com/humans.txt (the live team list) fetched 2026-12-01. (2) Committed to supabase/supabase on 2026-06-04 (637a3f46c7 'Update 2026-06-04-supabase-series-f.mdx'), i.e. working on the Series F announcement in June 2026. (3) TheOrg and yespress show the title as current. No dated public source from Sep-Nov 2026 found naming his title; his own blog posts stop in Dec 2024. LinkedIn snippet not found in search.",
+      "email_guess": "craig.cannon@supabase.io",
+      "email_guess_alternates": [
+        "craig@supabase.io",
+        "craig.cannon@supabase.com"
+      ],
+      "email_pattern_evidence": "MODERATE-STRONG for the pattern, nothing for Craig himself. Real first-party addresses in supabase/supabase git commit metadata (full history, fetched 2026-12-01): 167 distinct @supabase.io/.com addresses; among those committing in 2026, 94 use first.last@supabase.io (e.g. kody.jackson@, miranda.limonczenko@, tim.lim@, all with commits on 2026-11-30), 6 use first-name-only @supabase.io (early staff: aleksi@, filipe@, samuel@), and only 1 uses @supabase.com (john.kerry@supabase.com; also tyler.fontaine@supabase.com in 2024). Early hires used first@ (rory@supabase.io is published in a 2020 blog post); Craig joined in June 2024, when first.last was already standard. supabase.com also receives mail (growth@supabase.com is published in 2022/2023 blog posts). Craig's own commits use a personal gmail, so his work address is not published anywhere found. Sponsor must verify with Hunter.",
+      "verified": false
+    },
+    "alternates": [
+      {
+        "name": "Rory Wilding",
+        "title": "COO/CCO (formerly Head of Growth, Nov 2020-Oct 2022)",
+        "why": "Senior operator above growth/commercial; was Supabase's Head of Growth and still appears as 'Head of Growth' in the blog authors file. Worth cc or fallback if Craig does not respond; the GEO role is about signups and revenue, which sits close to his remit.",
+        "sources": [
+          "https://craftventures.com/articles/inside-supabase-breakout-growth ('Rory (CCO/COO)')",
+          "https://www.cbinsights.com/investor/rory-wilding ('He is also the COO and CCO of Supabase')",
+          "https://torre.ai/586a8f5f-5ab8-4508-b163-0986b74ce570 (COO/CCO since Oct 2022, current; Head of Growth Nov 2020-Oct 2022)",
+          "https://www.producthunt.com/@Rors ('Head of Growth at Supabase')",
+          "https://supabase.com/humans.txt (listed)"
+        ],
+        "still_in_role_evidence": "On live humans.txt (2026-12-01); third-party profiles show COO/CCO as current. No dated 2026 first-party title found.",
+        "email_guess": "rory@supabase.io",
+        "email_note": "rory@supabase.io is a REAL published address (supabase.com blog, 2020-12-02 Strive School post: 'reach out to rory@supabase.io'; also his 2021 git commit author email). Strongest email evidence of anyone here, but dated 2020-2021.",
+        "verified": false
+      },
+      {
+        "name": "Kris Talajic",
+        "title": "Growth Lead (blog author position)",
+        "why": "Only person with a 'Growth Lead' title in Supabase's blog authors file; could plausibly own a GEO/AEO channel's team. Function (marketing growth vs. product growth) and reporting line unknown.",
+        "sources": [
+          "https://raw.githubusercontent.com/supabase/supabase/master/apps/www/lib/authors.json (kris_talajic, 'Growth Lead')"
+        ],
+        "still_in_role_evidence": "None beyond the authors file; no external source found. Do not use without checking.",
+        "email_guess": "kris.talajic@supabase.io",
+        "verified": false
+      },
+      {
+        "name": "Paul Copplestone",
+        "title": "CEO and Co-Founder",
+        "why": "Last resort only; company is ~400 people with a named marketing head.",
+        "sources": [
+          "https://supabase.com/blog/authors/paul_copplestone"
+        ],
+        "verified": false
+      }
+    ]
+  },
+  "artifacts": {
+    "visibility_report": "https://claude.ai/artifact/Km5VVAtagzdFpJkpstmpaY",
+    "conversation_scorecard": "https://claude.ai/artifact/JviGZGR92Zfy1dWty8zpGp",
+    "action_plan": "https://claude.ai/artifact/KzisWnWYQ8y5rqKkxnvuKo",
+    "research_story": "https://claude.ai/artifact/UaU8VowTowwyGxYJK82J5D",
+    "scope_and_prompts": "https://claude.ai/artifact/C3hyoWv6mgfr8wg31FrnL4"
+  },
+  "rationale": "Supabase is hiring the exact role the sponsor does, so the email shows how he'd start rather than describing it. The audit's sharpest pattern is that Supabase already wins its core backend questions and loses the neighbouring categories buyers name on their own terms (vector databases, stand-alone auth, pure Postgres), so the need is 'Find the openings'. The conversation bullet uses the buyer-role contrast from the reviewed scorecard (AI/RAG engineer vs non-developer builder, both 20+ conversations), which a first-answer prompt tracker wouldn't show. The recommendations come straight from the Action Plan: vector positioning plus the blog's missing retrieval posts, third-party comparisons, and the Neon-facing Postgres pages. Recipient is an inference (no manager named in the post); the email address is unverified."
+}

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T08:34:41+00:00",
+ "updated_at": "2026-12-01T12:33:43+00:00",
  "rows": [
   {
    "company": "Gambit Security",
@@ -252,34 +252,22 @@
     "story": "https://claude.ai/artifact/Wt8nGBaMoWHL3FDtAN8J7U"
    },
    "job_url": "https://job-boards.greenhouse.io/telnyx54/jobs/8183128003"
+  },
+  {
+   "company": "Supabase",
+   "slug": "supabase",
+   "draft_id": "r-1313762052434260552",
+   "note": "Email 1 drafted to gefen@etico.cr: recipient Craig Cannon (Head of DevRel & Marketing, inferred; job post names no manager). Hunter: craig.cannon@supabase.io undeliverable; craig@supabase.io deliverable (89) but may be another Craig (first-name addresses are early staff; Craig joined 2024 and his blog posts stop Dec 2024, so he may have left). Sponsor to confirm the recipient.",
+   "links": {
+    "report": "https://claude.ai/artifact/Km5VVAtagzdFpJkpstmpaY",
+    "action_plan": "https://claude.ai/artifact/KzisWnWYQ8y5rqKkxnvuKo",
+    "story": "https://claude.ai/artifact/UaU8VowTowwyGxYJK82J5D"
+   },
+   "job_url": "https://jobs.ashbyhq.com/supabase/d6af503b-acc4-40c9-83d8-d4fe0dcc2dd5"
   }
  ],
  "next_runs": {
-  "running": [
-   {
-    "slug": "supabase",
-    "company": "Supabase",
-    "status": "released",
-    "label": "Running (gate approved)",
-    "position": null,
-    "track": "job",
-    "role": "Growth Manager, GEO / AEO",
-    "location": "Remote, AMER (Ashby: isRemote true, workplaceType Remote, no secondary locations); full-time; compensation not displayed",
-    "job_url": "https://jobs.ashbyhq.com/supabase/d6af503b-acc4-40c9-83d8-d4fe0dcc2dd5",
-    "links": {
-     "scope": "https://claude.ai/artifact/C3hyoWv6mgfr8wg31FrnL4",
-     "story": "https://claude.ai/artifact/UaU8VowTowwyGxYJK82J5D"
-    },
-    "fit": {
-     "employee_rating": "high",
-     "consultant_rating": "low",
-     "one_line": "Born-remote, 350-400 people in 60+ countries, and this role is Remote AMER: workable from LATAM as an employee; no sign they use outside SEO help, so consultant odds are low.",
-     "checked": "2026-11-30"
-    },
-    "why": "Open-source Postgres backend platform (~350-400 people, $500M Series F at $10B pre-money, June 2026) hiring a fully remote AMER 'Growth Manager, GEO / AEO' that is ~90% GEO/AEO/SEO work, workable from LATAM. Caution: a $10B category\u2026",
-    "stage": null
-   }
-  ],
+  "running": [],
   "queue": [
    {
     "slug": "colossyan",
@@ -770,12 +758,39 @@
  },
  "needs_you": [
   {
+   "id": "q-supabase-recipient",
+   "kind": "question",
+   "slug": "supabase",
+   "company": "supabase",
+   "title": "Supabase email 1: craig.cannon@supabase.io bounces, craig@supabase.io is deliverable but may be another Craig (and Craig Cannon's own posts stop in Dec 2024). Send to craig@, or find the current marketing lead first?",
+   "detail": "",
+   "links": [],
+   "options": [
+    "Send to craig@supabase.io",
+    "Find the current marketing lead first"
+   ],
+   "allow_note": true
+  },
+  {
    "id": "verify-telnyx",
    "kind": "verify",
    "slug": "telnyx",
    "company": "Telnyx",
    "title": "Telnyx: address not verified",
    "detail": "Email 1 drafted to gefen@etico.cr (address unknown): recipient Andy Muns, Director of AEO; Hunter: andy@, andy.muns@ and andym@telnyx.com all undeliverable (andym checked 2026-12-01). Need the right address or another recipient.",
+   "links": [],
+   "options": [
+    "Check with Hunter",
+    "Hold"
+   ]
+  },
+  {
+   "id": "verify-supabase",
+   "kind": "verify",
+   "slug": "supabase",
+   "company": "Supabase",
+   "title": "Supabase: address not verified",
+   "detail": "Email 1 drafted to gefen@etico.cr: recipient Craig Cannon (Head of DevRel & Marketing, inferred; job post names no manager). Hunter: craig.cannon@supabase.io undeliverable; craig@supabase.io deliverable (89) but may be another Craig (first-name addresses are early staff; Craig joined 2024 and his blog posts stop Dec 2024, so he may have left). Sponsor to confirm the recipient.",
    "links": [],
    "options": [
     "Check with Hunter",

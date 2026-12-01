@@ -2183,7 +2183,7 @@
       "slug": "supabase",
       "company": "Supabase",
       "domain": "supabase.com",
-      "status": "running",
+      "status": "done",
       "b2b": true,
       "reason": "Open-source Postgres backend platform (~350-400 people, $500M Series F at $10B pre-money, June 2026) hiring a fully remote AMER 'Growth Manager, GEO / AEO' that is ~90% GEO/AEO/SEO work, workable from LATAM. Caution: a $10B category leader with a strong brand and big applicant pool is at the far edge of the startup route, and the role wants dev-tool experience.",
       "gating_rating": "seo_job_opening",
@@ -2235,7 +2235,8 @@
       "started_at": "2026-12-01T03:29:25+00:00",
       "nudges": 0,
       "notified": {
-        "gate": "2026-12-01T04:33:18+00:00"
+        "gate": "2026-12-01T04:33:18+00:00",
+        "done": "2026-12-01T12:33:43+00:00"
       },
       "gate_approval": {
         "ts": "2026-12-01T04:44:17+00:00",
@@ -2243,7 +2244,15 @@
         "order": 1
       },
       "allow_during_hold": true,
-      "released_at": "2026-12-01T08:34:41+00:00"
+      "released_at": "2026-12-01T08:34:41+00:00",
+      "gmail_draft_id": "r-1313762052434260552",
+      "draft_id": "r-1313762052434260552",
+      "email_variant": "v5_conversation_core",
+      "draft_note": "Email 1 drafted to gefen@etico.cr: recipient Craig Cannon (Head of DevRel & Marketing, inferred; job post names no manager). Hunter: craig.cannon@supabase.io undeliverable; craig@supabase.io deliverable (89) but may be another Craig (first-name addresses are early staff; Craig joined 2024 and his blog posts stop Dec 2024, so he may have left). Sponsor to confirm the recipient.",
+      "address_checked": [
+        "craig.cannon@supabase.io",
+        "craig@supabase.io"
+      ]
     }
   ],
   "rules": {
@@ -2265,7 +2274,7 @@
     "usage_hold": "Sponsor, 2026-11-25: \"see if cognism makes it and after hold until usage renews\". Cognism finishes; then no gate release and no new start until the 7-day usage limit resets (2026-11-28 05:00 UTC). Daily mail check, follow-ups and jobs scout continue.",
     "scheduled_sending": "sponsor 2026-11-26: the manager may send drafts the sponsor has seen, at the times in send_queue, via send_message with draftId. Before each send: no reply in the thread, the draft still exists, and for an email 1 the sponsor has given a verified address. Never change an address on its own."
   },
-  "last_tick": "2026-12-01T09:33:11+00:00",
+  "last_tick": "2026-12-01T12:33:43+00:00",
   "manager": {
     "session_id": "session_01FkmvpLcuCN59ctDmE7xHax",
     "trigger_id": "trig_01SgYw1mCwWPzdu79SqKqafZ",
@@ -2573,7 +2582,17 @@
       "to": "adit@reducto.ai"
     }
   ],
-  "open_questions": [],
+  "open_questions": [
+    {
+      "id": "supabase-recipient",
+      "slug": "supabase",
+      "text": "Supabase email 1: craig.cannon@supabase.io bounces, craig@supabase.io is deliverable but may be another Craig (and Craig Cannon's own posts stop in Dec 2024). Send to craig@, or find the current marketing lead first?",
+      "options": [
+        "Send to craig@supabase.io",
+        "Find the current marketing lead first"
+      ]
+    }
+  ],
   "scheduled_work": [
     {
       "what": "rerun GC AI blog audit (fixed parser), for a follow-up",

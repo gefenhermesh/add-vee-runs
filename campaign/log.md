@@ -3,6 +3,9 @@
 The manager appends one line per tick. Cohort learning notes go under "## Cohorts".
 
 ## Ticks
+- 2026-12-01T12:33:43+00:00 mark supabase done
+- 2026-12-01T12:33:43+00:00 draft supabase
+- 2026-12-01T12:33:43+00:00 notify supabase done
 - 2026-12-01T09:33:11+00:00 mark supabase running
 - 2026-12-01T08:34:41+00:00 mark chainguard done
 - 2026-12-01T08:34:41+00:00 draft chainguard
@@ -325,3 +328,4 @@ Queue: 400 longlist + 36 hand leads added or merged.
 - 2026-12-01T08:14:22Z sponsor: schedule all ready mails. Hunter verified (100, deliverable) adit@reducto.ai, borys.khodan@synthesia.io, james.bradbury@cognism.com. html_body fix checked on 12 posts each: no change, blog figures stand. Redrafted to v5 (3d sentence + buying-role bullet: C-071, C-146, C-090), narrative_check clean; new drafts reducto r4001545942437964485, synthesia r-1076424249237753404, cognism r-920618201520837669 (old deleted). Thu 3 Dec: Synthesia 09:00 London, Cognism 09:30 London, YipitData 09:00 ET, Reducto 09:00 PT (4 cold that day; settings.send_capacity). Telnyx not schedulable (no deliverable address).
 - 2026-12-01T08:33:28Z board decisions applied: q-gcai-blog, verify-cognism/reducto/synthesia (done earlier this hour), verify-telnyx (andym@ undeliverable too).
 - 2026-12-01T08:34:41Z chainguard done: live check + pitch check clean; liz.egan@chainguard.dev Hunter 100; draft r5458329722104495381; sends Wed 2 Dec 09:15 ET (4th cold that day, capacity 4). supabase gate file pushed (2e225b93), session told to merge master (#48/#49), Focused depth.
+- 2026-12-01T12:33:43Z supabase done: live + pitch checks clean; Hunter craig.cannon@supabase.io undeliverable, craig@supabase.io deliverable 89 (identity unsure); draft r-1313762052434260552 to gefen@etico.cr; question on the board. Session left system fixes on campaign/supabase + a guard-hook ROLE_OUTPUTS change needing the sponsor's yes. Week's audits finished (hold to Mon 7 Dec).

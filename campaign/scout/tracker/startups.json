@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T08:34:41+00:00",
+ "updated_at": "2026-12-01T12:33:45+00:00",
  "hold_until": "2026-12-07T05:00:00Z",
  "rows": [
   {
@@ -156,6 +156,27 @@
    "reason": "Document-AI infrastructure (a16z-led $75M Series B Oct 2025, $108M total, revenue '8x YoY') needs an SEO/GEO owner because 'developers and technical buyers increasingly discover products through ChatGPT, Claude, Google AI and coding agents'. Their 53-post blog looks unplanned (0."
   },
   {
+   "slug": "supabase",
+   "company": "Supabase",
+   "domain": "supabase.com",
+   "role": "Growth Manager, GEO / AEO",
+   "job_url": "https://jobs.ashbyhq.com/supabase/d6af503b-acc4-40c9-83d8-d4fe0dcc2dd5",
+   "location": "Remote, AMER (Ashby: isRemote true, workplaceType Remote, no secondary locations); full-time; compensation not displayed",
+   "posted": "2026-11-05",
+   "group": "email_ready",
+   "stage": "Audit done, email 1 drafted in Gmail",
+   "queue_position": null,
+   "next": "Email 1 drafted to gefen@etico.cr: recipient Craig Cannon (Head of DevRel & Marketing, inferred; job post names no manager). Hunter: craig.cannon@supabase.io undeliverable; craig@supabase.io deliverable (89) but may be another Craig (first-name addresses are early staff; Craig joined 2024 and his blog posts stop Dec 2024, so he may have left). Sponsor to confirm the recipient.",
+   "owner": "you",
+   "links": {
+    "report": "https://claude.ai/artifact/Km5VVAtagzdFpJkpstmpaY",
+    "action_plan": "https://claude.ai/artifact/KzisWnWYQ8y5rqKkxnvuKo",
+    "story": "https://claude.ai/artifact/UaU8VowTowwyGxYJK82J5D"
+   },
+   "apply_note": "Apply after email 1 goes out",
+   "reason": "Open-source Postgres backend platform (~350-400 people, $500M Series F at $10B pre-money, June 2026) hiring a fully remote AMER 'Growth Manager, GEO / AEO' that is ~90% GEO/AEO/SEO work, workable from LATAM. Caution: a $10B category leader with a strong brand and big applicant po"
+  },
+  {
    "slug": "synthesia",
    "company": "Synthesia",
    "domain": "synthesia.io",
@@ -220,26 +241,6 @@
    },
    "apply_note": "Apply after email 1 goes out",
    "reason": "Alt-data / market-research company ($1B+ valuation, Carlyle Series E up to $475M, Dec 2021) is hiring its first SEO & AEO owner to build organic and AI-answer discovery 'from the ground up', with AI citation share as a success metric. A developed but unlinked /resources/ library "
-  },
-  {
-   "slug": "supabase",
-   "company": "Supabase",
-   "domain": "supabase.com",
-   "role": "Growth Manager, GEO / AEO",
-   "job_url": "https://jobs.ashbyhq.com/supabase/d6af503b-acc4-40c9-83d8-d4fe0dcc2dd5",
-   "location": "Remote, AMER (Ashby: isRemote true, workplaceType Remote, no secondary locations); full-time; compensation not displayed",
-   "posted": "2026-11-05",
-   "group": "running",
-   "stage": "Audit running (released)",
-   "queue_position": null,
-   "next": "Audit in progress",
-   "owner": "campaign",
-   "links": {
-    "scope": "https://claude.ai/artifact/C3hyoWv6mgfr8wg31FrnL4",
-    "story": "https://claude.ai/artifact/UaU8VowTowwyGxYJK82J5D"
-   },
-   "apply_note": "Apply after email 1 goes out",
-   "reason": "Open-source Postgres backend platform (~350-400 people, $500M Series F at $10B pre-money, June 2026) hiring a fully remote AMER 'Growth Manager, GEO / AEO' that is ~90% GEO/AEO/SEO work, workable from LATAM. Caution: a $10B category leader with a strong brand and big applicant po"
   },
   {
    "slug": "colossyan",

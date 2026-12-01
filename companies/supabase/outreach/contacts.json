@@ -1,0 +1,99 @@
+{
+  "company": "Supabase (supabase.com)",
+  "researched_on": "2026-12-01",
+  "job": {
+    "title": "Growth Manager, GEO / AEO",
+    "url": "https://jobs.ashbyhq.com/supabase/d6af503b-acc4-40c9-83d8-d4fe0dcc2dd5",
+    "posted": "Ashby posting API: publishedAt 2026-11-05T23:27Z, matches the brief",
+    "status": "OPEN as of 2026-12-01: listed (isListed: true) on the public Ashby job board API (https://api.ashbyhq.com/posting-api/job-board/supabase), one of 82 live postings",
+    "location": "Remote, AMER (workplaceType Remote, FullTime). Compensation not shown (shouldDisplayCompensationOnJobPostings: false; no tiers in the API)",
+    "department": "Ashby department 'Marketing', team 'Marketing'",
+    "reports_to_quote": null,
+    "reports_to_note": "The post does NOT name a manager. Closest lines: 'You'll own that channel and will be responsible with driving signups and revenue. You set the strategy and execute the work with content, growth product, and engineering.' and 'share what you learn with PMM, product, and leadership'. Sibling Marketing posts (Head of New Media, Developer Relations Engineer, Dev Experiences and Community Lead, Video Producer) name no manager either. Note that in Supabase's job posts 'Growth team' elsewhere refers to the sales/account side (Customer Solution Architect posts: 'Work directly with Growth team members to size deals'), so this Marketing-department role is not obviously under that Growth team.",
+    "scope_quotes": [
+      "Builders now ask ChatGPT & Claude before they ask Google, and the answer decides which products make the shortlist. When someone asks about a backend as a service or a database, Supabase should be in that answer: named, cited, and recommended.",
+      "Own the GEO/AEO strategy: decide which prompts matter, set targets, and sequence the roadmap",
+      "Run experiments to learn what actually moves citations, then turn the results into a playbook",
+      "Win citations from the ones used the most in pre training: Reddit, YouTube, review sites, listicles, publications, and communities",
+      "Track where competitors get named and we don't, and close those gaps"
+    ]
+  },
+  "recommended_recipient": {
+    "name": "Craig Cannon",
+    "title": "Head of Developer Relations and Marketing (blog author position: 'Marketing')",
+    "why": "The role sits in the Marketing department, and Craig is the only identifiable public head of Marketing at Supabase: hired in 2024 as 'head of DevRel and marketing' (co-founder/CTO Ant Wilson on Scaling DevTools), called 'Head of Marketing & DevRel' by Craft Ventures (Oct 2025), and 'Head Of Developer Relations And Marketing ... since June 2024' on TheOrg. His bio: 'I lead the Developer Relations and Marketing teams at Supabase.' The post names no manager, so this is an inference from org structure, not a confirmed reporting line. Supabase is ~400 people (per the post), so not the CEO; not a recruiter.",
+    "sources": [
+      "https://theorg.com/org/supabase/org-chart/craig-cannon ('Head Of Developer Relations And Marketing', 'since June 2024')",
+      "https://craftventures.com/articles/inside-supabase-breakout-growth (Oct 7, 2025: 'Craig (Head of Marketing & DevRel)'; the author 'partnered with' Craig, Ant and Rory on organic growth)",
+      "https://share.transistor.fm/s/888efafd/transcription (Scaling DevTools ep. 100, Sept 2024, Ant Wilson: 'recently, we hired, this guy, Craig Cannon, to be our, like, head of DevRel and marketing')",
+      "https://yespress.io/craig-cannon (secondary profile: 'I lead the Developer Relations and Marketing teams at Supabase'; ex-Y Combinator Director of Marketing and Content)",
+      "https://raw.githubusercontent.com/supabase/supabase/master/apps/www/lib/authors.json (craig_cannon, position 'Marketing', author_url https://x.com/CraigCannon)"
+    ],
+    "still_in_role_evidence": "Moderate. (1) Listed on supabase.com/humans.txt (the live team list) fetched 2026-12-01. (2) Committed to supabase/supabase on 2026-06-04 (637a3f46c7 'Update 2026-06-04-supabase-series-f.mdx'), i.e. working on the Series F announcement in June 2026. (3) TheOrg and yespress show the title as current. No dated public source from Sep-Nov 2026 found naming his title; his own blog posts stop in Dec 2024. LinkedIn snippet not found in search.",
+    "email_guess": "craig.cannon@supabase.io",
+    "email_guess_alternates": ["craig@supabase.io", "craig.cannon@supabase.com"],
+    "email_pattern_evidence": "MODERATE-STRONG for the pattern, nothing for Craig himself. Real first-party addresses in supabase/supabase git commit metadata (full history, fetched 2026-12-01): 167 distinct @supabase.io/.com addresses; among those committing in 2026, 94 use first.last@supabase.io (e.g. kody.jackson@, miranda.limonczenko@, tim.lim@, all with commits on 2026-11-30), 6 use first-name-only @supabase.io (early staff: aleksi@, filipe@, samuel@), and only 1 uses @supabase.com (john.kerry@supabase.com; also tyler.fontaine@supabase.com in 2024). Early hires used first@ (rory@supabase.io is published in a 2020 blog post); Craig joined in June 2024, when first.last was already standard. supabase.com also receives mail (growth@supabase.com is published in 2022/2023 blog posts). Craig's own commits use a personal gmail, so his work address is not published anywhere found. Sponsor must verify with Hunter.",
+    "verified": false
+  },
+  "alternates": [
+    {
+      "name": "Rory Wilding",
+      "title": "COO/CCO (formerly Head of Growth, Nov 2020-Oct 2022)",
+      "why": "Senior operator above growth/commercial; was Supabase's Head of Growth and still appears as 'Head of Growth' in the blog authors file. Worth cc or fallback if Craig does not respond; the GEO role is about signups and revenue, which sits close to his remit.",
+      "sources": [
+        "https://craftventures.com/articles/inside-supabase-breakout-growth ('Rory (CCO/COO)')",
+        "https://www.cbinsights.com/investor/rory-wilding ('He is also the COO and CCO of Supabase')",
+        "https://torre.ai/586a8f5f-5ab8-4508-b163-0986b74ce570 (COO/CCO since Oct 2022, current; Head of Growth Nov 2020-Oct 2022)",
+        "https://www.producthunt.com/@Rors ('Head of Growth at Supabase')",
+        "https://supabase.com/humans.txt (listed)"
+      ],
+      "still_in_role_evidence": "On live humans.txt (2026-12-01); third-party profiles show COO/CCO as current. No dated 2026 first-party title found.",
+      "email_guess": "rory@supabase.io",
+      "email_note": "rory@supabase.io is a REAL published address (supabase.com blog, 2020-12-02 Strive School post: 'reach out to rory@supabase.io'; also his 2021 git commit author email). Strongest email evidence of anyone here, but dated 2020-2021.",
+      "verified": false
+    },
+    {
+      "name": "Kris Talajic",
+      "title": "Growth Lead (blog author position)",
+      "why": "Only person with a 'Growth Lead' title in Supabase's blog authors file; could plausibly own a GEO/AEO channel's team. Function (marketing growth vs. product growth) and reporting line unknown.",
+      "sources": ["https://raw.githubusercontent.com/supabase/supabase/master/apps/www/lib/authors.json (kris_talajic, 'Growth Lead')"],
+      "still_in_role_evidence": "None beyond the authors file; no external source found. Do not use without checking.",
+      "email_guess": "kris.talajic@supabase.io",
+      "verified": false
+    },
+    {
+      "name": "Paul Copplestone",
+      "title": "CEO and Co-Founder",
+      "why": "Last resort only; company is ~400 people with a named marketing head.",
+      "sources": ["https://supabase.com/blog/authors/paul_copplestone"],
+      "verified": false
+    }
+  ],
+  "unidentified_likely_manager": "Possibly a growth-marketing manager under Craig (Supabase also posts 'Growth Marketer, Creators & Channels'; blog authors with position 'Growth': Grant Huston, Long Hoang, Eric Kharitonashvili; 'Growth Marketer': Ramiro Nunez Dosio), but no public source names a Head of Growth Marketing. If the sponsor can see a dedicated growth-marketing lead on LinkedIn, that person may be a better recipient than Craig.",
+  "linkedin_company_check": {
+    "url": "https://www.linkedin.com/company/supabase",
+    "fetched_via": "Bright Data Web Unlocker (content_crawler), 2026-12-01, HTTP 200",
+    "company_size_band": "201-500 employees (self-reported band)",
+    "employees_on_linkedin": "563 ('View all 563 employees'; schema.org numberOfEmployees 563)",
+    "followers": "128,393",
+    "industry": "IT Services and IT Consulting",
+    "headquarters": "Global (fully remote; primary location 'Global, US')",
+    "founded": 2020,
+    "type": "Privately Held",
+    "note": "The job post itself says '~400 team members' and 'Over $1B raised (including our $500M Series F)'. Not small enough for the CEO to be the recipient."
+  },
+  "warm_opener_fact": {
+    "fact": "On 2026-11-23 Supabase launched the Supabase Knowledge Base (/kb), explicitly 'Made for agents, too': 'more and more of you ask an AI assistant first, and more coding agents pick tools on their own. Every page has a Markdown version that agents can request. /kb is wired into places like our llms.txt and sitemap. And the knowledge base is open to search engines and AI crawlers, including the ones that train large language models.' Directly on the role's 'Make the site readable for agents' scope.",
+    "url": "https://supabase.com/blog/introducing-supabase-knowledge-base",
+    "attribution_caveat": "Authors are nik_richers, anthony_lio, jeremias_menichelli, kody_jackson, aleksi_immonen, tyler_shukert, not Craig. Frame it as Supabase's launch, not his.",
+    "backup_fact": "Craig ran marketing and content at Y Combinator (2018-2024, hosted the YC podcast) before joining Supabase in June 2024 (yespress.io / TheOrg; secondary sources)."
+  },
+  "not_verified": [
+    "Who the role actually reports to: not stated in the post; Craig Cannon is an inference from the Marketing department and his public title.",
+    "Craig's status after June 2026 (latest dated first-party evidence is his 2026-06-04 commit; humans.txt listing is undated).",
+    "Every email address: no mailbox verified, no Hunter call made. Pattern is from real commit metadata, but Craig's own address is not published.",
+    "Whether Craig's mailbox is on supabase.io or supabase.com (both domains are in use; .io dominates commit metadata).",
+    "Kris Talajic's role, function and tenure."
+  ],
+  "notes": "No one was contacted; no LinkedIn profile page was opened (only search results and the public company page via Bright Data). Pattern evidence came from a blobless clone of github.com/supabase/supabase (commit author emails) and grep of apps/www/_blog. security.txt points to HackerOne only. A PeakXV founders-retreat page reportedly lists an email for Rory Wilding but the host was unreachable. Scratch material: /tmp/claude-0/-home-user-add-vee/710232b8-ba31-5c9a-8e93-89666b884718/scratchpad/contacts/."
+}

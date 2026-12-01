@@ -1,0 +1,19 @@
+{
+  "industry": "developer infrastructure (open-source Postgres backend platform: database, auth, storage, vector)",
+  "stage": "late-stage private (Series F, $10B pre-money, Jun 2026; +$150M Oct 2026)",
+  "situation": "category_leader",
+  "size_band": "201-500 (LinkedIn band; 563 employees on LinkedIn, ~400 per the job post)",
+  "geo": "global, fully remote (US/Singapore entity)",
+  "marketing_gating": "self-serve PLG (free tier, Pro from $25) plus enterprise and platform partnerships",
+  "trigger": "seo_job_post",
+  "finding_pattern": "losing_to_named_competitors",
+  "need": "Find the openings",
+  "recipient_role": "Head of Developer Relations and Marketing",
+  "ask_track": "job_application",
+  "opener_type": "job_post",
+  "email_variant": "v7_need_feedback",
+  "image": "diagnosis_tiles",
+  "subject_style": "role name only",
+  "contact_verified": false,
+  "conversation_core": true
+}
