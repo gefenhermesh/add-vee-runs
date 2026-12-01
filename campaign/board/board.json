@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T04:49:40+00:00",
+ "updated_at": "2026-12-01T04:51:04+00:00",
  "rows": [
   {
    "company": "Gambit Security",
@@ -768,7 +768,7 @@
   ],
   "max_running": 1,
   "applied_control_at": null,
-  "hold_until": "2026-12-05T05:00:00Z"
+  "hold_until": "2026-12-07T05:00:00Z"
  },
  "needs_you": [
   {

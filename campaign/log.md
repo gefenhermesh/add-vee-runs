@@ -314,3 +314,4 @@ Queue: 400 longlist + 36 hand leads added or merged.
 - 2026-12-01T03:41:01Z sponsor: 'Approve chainguard'. approved_waiting (Supabase's Loop A is running; one at a time); tick releases it when Supabase stops at its gate.
 - 2026-12-01T04:44:17Z sponsor: 'approve' (Supabase gate). approved_waiting; released when Chainguard finishes.
 - 2026-12-01T04:49:40Z sponsor: hold Colossyan and the rest (weekly usage). hold_new_work_until 2026-12-05T05:00Z; Supabase allow_during_hold (approved, runs after Chainguard). tick.py: under a hold only allow_during_hold companies are released/started.
+- 2026-12-01T04:51:04Z sponsor: finish Chainguard and Supabase, nothing else this week. hold extended to 2026-12-07T05:00Z (Mon).
