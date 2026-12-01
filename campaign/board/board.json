@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T03:29:25+00:00",
+ "updated_at": "2026-12-01T03:41:01+00:00",
  "rows": [
   {
    "company": "Gambit Security",
@@ -244,24 +244,6 @@
  "next_runs": {
   "running": [
    {
-    "slug": "chainguard",
-    "company": "Chainguard",
-    "status": "waiting_gate",
-    "label": "Waiting for your Gate 1-2",
-    "position": null,
-    "track": "job",
-    "role": "Sr. Growth Marketing Manager, AI Discovery",
-    "location": "United States - Remote",
-    "job_url": "https://job-boards.greenhouse.io/chainguard/jobs/4726046006",
-    "links": {
-     "scope": "https://claude.ai/artifact/3JftX8Hzm26Za6JahCswGH",
-     "story": "https://claude.ai/artifact/NEGsDDE9m2fTPCUNtQ6moV"
-    },
-    "fit": null,
-    "why": "Chainguard ($3.5B, Series D Apr 2025, ARR 7x in FY25) is hiring a Sr. Growth Marketing Manager to 'run Chainguard's SEO program end to end' and get ChatGPT, Claude, Perplexity, Gemini and coding agents to recommend Chainguard. Hardened\u2026",
-    "stage": null
-   },
-   {
     "slug": "supabase",
     "company": "Supabase",
     "status": "starting",
@@ -284,11 +266,26 @@
   ],
   "queue": [
    {
+    "slug": "chainguard",
+    "company": "Chainguard",
+    "status": "approved_waiting",
+    "label": "Gate approved, waiting its turn",
+    "position": 1,
+    "track": "job",
+    "role": "Sr. Growth Marketing Manager, AI Discovery",
+    "location": "United States - Remote",
+    "job_url": "https://job-boards.greenhouse.io/chainguard/jobs/4726046006",
+    "links": {},
+    "fit": null,
+    "why": "Chainguard ($3.5B, Series D Apr 2025, ARR 7x in FY25) is hiring a Sr. Growth Marketing Manager to 'run Chainguard's SEO program end to end' and get ChatGPT, Claude, Perplexity, Gemini and coding agents to recommend Chainguard. Hardened\u2026",
+    "stage": null
+   },
+   {
     "slug": "colossyan",
     "company": "Colossyan",
     "status": "queued",
     "label": "Released, waiting its turn",
-    "position": 1,
+    "position": 2,
     "track": "job",
     "role": "SEO Manager",
     "location": "London (hybrid); UK visa sponsorship offered",
@@ -303,7 +300,7 @@
     "company": "Cognition",
     "status": "approved_waiting",
     "label": "Gate approved, waiting its turn",
-    "position": 2,
+    "position": 3,
     "track": "job",
     "role": "SEO & AEO",
     "location": "San Francisco",
@@ -318,7 +315,7 @@
     "company": "DealHub",
     "status": "queued",
     "label": "Released, waiting its turn \u00b7 SEO-job backlog: 2 a week among the scout picks",
-    "position": 3,
+    "position": 4,
     "track": "job",
     "role": "Senior SEO & GEO Specialist",
     "location": "Holon, Israel (per DealHub careers page and Comeet)",
@@ -333,7 +330,7 @@
     "company": "Amenitiz",
     "status": "queued",
     "label": "Released, waiting its turn \u00b7 SEO-job backlog: 2 a week among the scout picks",
-    "position": 4,
+    "position": 5,
     "track": "job",
     "role": "Senior SEO & AI Search",
     "location": "Barcelona (office-based)",
@@ -348,7 +345,7 @@
     "company": "Payhawk",
     "status": "approved_waiting",
     "label": "Gate approved, waiting its turn \u00b7 SEO-job backlog: 2 a week among the scout picks",
-    "position": 5,
+    "position": 6,
     "track": "job",
     "role": "SEO Manager",
     "location": "Sofia (office 4 days/week, 5 during probation)",
@@ -363,7 +360,7 @@
     "company": "Pump.co",
     "status": "queued",
     "label": "Released, waiting its turn \u00b7 SEO-job backlog: 2 a week among the scout picks",
-    "position": 6,
+    "position": 7,
     "track": "job",
     "role": "SEO/AEO Manager",
     "location": "San Francisco, on-site 5 days a week",
@@ -378,7 +375,7 @@
     "company": "Buildots",
     "status": "queued",
     "label": "Released, waiting its turn",
-    "position": 7,
+    "position": 8,
     "track": "prospect",
     "role": null,
     "location": null,
@@ -398,7 +395,7 @@
     "company": "Daylight Security",
     "status": "queued",
     "label": "Released, waiting its turn",
-    "position": 8,
+    "position": 9,
     "track": "prospect",
     "role": null,
     "location": null,
@@ -418,7 +415,7 @@
     "company": "Pliant",
     "status": "queued",
     "label": "Released, waiting its turn",
-    "position": 9,
+    "position": 10,
     "track": "prospect",
     "role": null,
     "location": null,
@@ -771,24 +768,6 @@
   "hold_until": null
  },
  "needs_you": [
-  {
-   "id": "gate-chainguard",
-   "kind": "gate",
-   "slug": "chainguard",
-   "company": "Chainguard",
-   "title": "Chainguard: Gate 1-2 approval",
-   "detail": "Sr. Growth Marketing Manager, AI Discovery \u00b7 United States - Remote",
-   "links": [
-    {
-     "label": "Scope & Prompts",
-     "url": "https://claude.ai/artifact/3JftX8Hzm26Za6JahCswGH"
-    }
-   ],
-   "options": [
-    "Approve",
-    "Request changes"
-   ]
-  },
   {
    "id": "q-gcai-blog",
    "kind": "question",
