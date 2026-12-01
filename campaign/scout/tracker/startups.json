@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T08:14:22+00:00",
+ "updated_at": "2026-12-01T08:33:28+00:00",
  "hold_until": "2026-12-07T05:00:00Z",
  "rows": [
   {
@@ -166,7 +166,7 @@
    "group": "email_ready",
    "stage": "Audit done, email 1 drafted in Gmail",
    "queue_position": null,
-   "next": "Email 1 drafted to gefen@etico.cr (address unknown): recipient Andy Muns, Director of AEO; Hunter: andy@ and andy.muns@telnyx.com both undeliverable. Need the right address or another recipient.",
+   "next": "Email 1 drafted to gefen@etico.cr (address unknown): recipient Andy Muns, Director of AEO; Hunter: andy@, andy.muns@ and andym@telnyx.com all undeliverable (andym checked 2026-12-01). Need the right address or another recipient.",
    "owner": "you",
    "links": {
     "report": "https://claude.ai/artifact/RpZq6K5EJDt4kZwukKCsD5",

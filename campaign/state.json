@@ -1983,13 +1983,18 @@
       "released_at": "2026-11-30T20:31:51+00:00",
       "gmail_draft_id": "r-607364550962540664",
       "draft_id": "r-607364550962540664",
-      "draft_note": "Email 1 drafted to gefen@etico.cr (address unknown): recipient Andy Muns, Director of AEO; Hunter: andy@ and andy.muns@telnyx.com both undeliverable. Need the right address or another recipient.",
+      "draft_note": "Email 1 drafted to gefen@etico.cr (address unknown): recipient Andy Muns, Director of AEO; Hunter: andy@, andy.muns@ and andym@telnyx.com all undeliverable (andym checked 2026-12-01). Need the right address or another recipient.",
       "email_verified": {
         "address": null,
         "by": "Hunter email-verifier",
         "result": "andy@ and andy.muns@ undeliverable",
         "at": "2026-12-01"
-      }
+      },
+      "address_checked": [
+        "andy@telnyx.com",
+        "andy.muns@telnyx.com",
+        "andym@telnyx.com"
+      ]
     },
     {
       "slug": "onomondo",
