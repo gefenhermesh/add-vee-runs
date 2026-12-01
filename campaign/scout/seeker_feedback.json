@@ -278,6 +278,53 @@
         "note": "Content strategy with pipeline focus, not writing; check the listing. Found only by the LATAM test search.",
         "marked": "2026-11-30",
         "why": "scam or something, post doesn't open"
+      },
+      {
+        "role": "Head of Organic Growth",
+        "company": "Function Health",
+        "terms": "VC-backed startup, Head of Organic Growth; B2C so not an add-vee prospect, startup tab",
+        "note": null,
+        "marked": "2026-12-01",
+        "why": "too much growth and high end company"
+      },
+      {
+        "role": "Organic Growth Hacker",
+        "company": "Mirage",
+        "terms": "From a startup job board; location terms not read: open the post.",
+        "note": null,
+        "marked": "2026-12-01",
+        "why": "not seo realy"
+      },
+      {
+        "role": "Associate GEO and SEO Specialist",
+        "company": "MaintainX",
+        "terms": "\"MaintainX is hiring a remote Associate GEO and SEO Specialist\" (no location in the post)",
+        "note": "Associate level; location not stated (check the listing). Also under startups. Found only by N2.",
+        "marked": "2026-12-01"
+      },
+      {
+        "role": "Digital Marketing Manager",
+        "company": "Turvo",
+        "terms": "Turvo: VC-backed B2B logistics SaaS startup (US rule: startup, worth trying)",
+        "note": null,
+        "marked": "2026-12-01",
+        "why": "not enough seo"
+      },
+      {
+        "role": "Senior SEO Specialist",
+        "company": "TrueGroup",
+        "terms": "Remote, English; iGaming (online casinos) SEO, Ukraine company",
+        "note": null,
+        "marked": "2026-12-01",
+        "why": "no casino, hate it"
+      },
+      {
+        "role": "Associate Product Manager - SEO Systems",
+        "company": "Lasso MD",
+        "terms": "Startup building an AI SEO agent; entry-level APM title, but SEO expertise is the job",
+        "note": null,
+        "marked": "2026-12-01",
+        "why": "just not for me, not reason"
       }
     ],
     "not_remote": [
@@ -725,6 +772,20 @@
         "terms": "Fully remote from Costa Rica, full-time, $2,500–3,000/month, Mon–Fri 8:45–5:45 ET, English C1+",
         "note": "Stretch role: first marketing hire owning the whole function; SEO/AEO is one of six pillars (CRM/email automation is the top priority).",
         "marked": "2026-11-30"
+      },
+      {
+        "role": "Growth Marketing Manager",
+        "company": "CVMarket.lv",
+        "terms": "Notefinder (Real Music Inc.): Riga office, hybrid or fully remote, English",
+        "note": null,
+        "marked": "2026-12-01"
+      },
+      {
+        "role": "Senior SEO Strategist",
+        "company": "Freelance Latin America",
+        "terms": "Fully remote for a US agency team, hiring in LATAM; senior SEO/GEO strategist, English + Spanish, Eastern Time hours (overturned script skip: \"U.S.-based team\" is not a work-auth limit)",
+        "note": null,
+        "marked": "2026-12-01"
       }
     ]
   }
