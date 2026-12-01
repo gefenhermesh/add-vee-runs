@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T14:33:38+00:00",
+ "updated_at": "2026-12-01T15:00:00+00:00",
  "hold_until": "2026-12-07T05:00:00Z",
  "rows": [
   {
@@ -340,6 +340,23 @@
    "reason": "Belgian developer-security unicorn ($60M Series B at $1B, Jan 2026) hiring a Content Engineer whose JD is SEO work: programmatic SEO, AI content workflows, Google + AI search, technical SEO, internal linking, refreshing underperforming pages. Contested category (Snyk runs a 'Snyk"
   },
   {
+   "slug": "aiven",
+   "company": "Aiven",
+   "domain": "aiven.io",
+   "role": "Technical AEO Manager",
+   "job_url": "https://careers.aiven.io/openings/4838352101",
+   "location": "Ireland (careers board tag 'GTM Ireland Regular'; Aiven Ireland Ltd office in Cork, National Software Centre, Mahon). JD benefit: 'Balance work and life with our hybrid work policy'. No remote wording in the current JD.",
+   "posted": "2026-11-30",
+   "group": "release",
+   "stage": "Found and checked, audit not started",
+   "queue_position": null,
+   "next": "Reply \"release aiven\" to start its audit",
+   "owner": "you",
+   "links": {},
+   "apply_note": "Apply after email 1 goes out",
+   "reason": "Late-stage Helsinki data-infrastructure unicorn (~400+ people, $100M+ ARR, Series D 2022) is hiring a Technical AEO Manager to own its visibility in AI answers and technical SEO, in a contest where Instaclustr's 'best managed Kafka/PostgreSQL' listicles and Confluent own category"
+  },
+  {
    "slug": "enspired",
    "company": "enspired",
    "domain": "enspired-trading.com",
@@ -447,7 +464,7 @@
   "babylist": "not proposed: consumer (jobs route is B2B tech only, sponsor 2026-11-24). baby registry, Head of SEO & AEO",
   "selffinancialinc": "not proposed: consumer (jobs route is B2B tech only, sponsor 2026-11-24). consumer credit, Director Organic Growth",
   "functionhealth": "not proposed: consumer (jobs route is B2B tech only, sponsor 2026-11-24). consumer health testing, Head of Organic Growth",
-  "facet": "not proposed: consumer (jobs route is B2B tech only, sponsor 2026-11-24). wealth, web/conversion director",
+  "facet": "VC-backed consumer financial-planning service; consumer, and a CRO role, not proposed",
   "gcai": "In the add-vee pipeline",
   "pumpco": "In the add-vee pipeline",
   "profound": "startup, lower fit: GEO/AI-visibility vendor (competes with add-vee's offer), AEO/SEO Lead NYC; open 2026-11-24",
@@ -456,7 +473,7 @@
   "collectingcars": "not proposed: consumer (jobs route is B2B tech only, sponsor 2026-11-24). car auctions, SEO Lead London",
   "amenitiz": "In the add-vee pipeline",
   "hellowatt": "French energy startup, consumer (households): B2C, French-language role, not proposed",
-  "muzz": "not proposed: consumer (jobs route is B2B tech only, sponsor 2026-11-24). dating app, SEO Manager",
+  "muzz": "VC-backed Muslim dating app (consumer), London; not proposed on the B2B-only route",
   "dalma": "not proposed: consumer (jobs route is B2B tech only, sponsor 2026-11-24). pet insurance, SEO/GEO Manager Berlin",
   "enpal": "not proposed: consumer (jobs route is B2B tech only, sponsor 2026-11-24). solar (large), technical SEO lead",
   "cognism": "In the add-vee pipeline",
@@ -521,6 +538,11 @@
   "malt": "VC-backed freelance marketplace; apprentice role: junior, not proposed",
   "helin": "Dutch industrial data platform (60+ staff); Senior Digital Marketing Specialist is general demand gen, not SEO",
   "smartness": "VC-backed Italian hospitality SaaS; Growth Marketing Manager is paid acquisition, not SEO",
+  "rula": "VC-backed remote-first mental-health care company; consumer (patients), so not proposed on the B2B-only route",
+  "lassomd": "B2B AI marketing for dental practices (building an AI SEO agent); role is entry-level APM, so not proposed",
+  "aiven": "In the add-vee pipeline",
+  "enmacc": "VC-backed Munich B2B energy-trading platform (~100 people); growth role where GEO is one of four pillars next to paid/ABM/community, not mostly SEO, so not proposed",
+  "flosleepsolutions": "D2C sleep brand, India: consumer and out of region",
   "gc": "In the add-vee pipeline",
   "kraken": "In the add-vee pipeline",
   "payward": "In the add-vee pipeline",
