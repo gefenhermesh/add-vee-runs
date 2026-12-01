@@ -1,6 +1,6 @@
 {
-  "stage": "report",
-  "ts": "2026-12-01T10:05:12Z",
-  "note": "Loop B approved; report narrative and conversation scorecard under review.",
+  "stage": "loop_c",
+  "ts": "2026-12-01T10:35:39Z",
+  "note": "Report + scorecard published; Loop C Focused (Managed Postgres, Vector/RAG): content-mapper running.",
   "branch": "campaign/supabase"
 }
