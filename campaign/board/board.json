@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T12:33:43+00:00",
+ "updated_at": "2026-12-01T14:01:09+00:00",
  "rows": [
   {
    "company": "Gambit Security",
@@ -121,14 +121,21 @@
     "action_plan": "https://claude.ai/artifact/HZ6kiRyE1q5De4NsYRi8eU"
    },
    "job_url": null
-  }
- ],
- "email1_waiting": [
+  },
   {
    "company": "Help Scout",
    "slug": "help-scout",
-   "draft_id": "r6512290521638598276",
-   "note": "Addressed to andrea@helpscout.com (Hunter: deliverable, 91). Scheduled Tue 1 Dec 09:00 ET once you confirm the address",
+   "contact": "Andrea Kayal",
+   "role": "Chief Revenue Officer",
+   "email": "andrea@helpscout.com",
+   "sent_at": "2026-12-01",
+   "followups_sent": 0,
+   "max_followups": 2,
+   "last_touch": "2026-12-01",
+   "next_due": "2026-12-07",
+   "state": "scheduled",
+   "action": "Next step due 2026-12-07",
+   "draft_id": null,
    "links": {
     "report": "https://claude.ai/artifact/BkVB78WpF3mLWd5kgv1ZZS",
     "action_plan": "https://claude.ai/artifact/8bBCoMDTc7D4Gr4YZYYRjQ",
@@ -136,7 +143,9 @@
     "story": "https://claude.ai/artifact/JRZVhXrhDG658eeN9eDhJL"
    },
    "job_url": "https://jobs.ashbyhq.com/helpscout/124fc642-1462-413e-9999-526ccf717752"
-  },
+  }
+ ],
+ "email1_waiting": [
   {
    "company": "GC AI",
    "slug": "gc-ai",

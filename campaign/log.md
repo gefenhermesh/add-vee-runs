@@ -160,6 +160,7 @@ The manager appends one line per tick. Cohort learning notes go under "## Cohort
 - 2026-11-30T14:33:44+00:00 followup: strategist started for gambit-security/1 (session_01FkmvpMvwvwsXY6bYL4Fj3f)
 - 2026-11-30T15:31:12+00:00 followup: vega-security/1 step 1 (V) sent
 - 2026-11-30T15:38:28+00:00 followup: gambit-security/1 decision send V (Tom Chen DORA post trigger + scorecard (SC-T03 6 of 10) + V)
+- 2026-12-01T14:01:02+00:00 followup: help-scout/1 email1 sent to Chief Revenue Officer
 
 ## Cohorts
 
@@ -329,3 +330,4 @@ Queue: 400 longlist + 36 hand leads added or merged.
 - 2026-12-01T08:33:28Z board decisions applied: q-gcai-blog, verify-cognism/reducto/synthesia (done earlier this hour), verify-telnyx (andym@ undeliverable too).
 - 2026-12-01T08:34:41Z chainguard done: live check + pitch check clean; liz.egan@chainguard.dev Hunter 100; draft r5458329722104495381; sends Wed 2 Dec 09:15 ET (4th cold that day, capacity 4). supabase gate file pushed (2e225b93), session told to merge master (#48/#49), Focused depth.
 - 2026-12-01T12:33:43Z supabase done: live + pitch checks clean; Hunter craig.cannon@supabase.io undeliverable, craig@supabase.io deliverable 89 (identity unsure); draft r-1313762052434260552 to gefen@etico.cr; question on the board. Session left system fixes on campaign/supabase + a guard-hook ROLE_OUTPUTS change needing the sponsor's yes. Week's audits finished (hold to Mon 7 Dec).
+- 2026-12-01T14:01:08Z SENT help-scout email 1 to andrea@helpscout.com (draft r6512290521638598276, msg 1a231e88f1f43e4a, thread 1a2259107ef72e24); no reply beforehand. followup.py sent + learn.py add.

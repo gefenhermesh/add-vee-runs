@@ -890,8 +890,6 @@
         "done": "2026-11-25T01:32:38+00:00"
       },
       "gmail_draft_id": "r-8042809558676945810",
-      "draft_id": "r6512290521638598276",
-      "draft_note": "Addressed to andrea@helpscout.com (Hunter: deliverable, 91)",
       "email1_to": "andrea@helpscout.com",
       "email_verified": {
         "address": "andrea@helpscout.com",
@@ -900,7 +898,25 @@
         "score": 91,
         "accept_all": false,
         "at": "2026-11-26"
-      }
+      },
+      "threads": [
+        {
+          "id": "help-scout/1",
+          "kind": "email1",
+          "contact": "Andrea Kayal",
+          "email": "andrea@helpscout.com",
+          "role": "Chief Revenue Officer",
+          "gmail_thread_id": "1a2259107ef72e24",
+          "last_message_id": "1a231e88f1f43e4a",
+          "sent_at": "2026-12-01T14:01:00+00:00",
+          "weekend": [
+            5,
+            6
+          ],
+          "steps": [],
+          "status": "active"
+        }
+      ]
     },
     {
       "slug": "gc-ai",
@@ -2496,15 +2512,6 @@
     }
   ],
   "send_queue": [
-    {
-      "slug": "help-scout",
-      "kind": "email1",
-      "send_at": "2026-12-01T14:00:00Z",
-      "local": "Tue 1 Dec 09:00 ET",
-      "trigger_id": "trig_016WWgfQdDiGsQE2SThpgBnb",
-      "condition": "met: address verified by Hunter 2026-11-26",
-      "to": "andrea@helpscout.com"
-    },
     {
       "slug": "gambit-security",
       "kind": "followup",
