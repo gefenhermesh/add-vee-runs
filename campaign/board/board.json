@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T08:08:06+00:00",
+ "updated_at": "2026-12-01T08:14:22+00:00",
  "rows": [
   {
    "company": "Gambit Security",
@@ -153,8 +153,8 @@
   {
    "company": "Reducto",
    "slug": "reducto",
-   "draft_id": "r2575686556341411631",
-   "note": "Adit Abraham, CEO: address is a guess. Address not verified yet",
+   "draft_id": "r4001545942437964485",
+   "note": "Redrafted 2026-12-01 to v5 (3d system sentence + buying-role bullet), to adit@reducto.ai (Hunter verified 2026-12-01, 100). Sends Thu 3 Dec 09:00 PT.. Scheduled Thu 3 Dec 09:00 PT once you confirm the address",
    "links": {
     "report": "https://claude.ai/artifact/VakJr1a1xRjZSgV4TLQL1A",
     "action_plan": "https://claude.ai/artifact/F9SdvN8vkTWoWyu93uaBWE",
@@ -178,8 +178,8 @@
   {
    "company": "Synthesia",
    "slug": "synthesia",
-   "draft_id": "r-1691768796872711330",
-   "note": "Borys Khodan, VP of Marketing: address is a guess. Address not verified yet",
+   "draft_id": "r-1076424249237753404",
+   "note": "Redrafted 2026-12-01 to v5 (3d system sentence + buying-role bullet), to borys.khodan@synthesia.io (Hunter verified 2026-12-01, 100). Sends Thu 3 Dec 09:00 London.. Scheduled Thu 3 Dec 09:00 London once you confirm the address",
    "links": {
     "report": "https://claude.ai/artifact/VU2dYY6RJ7RnkDe662L86k",
     "action_plan": "https://claude.ai/artifact/UpZT17gtCwepQbyTfFvv6Q",
@@ -191,8 +191,8 @@
   {
    "company": "Cognism",
    "slug": "cognism",
-   "draft_id": "r-3940540869938810795",
-   "note": "James Bradbury, VP Performance Marketing: address is a guess. Address not verified yet",
+   "draft_id": "r-920618201520837669",
+   "note": "Redrafted 2026-12-01 to v5 (3d system sentence + buying-role bullet), to james.bradbury@cognism.com (Hunter verified 2026-12-01, 100). Sends Thu 3 Dec 09:30 London.. Scheduled Thu 3 Dec 09:30 London once you confirm the address",
    "links": {
     "report": "https://claude.ai/artifact/PHSHx1vpnkd7FybxBCyg5D",
     "action_plan": "https://claude.ai/artifact/LPaBFnfV4kgnuMRw1QcFnV",
@@ -771,45 +771,6 @@
   "hold_until": "2026-12-07T05:00:00Z"
  },
  "needs_you": [
-  {
-   "id": "verify-reducto",
-   "kind": "verify",
-   "slug": "reducto",
-   "company": "Reducto",
-   "title": "Reducto: address not verified",
-   "detail": "Adit Abraham, CEO: address is a guess. Address not verified yet",
-   "links": [],
-   "options": [
-    "Check with Hunter",
-    "Hold"
-   ]
-  },
-  {
-   "id": "verify-synthesia",
-   "kind": "verify",
-   "slug": "synthesia",
-   "company": "Synthesia",
-   "title": "Synthesia: address not verified",
-   "detail": "Borys Khodan, VP of Marketing: address is a guess. Address not verified yet",
-   "links": [],
-   "options": [
-    "Check with Hunter",
-    "Hold"
-   ]
-  },
-  {
-   "id": "verify-cognism",
-   "kind": "verify",
-   "slug": "cognism",
-   "company": "Cognism",
-   "title": "Cognism: address not verified",
-   "detail": "James Bradbury, VP Performance Marketing: address is a guess. Address not verified yet",
-   "links": [],
-   "options": [
-    "Check with Hunter",
-    "Hold"
-   ]
-  },
   {
    "id": "verify-telnyx",
    "kind": "verify",

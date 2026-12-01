@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T08:08:07+00:00",
+ "updated_at": "2026-12-01T08:14:22+00:00",
  "hold_until": "2026-12-07T05:00:00Z",
  "rows": [
   {
@@ -13,7 +13,7 @@
    "group": "email_ready",
    "stage": "Audit done, email 1 drafted in Gmail",
    "queue_position": null,
-   "next": "James Bradbury, VP Performance Marketing: address is a guess. Address not verified yet",
+   "next": "Redrafted 2026-12-01 to v5 (3d system sentence + buying-role bullet), to james.bradbury@cognism.com (Hunter verified 2026-12-01, 100). Sends Thu 3 Dec 09:30 London.",
    "owner": "you",
    "links": {
     "report": "https://claude.ai/artifact/PHSHx1vpnkd7FybxBCyg5D",
@@ -122,7 +122,7 @@
    "group": "email_ready",
    "stage": "Audit done, email 1 drafted in Gmail",
    "queue_position": null,
-   "next": "Adit Abraham, CEO: address is a guess. Address not verified yet",
+   "next": "Redrafted 2026-12-01 to v5 (3d system sentence + buying-role bullet), to adit@reducto.ai (Hunter verified 2026-12-01, 100). Sends Thu 3 Dec 09:00 PT.",
    "owner": "you",
    "links": {
     "report": "https://claude.ai/artifact/VakJr1a1xRjZSgV4TLQL1A",
@@ -144,7 +144,7 @@
    "group": "email_ready",
    "stage": "Audit done, email 1 drafted in Gmail",
    "queue_position": null,
-   "next": "Borys Khodan, VP of Marketing: address is a guess. Address not verified yet",
+   "next": "Redrafted 2026-12-01 to v5 (3d system sentence + buying-role bullet), to borys.khodan@synthesia.io (Hunter verified 2026-12-01, 100). Sends Thu 3 Dec 09:00 London.",
    "owner": "you",
    "links": {
     "report": "https://claude.ai/artifact/VU2dYY6RJ7RnkDe662L86k",
