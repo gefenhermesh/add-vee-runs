@@ -1,0 +1,129 @@
+{
+  "company": "Telnyx",
+  "slug": "telnyx",
+  "track": "seo_job",
+  "job": {
+    "title": "Off-Page AEO/SEO Manager (Remote)",
+    "url": "https://job-boards.greenhouse.io/telnyx54/jobs/8183128003",
+    "posted": "2026-11-03",
+    "reports_to": "Senior Director of AEO"
+  },
+  "situation": "established",
+  "need": "Find the openings",
+  "finding_pattern": "losing_to_named_competitors",
+  "angle": "ChatGPT already backs Telnyx as a carrier, but in the categories Telnyx now leads with (voice-AI platforms, IoT, inference) the answer is set by third-party lists and benchmarks: exactly the off-page work the role owns.",
+  "lead_claims": [
+    {
+      "claim_id": "C-012",
+      "verdict": "CONFIRMED",
+      "value": 77.3,
+      "unit": "%",
+      "claim": "Prompt Coverage in SIP Trunking & Programmable Voice is 77.3% (68 of 88 blind category-aware turns name Telnyx)."
+    },
+    {
+      "claim_id": "C-011",
+      "verdict": "CONFIRMED",
+      "value": 44.2,
+      "unit": "%",
+      "claim": "Prompt Coverage in Voice AI Agent Platforms & Voice AI Telephony is 44.2% (46 of 104 blind category-aware turns name Telnyx)."
+    },
+    {
+      "claim_id": "C-158",
+      "verdict": "CONFIRMED",
+      "value": null,
+      "unit": null,
+      "claim": "Voice AI diagnosis: main cause Relevance. Comprehension is ruled out (8 of 8 validation answers accurate) and Telnyx ranks second by share of voice when listed, but for 'which voice-agent platform' questions ChatGPT cite"
+    },
+    {
+      "claim_id": "SC-P05",
+      "verdict": "CONFIRMED",
+      "value": {
+        "average": 1.4,
+        "recommended": 6,
+        "mentioned": 9,
+        "cautioned": 3,
+        "faded": 0,
+        "lost": 27,
+        "open": 1
+      },
+      "unit": "score",
+      "claim": "Persona \"Head of hardware / IoT product lead\": average score 1.4 of 5 over 46 conversations (6 recommended, 9 mentioned, 3 cautioned against, 27 lost to a rival, 1 nobody named)."
+    },
+    {
+      "claim_id": "SC-P01",
+      "verdict": "CONFIRMED",
+      "value": {
+        "average": 3.58,
+        "recommended": 29,
+        "mentioned": 18,
+        "cautioned": 7,
+        "faded": 3,
+        "lost": 3,
+        "open": 0
+      },
+      "unit": "score",
+      "claim": "Persona \"Founder / CTO\": average score 3.58 of 5 over 60 conversations (29 recommended, 18 mentioned, 7 cautioned against, 3 faded to a rival, 3 lost to a rival)."
+    },
+    {
+      "claim_id": "C-162",
+      "verdict": "CONFIRMED",
+      "value": null,
+      "unit": null,
+      "claim": "Inference diagnosis: main cause External context. Telnyx appears only when a question adds in-region processing, long-context tail latency, a telecom angle or (once, in a follow-up) time to first token, never on the gene"
+    },
+    {
+      "claim_id": "C-137",
+      "verdict": "CONFIRMED",
+      "value": 26,
+      "unit": "turns",
+      "claim": "An independent benchmark already works for Telnyx: openbenchmarks.com (and its GitHub data) is cited on 26 turns across 12 prompts in voice AI and inference, 22 of which name Telnyx; its voice-agent latency page (read 30"
+    },
+    {
+      "claim_id": "C-170",
+      "verdict": "CONFIRMED",
+      "value": null,
+      "unit": null,
+      "claim": "IoT: secure accurate, evidence-led inclusion in the independent IoT SIM comparisons ChatGPT cites (keep Telnyx's entries current in m2m.global's 14-provider comparison and seek inclusion in the IoT-connectivity guides th"
+    },
+    {
+      "claim_id": "C-172",
+      "verdict": "CONFIRMED",
+      "value": null,
+      "unit": null,
+      "claim": "Inference: get Telnyx into the independent inference comparisons and benchmarks ChatGPT reads for open-model API questions (Artificial Analysis-style performance tables, LLM-latency trackers, editorial roundups such as D"
+    },
+    {
+      "claim_id": "C-173",
+      "verdict": "CONFIRMED",
+      "value": null,
+      "unit": null,
+      "claim": "Keep the independent latency evidence current: give Openbenchmarks (and similar real-call benchmark projects) access for re-tests on new releases, and lead Telnyx's latency messaging with the independent median rather th"
+    },
+    {
+      "claim_id": "C-166",
+      "verdict": "CONFIRMED",
+      "value": null,
+      "unit": null,
+      "claim": "Publish voice-agent platform content that answers platform questions on their own terms: a Telnyx vs Vapi / Retell / ElevenLabs comparison set covering model and voice flexibility (BYO LLM and ElevenLabs keys), testing t"
+    }
+  ],
+  "opener": {
+    "text": "I saw you're hiring an Off-Page AEO/SEO Manager, and I wanted to show you how I'd start.",
+    "source_url": "https://job-boards.greenhouse.io/telnyx54/jobs/8183128003"
+  },
+  "contacts": "outreach/contacts.json (Andy Muns, Director of AEO; andy@telnyx.com is an unverified pattern guess)",
+  "image": {
+    "file": "outreach/diagnosis.jpg",
+    "what": "Action Plan #diagnosisTiles at a 600 px viewport, 2x, light",
+    "why": "The conversation bullet is about one buying role, but the scorecard's persona labels are long and would not read at 600 px, so the Diagnosis tiles are used; they name the same problems as the bullets."
+  },
+  "moment_read": "not available in this session (the campaign repo's scout.json is not attached); trigger is the 2026-11-03 job post",
+  "artifacts": {
+    "action_plan": "https://claude.ai/artifact/8UmgBfdbVNH6KjySWqVJFq",
+    "report": "https://claude.ai/artifact/RpZq6K5EJDt4kZwukKCsD5",
+    "scorecard": "https://claude.ai/artifact/PJLxjWcXq3RedtskaW1ykh",
+    "story": "https://claude.ai/artifact/Wt8nGBaMoWHL3FDtAN8J7U",
+    "scope": "https://claude.ai/artifact/M6u6Cvn3H2H9F2sxyJbi18"
+  },
+  "rationale": "Telnyx is hiring someone to own off-page AEO, and the audit's sharpest finding is off-page. ChatGPT already treats Telnyx as a leading carrier (77% unprompted presence in SIP). But in voice-AI platforms, IoT and inference, the categories its homepage leads with, ChatGPT takes its shortlists from independent comparisons, roundups and benchmarks that leave Telnyx out or cast it as the carrier under Vapi and Retell. So the email leads with the openings: where Telnyx is already named next to where it isn't, told through the IoT product lead's conversations against the founder's. The plan is the role's own job: get into the comparisons that set those shortlists, pitch the independent latency benchmark that already carries Telnyx, and back it with platform pages from the content plan. One caveat for the sponsor: the post says the role reports to the Senior Director of AEO, and the public record names Andy Muns as Director of AEO; confirm the recipient and verify the address with Hunter before sending."
+}

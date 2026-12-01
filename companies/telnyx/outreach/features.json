@@ -1,0 +1,17 @@
+{
+  "industry": "communications infrastructure (CPaaS, carrier, voice AI, IoT, inference)",
+  "stage": "established, private, profitable per its job posts",
+  "situation": "established",
+  "size_band": "201-500",
+  "geo": "US (Austin HQ), global",
+  "marketing_gating": "self-serve signup with a sales-led volume tier",
+  "trigger": "seo_job_post",
+  "finding_pattern": "losing_to_named_competitors",
+  "need": "Find the openings",
+  "recipient_role": "Director of AEO (hiring manager's team lead)",
+  "ask_track": "job_application",
+  "opener_type": "job_post",
+  "email_variant": "v5_conversation_core",
+  "subject_style": "role_named_plus_how_chatgpt_sees",
+  "contact_verified": false
+}

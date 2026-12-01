@@ -3,6 +3,10 @@
 The manager appends one line per tick. Cohort learning notes go under "## Cohorts".
 
 ## Ticks
+- 2026-12-01T02:34:09+00:00 mark telnyx done
+- 2026-12-01T02:34:09+00:00 draft telnyx
+- 2026-12-01T02:34:09+00:00 notify telnyx done
+- 2026-12-01T02:34:09+00:00 start chainguard
 - 2026-11-30T20:32:59+00:00 mark telnyx running
 - 2026-11-30T20:31:51+00:00 mark yipitdata done
 - 2026-11-30T20:31:51+00:00 draft yipitdata
@@ -299,3 +303,4 @@ Queue: 400 longlist + 36 hand leads added or merged.
 - 2026-11-30T20:31:51Z yipitdata done (Report 1nodiGJHRxFBVJKyeMVZjm, Scorecard EoUYC2mAHXdG2oTumyw9Pu, Action Plan MnnhedrpgTNweszwnMyKk4). Live + pitch check clean (scorecard persona bullet SC-P08/P01). Hunter bmartins@ deliverable. Draft r-4893037651457426245 (manager reworded 'head-to-heads' to plain words, numbers unchanged), sends Thu 3 Dec 09:00 ET. Telnyx released (approval file, session told to merge master). Branch campaign/yipitdata carries system fixes for the sponsor to merge (see its story).
 - 2026-11-30T21:44:33Z sponsor: merge 48 (done). Applied to AI-First Growth Marketer (Entrepreneur Cooperative, remote Costa Rica) - tracker row added as applied. Scout learns stretch roles: seeker passes growth titles with an SEO/AEO pillar when open to LATAM (STRETCH_MIN 1, tagged stretch); tracker.learn keeps applied rows as sponsor_marks.applied; SCOUT.md 6a.
 - 2026-11-30T23:33:01Z telnyx stopped on the 5-hour limit in Loop B (reset 23:30); resumed by manager.
+- 2026-12-01T02:34:09Z telnyx done (Action Plan 8UmgBfdbVNH6KjySWqVJFq, Report RpZq6K5EJDt4kZwukKCsD5, Scorecard PJLxjWcXq3RedtskaW1ykh). Live + pitch check clean. Hunter: andy@, andy.muns@ telnyx.com undeliverable (1 credit). Draft r-607364550962540664 to gefen@etico.cr pending address. 3 guardrail fixes on campaign/telnyx await sponsor yes (tripwire lock ignore, guard followup_readings, run_ledger end --mode). Chainguard started session_01FkmvpQeGf7n7gd8UtJhdt3.

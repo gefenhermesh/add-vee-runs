@@ -1,0 +1,397 @@
+[
+  {
+    "id": "telnyx",
+    "name": "Telnyx",
+    "country_code": "US,IE,NL,AU",
+    "locations": [
+      "600 Congress Ave, 14th Floor, Austin, Texas 78701, US",
+      "Waterways House, Grand Canal Quay, 6th Floor, Dublin, Dublin D02 PD39, IE",
+      "1600 Wynkoop St, 5A-B, Denver, Colorado 80202, US",
+      "Keizersgracht 221, 1016 DV Amsterdam, Amsterdam, NL",
+      "44 Martin PL, Suite 1107S, Sydney, NSW 2000, AU"
+    ],
+    "followers": 34951,
+    "employees_in_linkedin": 425,
+    "about": "Infrastructure for real-time AI. Edge compute, voice AI agents, and global communications, all on one platform. We combine global telephony, dedicated AI infrastructure, and full customizability under one roof so you can design and deploy AI-powered agents that feel like part of your team. From low-latency voice streaming to scalable, multi-language support, Telnyx gives you everything you need to build real-time, intelligent voice experiences. Whether you’re enhancing customer support, automating outbound calls, or embedding voice AI into your product, Telnyx makes it easy to launch and scale with confidence. And you never have to worry about piecing together multiple providers or sacrificing performance. Build agile. Launch faster. Scale globally. All on one platform built for real-time engagement.",
+    "specialties": "CPaaS, Cloud Connectivity, Inference, Real-time Communications, IoT, Voice API, Conversational AI, eSIM, Programmable Voice, Voice AI, Storage, Telephony Services, SMS API, 10DLC, VoIP, Global Numbers, AI Agents, and Edge Compute",
+    "company_size": "201-500 employees",
+    "organization_type": "Privately Held",
+    "industries": "Software Development",
+    "website": "https://www.telnyx.com/",
+    "founded": 2009,
+    "company_id": "3349412",
+    "employees": [
+      {
+        "img": "https://media.licdn.com/dms/image/v2/D5603AQGcdYN3g7xbfg/profile-displayphoto-shrink_100_100/profile-displayphoto-shrink_100_100/0/1715642374871?e=2147483647&v=beta&t=grKwZ205DkYowIhZRKgWY5IgqELvb_J8ZpARGkDVQ-Q",
+        "link": "https://www.linkedin.com/in/austinspread?trk=org-employees",
+        "title": "Austin Spread"
+      },
+      {
+        "img": "https://media.licdn.com/dms/image/v2/C5603AQFZjmvusUf39g/profile-displayphoto-shrink_100_100/profile-displayphoto-shrink_100_100/0/1548179287730?e=2147483647&v=beta&t=z88OcZ1SOGSzUrnwbrnAMLqER6t_r4mwOB5aZBFCWb0",
+        "title": "LinkedIn Member"
+      },
+      {
+        "img": "https://media.licdn.com/dms/image/v2/C5103AQGB195ucyJQhA/profile-displayphoto-shrink_100_100/profile-displayphoto-shrink_100_100/0/1516267155099?e=2147483647&v=beta&t=3v79HrTw3aMbAjtfuWu6SZIk1IS9j8mGUsVKEob0KwQ",
+        "title": "LinkedIn Member"
+      },
+      {
+        "img": "https://media.licdn.com/dms/image/v2/C5603AQHNsGVpAXGlOw/profile-displayphoto-shrink_100_100/profile-displayphoto-shrink_100_100/0/1632181409462?e=2147483647&v=beta&t=i89VDO3k8vvxphdshcNsgdEjjVdc7PE_IyIjyXJ4vA4",
+        "title": "LinkedIn Member"
+      },
+      {
+        "img": "https://media.licdn.com/dms/image/v2/D5603AQGpEbX-o8f1YQ/profile-displayphoto-shrink_100_100/profile-displayphoto-shrink_100_100/0/1718248931029?e=2147483647&v=beta&t=MD7qJanFqjZswrIyPh1XAdznrb8UR76GQyEbWaDFppE",
+        "title": "LinkedIn Member"
+      },
+      {
+        "img": "https://media.licdn.com/dms/image/v2/D5603AQHZo-NaGi4K7w/profile-displayphoto-scale_100_100/B56Z0qUDMtHwAc-/0/1774531395572?e=2147483647&v=beta&t=7QXidJ4Lu6ZmiGMc_oEHC3gjVuG3l8pNt_PdHDcOC3g",
+        "title": "LinkedIn Member"
+      }
+    ],
+    "headquarters": "Austin, Texas",
+    "image": "https://media.licdn.com/dms/image/v2/D4E3DAQFO-A_GuWqAWg/image-scale_191_1128/B4EZipJrwAGYAc-/0/1755184545135/telnyx_cover?e=2147483647&v=beta&t=AJXj2FSfkhecpcAulq4NWfQMpEntc7SuUJ4LYE8-n6s",
+    "logo": "https://media.licdn.com/dms/image/v2/D560BAQEA6ADmnJr6QQ/company-logo_200_200/B56ZiLKqXOG4AI-/0/1754681485056/telnyx_logo?e=2147483647&v=beta&t=NRNLLczxrNXT6jxtKv6vPLOzC8-FqqN2Rl-yvHTenc8",
+    "similar": [
+      {
+        "Links": "https://www.linkedin.com/company/twilio-inc-?trk=similar-pages",
+        "subtitle": "Software Development",
+        "title": "Twilio",
+        "location": "San Francisco, California"
+      },
+      {
+        "Links": "https://www.linkedin.com/company/plivo-inc?trk=similar-pages",
+        "subtitle": "Technology, Information and Internet",
+        "title": "Plivo",
+        "location": "Austin, Texas"
+      },
+      {
+        "Links": "https://www.linkedin.com/company/bandwidth-inc?trk=similar-pages",
+        "subtitle": "Software Development",
+        "title": "Bandwidth Inc.",
+        "location": "Raleigh, North Carolina"
+      },
+      {
+        "Links": "https://www.linkedin.com/company/salesforce?trk=similar-pages",
+        "subtitle": "Software Development",
+        "title": "Salesforce",
+        "location": "San Francisco, California"
+      },
+      {
+        "Links": "https://uk.linkedin.com/company/elevenlabs?trk=similar-pages",
+        "subtitle": "Research Services",
+        "title": "ElevenLabs"
+      },
+      {
+        "Links": "https://www.linkedin.com/company/vonage?trk=similar-pages",
+        "subtitle": "IT Services and IT Consulting",
+        "title": "Vonage",
+        "location": "Holmdel, New Jersey"
+      },
+      {
+        "Links": "https://se.linkedin.com/company/sinch?trk=similar-pages",
+        "subtitle": "Software Development",
+        "title": "Sinch",
+        "location": "Stockholm, Stockholm County"
+      },
+      {
+        "Links": "https://uk.linkedin.com/company/infobip?trk=similar-pages",
+        "subtitle": "IT Services and IT Consulting",
+        "title": "Infobip",
+        "location": "London, England"
+      },
+      {
+        "Links": "https://www.linkedin.com/company/vapi-ai?trk=similar-pages",
+        "subtitle": "Software Development",
+        "title": "Vapi",
+        "location": "San Francisco, California"
+      },
+      {
+        "Links": "https://www.linkedin.com/company/stripe?trk=similar-pages",
+        "subtitle": "Technology, Information and Internet",
+        "title": "Stripe",
+        "location": "South San Francisco, California"
+      }
+    ],
+    "url": "https://www.linkedin.com/company/telnyx",
+    "updates": [
+      {
+        "likes_count": 7,
+        "text": "It takes longer to say “empagliflozin” than for a patient’s voice to cross the Telnyx network and back. On Wednesday we show what that speed means on a real patient call: booked, handed off to the front desk, all on one network. Wed 2 Dec, 10am PT / 1pm ET: https://lnkd.in/dUMV7wYk",
+        "time": "7h",
+        "title": "Telnyx",
+        "videos": [
+          "https://dms.licdn.com/playlist/vid/v2/D4D05AQFOSkE0mzJvmg/mp4-640p-30fp-crf28/B4DaIt577tKEB4-/0/1796066493463?e=2147483647&v=beta&t=XIkymk-FmHnfUodl7pxpdFgX-5E9jt1ZteCEFUGf2Bk",
+          "https://dms.licdn.com/playlist/vid/v2/D4D05AQFOSkE0mzJvmg/mp4-720p-30fp-crf28/B4DaIt577tKEB8-/0/1796066493562?e=2147483647&v=beta&t=T-IRJMJ7IGYIx0KmG4yfZJH_aLTVpZG6s0HSSv_NUB0"
+        ],
+        "post_url": "https://www.linkedin.com/posts/telnyx_it-takes-longer-to-say-empagliflozin-than-activity-7533248905493475330-OwwG",
+        "post_id": "7533248905493475330",
+        "date": "2026-11-30T19:21:40.064Z",
+        "tagged_companies": null,
+        "tagged_people": null,
+        "repost": {
+          "tagged_companies": null,
+          "tagged_users": null,
+          "images": null,
+          "videos": null,
+          "external_links": null,
+          "repost_hangtags": null
+        },
+        "text_html": "It takes longer to say &#x201C;empagliflozin&#x201D; than for a patient&#x2019;s voice to cross the Telnyx network and back.\n\nOn Wednesday we show what that speed means on a real patient call: booked, handed off to the front desk, all on one network.\n\nWed 2 Dec, 10am PT / 1pm ET: <a class=\"link\" href=\"https://lnkd.in/dUMV7wYk?trk=organization_guest_main-feed-card-text\" target=\"_self\" rel=\"nofollow\" data-tracking-control-name=\"organization_guest_main-feed-card-text\" data-tracking-will-navigate>https://lnkd.in/dUMV7wYk</a>"
+      },
+      {
+        "likes_count": 11,
+        "text": "If you’re building voice AI in #Europe, you know what teams check first. It’s rarely how smart the agent is. It’s where the call data goes. Every call goes through four steps: the network, speech to text, the model, and text to speech. On many platforms, these run on rented GPUs, often outside the EU.Telnyx owns every layer. The call runs on our own network. Speech to text, inference and text to speech run on our own GPUs in Paris and Frankfurt. With fail-closed enabled, a call that can’t be processed in Europe stops instead of leaving the region. Your data is never used to train models. Local GPUs also mean a shorter path, so responses stay under 500ms end to end. Building voice AI for customers in Europe? Book a demo: telnyx.com/europe #VoiceAI #DataSovereignty #GDPR #EU #EUAIAct #Europe #UK",
+        "time": "17h",
+        "title": "Telnyx",
+        "images": [
+          "https://media.licdn.com/dms/image/v2/D4D22AQEBmChrq4SeCw/feedshare-shrink_800/B4DaIexqrZHcAg-/0/1795812667903?e=2147483647&v=beta&t=ZFcA8lErjz7U3IT_QI13rKRlH03YYTwBzQYmCe8_FhU"
+        ],
+        "post_url": "https://www.linkedin.com/posts/telnyx_europe-voiceai-datasovereignty-activity-7533092743905112064-b6Dr",
+        "post_id": "7533092743905112064",
+        "date": "2026-11-30T09:01:08.241Z",
+        "tagged_companies": null,
+        "tagged_people": null,
+        "repost": {
+          "tagged_companies": null,
+          "tagged_users": null,
+          "images": null,
+          "videos": null,
+          "external_links": null,
+          "repost_hangtags": null
+        },
+        "text_html": "If you&#x2019;re building voice AI in <a class=\"link\" href=\"https://www.linkedin.com/signup/cold-join?session_redirect=https%3A%2F%2Fwww.linkedin.com%2Ffeed%2Fhashtag%2Feurope&amp;trk=organization_guest_main-feed-card-text\" target=\"_self\" data-tracking-control-name=\"organization_guest_main-feed-card-text\" data-tracking-will-navigate>#Europe</a>, you know what teams check first. \n\nIt&#x2019;s rarely how smart the agent is. It&#x2019;s where the call data goes.\nEvery call goes through four steps: the network, speech to text, the model, and text to speech.\n\nOn many platforms, these run on rented GPUs, often outside the EU.Telnyx owns every layer.\n\nThe call runs on our own network. Speech to text, inference and text to speech run on our own GPUs in Paris and Frankfurt.\n\nWith fail-closed enabled, a call that can&#x2019;t be processed in Europe stops instead of leaving the region. Your data is never used to train models.\n\nLocal GPUs also mean a shorter path, so responses stay under 500ms end to end.\n\nBuilding voice AI for customers in Europe? Book a demo: <a class=\"link\" href=\"http://telnyx.com/europe?trk=organization_guest_main-feed-card-text\" target=\"_self\" rel=\"nofollow\" data-tracking-control-name=\"organization_guest_main-feed-card-text\" data-tracking-will-navigate>telnyx.com/europe</a>\n\n<a class=\"link\" href=\"https://www.linkedin.com/signup/cold-join?session_redirect=https%3A%2F%2Fwww.linkedin.com%2Ffeed%2Fhashtag%2Fvoiceai&amp;trk=organization_guest_main-feed-card-text\" target=\"_self\" data-tracking-control-name=\"organization_guest_main-feed-card-text\" data-tracking-will-navigate>#VoiceAI</a> <a class=\"link\" href=\"https://www.linkedin.com/signup/cold-join?session_redirect=https%3A%2F%2Fwww.linkedin.com%2Ffeed%2Fhashtag%2Fdatasovereignty&amp;trk=organization_guest_main-feed-card-text\" target=\"_self\" data-tracking-control-name=\"organization_guest_main-feed-card-text\" data-tracking-will-navigate>#DataSovereignty</a> <a class=\"link\" href=\"https://www.linkedin.com/signup/cold-join?session_redirect=https%3A%2F%2Fwww.linkedin.com%2Ffeed%2Fhashtag%2Fgdpr&amp;trk=organization_guest_main-feed-card-text\" target=\"_self\" data-tracking-control-name=\"organization_guest_main-feed-card-text\" data-tracking-will-navigate>#GDPR</a> <a class=\"link\" href=\"https://www.linkedin.com/signup/cold-join?session_redirect=https%3A%2F%2Fwww.linkedin.com%2Ffeed%2Fhashtag%2Feu&amp;trk=organization_guest_main-feed-card-text\" target=\"_self\" data-tracking-control-name=\"organization_guest_main-feed-card-text\" data-tracking-will-navigate>#EU</a> <a class=\"link\" href=\"https://www.linkedin.com/signup/cold-join?session_redirect=https%3A%2F%2Fwww.linkedin.com%2Ffeed%2Fhashtag%2Feuaiact&amp;trk=organization_guest_main-feed-card-text\" target=\"_self\" data-tracking-control-name=\"organization_guest_main-feed-card-text\" data-tracking-will-navigate>#EUAIAct</a> <a class=\"link\" href=\"https://www.linkedin.com/signup/cold-join?session_redirect=https%3A%2F%2Fwww.linkedin.com%2Ffeed%2Fhashtag%2Feurope&amp;trk=organization_guest_main-feed-card-text\" target=\"_self\" data-tracking-control-name=\"organization_guest_main-feed-card-text\" data-tracking-will-navigate>#Europe</a> <a class=\"link\" href=\"https://www.linkedin.com/signup/cold-join?session_redirect=https%3A%2F%2Fwww.linkedin.com%2Ffeed%2Fhashtag%2Fuk&amp;trk=organization_guest_main-feed-card-text\" target=\"_self\" data-tracking-control-name=\"organization_guest_main-feed-card-text\" data-tracking-will-navigate>#UK</a>"
+      },
+      {
+        "likes_count": 14,
+        "text": "When a restaurant's Wi-Fi goes down, the register usually goes with it. Owner builds the platform independent restaurants run on: their own website, app, loyalty program and marketing, plus its own point of sale hardware. To keep that register online, Owner put a Telnyx IoT SIM inside it. If the Wi-Fi fails, the point of sale stays connected over cellular. The SIMs are data only, Owner manages them as one fleet, and it has kept ordering more since launch. Read the story: https://lnkd.in/gVg6pEeu #IoT #CustomerStory #Restaurants #Connectivity",
+        "time": "3d",
+        "title": "Telnyx",
+        "images": [
+          "https://media.licdn.com/dms/image/v2/D5622AQFjwrNH5Laofw/feedshare-shrink_800/B56aIeT2SkIsAg-/0/1795804849582?e=2147483647&v=beta&t=nLLPBv5pa2AXNq7hbCbr3WnfHyPdI-5rnbc8yjMZjfM"
+        ],
+        "post_url": "https://www.linkedin.com/posts/telnyx_iot-customerstory-restaurants-activity-7532151469853081600-a-7V",
+        "post_id": "7532151469853081600",
+        "date": "2026-11-27T18:40:51.019Z",
+        "tagged_companies": null,
+        "tagged_people": null,
+        "repost": {
+          "tagged_companies": null,
+          "tagged_users": null,
+          "images": null,
+          "videos": null,
+          "external_links": null,
+          "repost_hangtags": null
+        },
+        "text_html": "When a restaurant&apos;s Wi-Fi goes down, the register usually goes with it.\n\nOwner builds the platform independent restaurants run on: their own website, app, loyalty program and marketing, plus its own point of sale hardware.\n\nTo keep that register online, Owner put a Telnyx IoT SIM inside it. If the Wi-Fi fails, the point of sale stays connected over cellular. The SIMs are data only, Owner manages them as one fleet, and it has kept ordering more since launch.\n\nRead the story: <a class=\"link\" href=\"https://lnkd.in/gVg6pEeu?trk=organization_guest_main-feed-card-text\" target=\"_self\" rel=\"nofollow\" data-tracking-control-name=\"organization_guest_main-feed-card-text\" data-tracking-will-navigate>https://lnkd.in/gVg6pEeu</a>\n\n<a class=\"link\" href=\"https://www.linkedin.com/signup/cold-join?session_redirect=https%3A%2F%2Fwww.linkedin.com%2Ffeed%2Fhashtag%2Fiot&amp;trk=organization_guest_main-feed-card-text\" target=\"_self\" data-tracking-control-name=\"organization_guest_main-feed-card-text\" data-tracking-will-navigate>#IoT</a> <a class=\"link\" href=\"https://www.linkedin.com/signup/cold-join?session_redirect=https%3A%2F%2Fwww.linkedin.com%2Ffeed%2Fhashtag%2Fcustomerstory&amp;trk=organization_guest_main-feed-card-text\" target=\"_self\" data-tracking-control-name=\"organization_guest_main-feed-card-text\" data-tracking-will-navigate>#CustomerStory</a> <a class=\"link\" href=\"https://www.linkedin.com/signup/cold-join?session_redirect=https%3A%2F%2Fwww.linkedin.com%2Ffeed%2Fhashtag%2Frestaurants&amp;trk=organization_guest_main-feed-card-text\" target=\"_self\" data-tracking-control-name=\"organization_guest_main-feed-card-text\" data-tracking-will-navigate>#Restaurants</a> <a class=\"link\" href=\"https://www.linkedin.com/signup/cold-join?session_redirect=https%3A%2F%2Fwww.linkedin.com%2Ffeed%2Fhashtag%2Fconnectivity&amp;trk=organization_guest_main-feed-card-text\" target=\"_self\" data-tracking-control-name=\"organization_guest_main-feed-card-text\" data-tracking-will-navigate>#Connectivity</a>"
+      },
+      {
+        "likes_count": 25,
+        "text": "That’s a wrap on the Ageing Australia National Conference 2026. Aged care still relies on phone conversations. Voice AI opens up new possibilities for how the sector communicates and interacts with people. Great to have been part of the event alongside GADALI Group and to connect with so many people across the industry. If we met at the conference, it was great connecting. Find out more about Telnyx in Australia: https://dub.sh/dTaMxCo #AgeingAustraliaNationalConference2026 #TogetherWeCan",
+        "time": "3d",
+        "title": "Telnyx",
+        "comments_count": 1,
+        "images": [
+          "https://media.licdn.com/dms/image/v2/D5610AQE0158dw_W28Q/image-shrink_800/B56aIbm8Y6KUAo-/0/1795759523682?e=2147483647&v=beta&t=X2hpw_mfLP6LFFUULBH2njWYBQG3Gz3gZP93W-aY-tg",
+          "https://media.licdn.com/dms/image/v2/D5610AQEJVKM-_rIBEA/image-shrink_1280/B56aIbm8maK4AY-/0/1795759524787?e=2147483647&v=beta&t=VcuMGmLcdtsbk5aP-sJWPR2g57m8XVJskAfUGSXvCZs",
+          "https://media.licdn.com/dms/image/v2/D5610AQH73Vrb1oG5rg/image-shrink_800/B56aIbm8xIIoAo-/0/1795759525172?e=2147483647&v=beta&t=Wig3LHIJPELxtZ42dLonlQc0QplguM3RVyjPnGSrV2c",
+          "https://media.licdn.com/dms/image/v2/D5610AQGjnuWTdQ_PdA/image-shrink_1280/B56aIbm8_qJsAY-/0/1795759526250?e=2147483647&v=beta&t=R8b2a3ZFWi-Oqje1Rl0WQdq4PmkUilQC7R8Y4io7wnM",
+          "https://media.licdn.com/dms/image/v2/D5610AQEHS3u5KrwwiA/image-shrink_1280/B56aIbm9H7KsAY-/0/1795759526662?e=2147483647&v=beta&t=Q1nLO_YD899F2t9kGj0Ef1ik_2g9y0fYb07AzDSOrG8"
+        ],
+        "post_url": "https://www.linkedin.com/posts/telnyx_ageingaustralianationalconference2026-togetherwecan-activity-7531961456465207296-FeJD",
+        "post_id": "7531961456465207296",
+        "date": "2026-11-27T06:05:48.297Z",
+        "tagged_companies": null,
+        "tagged_people": null,
+        "repost": {
+          "tagged_companies": null,
+          "tagged_users": null,
+          "images": null,
+          "videos": null,
+          "external_links": null,
+          "repost_hangtags": null
+        },
+        "text_html": "That&#x2019;s a wrap on the <a class=\"link\" href=\"https://au.linkedin.com/company/ageingaustralia?trk=organization_guest_main-feed-card-text\" target=\"_self\" data-tracking-control-name=\"organization_guest_main-feed-card-text\" data-tracking-will-navigate>Ageing Australia</a> National Conference 2026.\n\nAged care still relies on phone conversations. Voice AI opens up new possibilities for how the sector communicates and interacts with people.\n\nGreat to have been part of the event alongside <a class=\"link\" href=\"https://au.linkedin.com/company/gadaligroup?trk=organization_guest_main-feed-card-text\" target=\"_self\" data-tracking-control-name=\"organization_guest_main-feed-card-text\" data-tracking-will-navigate>GADALI Group</a> and to connect with so many people across the industry.\n\nIf we met at the conference, it was great connecting. Find out more about Telnyx in Australia: <a class=\"link\" href=\"https://dub.sh/dTaMxCo?trk=organization_guest_main-feed-card-text\" target=\"_self\" rel=\"nofollow\" data-tracking-control-name=\"organization_guest_main-feed-card-text\" data-tracking-will-navigate>https://dub.sh/dTaMxCo</a>\n\n<a class=\"link\" href=\"https://www.linkedin.com/signup/cold-join?session_redirect=https%3A%2F%2Fwww.linkedin.com%2Ffeed%2Fhashtag%2Fageingaustralianationalconference2026&amp;trk=organization_guest_main-feed-card-text\" target=\"_self\" data-tracking-control-name=\"organization_guest_main-feed-card-text\" data-tracking-will-navigate>#AgeingAustraliaNationalConference2026</a> <a class=\"link\" href=\"https://www.linkedin.com/signup/cold-join?session_redirect=https%3A%2F%2Fwww.linkedin.com%2Ffeed%2Fhashtag%2Ftogetherwecan&amp;trk=organization_guest_main-feed-card-text\" target=\"_self\" data-tracking-control-name=\"organization_guest_main-feed-card-text\" data-tracking-will-navigate>#TogetherWeCan</a>"
+      },
+      {
+        "likes_count": 15,
+        "text": "This Thanksgiving, we're thankful for our customers, and the ability to power what you build. 🙏 Happy Thanksgiving from all of us at Telnyx! 🦃 #Thanksgiving #CustomerStories",
+        "time": "4d",
+        "title": "Telnyx",
+        "videos": [
+          "https://dms.licdn.com/playlist/vid/v2/D5605AQEDmbTCxrHCTA/mp4-720p-30fp-crf28/B56aIU.enLGUB8-/0/1795648260596?e=2147483647&v=beta&t=6FvUxwwORGg2EGBKHE64CHL79Lqfd4RfFbKLD9DRSPM",
+          "https://dms.licdn.com/playlist/vid/v2/D5605AQEDmbTCxrHCTA/mp4-640p-30fp-crf28/B56aIU.enLGUB4-/0/1795648260596?e=2147483647&v=beta&t=EvU--IUBMVEoBKyr9Jd_vhDFju7kqO_F_JCiq1ZUCz4"
+        ],
+        "post_url": "https://www.linkedin.com/posts/telnyx_thanksgiving-customerstories-activity-7531824199187812352-mCPR",
+        "post_id": "7531824199187812352",
+        "date": "2026-11-26T21:00:23.612Z",
+        "tagged_companies": null,
+        "tagged_people": null,
+        "repost": {
+          "tagged_companies": null,
+          "tagged_users": null,
+          "images": null,
+          "videos": null,
+          "external_links": null,
+          "repost_hangtags": null
+        },
+        "text_html": "This Thanksgiving, we&apos;re thankful for our customers, and the ability to power what you build. &#x1F64F;\n\nHappy Thanksgiving from all of us at Telnyx! &#x1F983;\n\n<a class=\"link\" href=\"https://www.linkedin.com/signup/cold-join?session_redirect=https%3A%2F%2Fwww.linkedin.com%2Ffeed%2Fhashtag%2Fthanksgiving&amp;trk=organization_guest_main-feed-card-text\" target=\"_self\" data-tracking-control-name=\"organization_guest_main-feed-card-text\" data-tracking-will-navigate>#Thanksgiving</a> <a class=\"link\" href=\"https://www.linkedin.com/signup/cold-join?session_redirect=https%3A%2F%2Fwww.linkedin.com%2Ffeed%2Fhashtag%2Fcustomerstories&amp;trk=organization_guest_main-feed-card-text\" target=\"_self\" data-tracking-control-name=\"organization_guest_main-feed-card-text\" data-tracking-will-navigate>#CustomerStories</a>"
+      },
+      {
+        "likes_count": 59,
+        "text": "Grateful today for the people who make Telnyx what it is: our team, our partners and our customers. Happy Thanksgiving from all of us! #Thanksgiving",
+        "time": "4d",
+        "title": "Telnyx",
+        "comments_count": 2,
+        "videos": [
+          "https://dms.licdn.com/playlist/vid/v2/D5605AQFhnzfqTp50nQ/mp4-720p-30fp-crf28/B56aIU.F.eGgB8-/0/1795648155330?e=2147483647&v=beta&t=mmuFh3rtUsirsso-YOGLjSoRrcDz76RCPH6En_9BoVg",
+          "https://dms.licdn.com/playlist/vid/v2/D5605AQFhnzfqTp50nQ/mp4-640p-30fp-crf28/B56aIU.F.eGgB4-/0/1795648155796?e=2147483647&v=beta&t=48LbMH6ofBmBRz_mZT8H8pN4PO3voYbJUfFnW6eXb_Y"
+        ],
+        "post_url": "https://www.linkedin.com/posts/telnyx_thanksgiving-activity-7531749285818982401-sGuy",
+        "post_id": "7531749285818982401",
+        "date": "2026-11-26T16:02:42.873Z",
+        "tagged_companies": null,
+        "tagged_people": null,
+        "repost": {
+          "tagged_companies": null,
+          "tagged_users": null,
+          "images": null,
+          "videos": null,
+          "external_links": null,
+          "repost_hangtags": null
+        },
+        "text_html": "Grateful today for the people who make Telnyx what it is: our team, our partners and our customers.\n\nHappy Thanksgiving from all of us! \n\n<a class=\"link\" href=\"https://www.linkedin.com/signup/cold-join?session_redirect=https%3A%2F%2Fwww.linkedin.com%2Ffeed%2Fhashtag%2Fthanksgiving&amp;trk=organization_guest_main-feed-card-text\" target=\"_self\" data-tracking-control-name=\"organization_guest_main-feed-card-text\" data-tracking-will-navigate>#Thanksgiving</a>"
+      },
+      {
+        "likes_count": 9,
+        "text": "Your Telnyx AI Assistant can now handle WhatsApp conversations, not just voice calls. One assistant, one set of instructions. Whether customers call or message you on WhatsApp, the same AI Assistant can handle both. To show what’s possible, we built a WhatsApp restaurant booking agent using Python and Telnyx. Guests can search for restaurants in any city, check availability, and book a table through text messages or voice notes. And there’s more. A live web dashboard follows the conversation in real time. When a guest searches a new city, the map updates automatically. When they book a table, the reservation instantly appears on the dashboard. All powered by Telnyx: ✅ WhatsApp Business API for messaging, interactive lists, and buttons ✅ AI Inference with function calling to search, book, and cancel reservations ✅ Speech-to-Text to transcribe WhatsApp voice notes The best part? You can build it yourself. Connect your WhatsApp Business number, get your templates approved where required, and your AI Assistant is ready to start handling conversations. See it in action and check out the source code: https://lnkd.in/eA8bBVab #Telnyx #WhatsApp #AIAgents #ConversationalAI #Messaging",
+        "time": "4d",
+        "title": "Telnyx",
+        "comments_count": 1,
+        "post_url": "https://www.linkedin.com/posts/telnyx_build-a-whatsapp-restaurant-booking-agent-activity-7531695879989239808-9eJ9",
+        "post_id": "7531695879989239808",
+        "date": "2026-11-26T12:30:29.931Z",
+        "tagged_companies": null,
+        "tagged_people": null,
+        "repost": {
+          "tagged_companies": null,
+          "tagged_users": null,
+          "images": null,
+          "videos": null,
+          "external_links": null,
+          "repost_hangtags": null
+        },
+        "text_html": "Your Telnyx AI Assistant can now handle WhatsApp conversations, not just voice calls.\n\nOne assistant, one set of instructions. Whether customers call or message you on WhatsApp, the same AI Assistant can handle both.\n\nTo show what&#x2019;s possible, we built a WhatsApp restaurant booking agent using Python and Telnyx. Guests can search for restaurants in any city, check availability, and book a table through text messages or voice notes.\n\nAnd there&#x2019;s more. A live web dashboard follows the conversation in real time. When a guest searches a new city, the map updates automatically. When they book a table, the reservation instantly appears on the dashboard.\n\nAll powered by Telnyx:\n\n&#x2705; WhatsApp Business API for messaging, interactive lists, and buttons\n&#x2705; AI Inference with function calling to search, book, and cancel reservations\n&#x2705; Speech-to-Text to transcribe WhatsApp voice notes\n\nThe best part? You can build it yourself.\n\nConnect your WhatsApp Business number, get your templates approved where required, and your AI Assistant is ready to start handling conversations.\n\nSee it in action and check out the source code: <a class=\"link\" href=\"https://lnkd.in/eA8bBVab?trk=organization_guest_main-feed-card-text\" target=\"_self\" rel=\"nofollow\" data-tracking-control-name=\"organization_guest_main-feed-card-text\" data-tracking-will-navigate>https://lnkd.in/eA8bBVab</a> \n\n<a class=\"link\" href=\"https://www.linkedin.com/signup/cold-join?session_redirect=https%3A%2F%2Fwww.linkedin.com%2Ffeed%2Fhashtag%2Ftelnyx&amp;trk=organization_guest_main-feed-card-text\" target=\"_self\" data-tracking-control-name=\"organization_guest_main-feed-card-text\" data-tracking-will-navigate>#Telnyx</a> <a class=\"link\" href=\"https://www.linkedin.com/signup/cold-join?session_redirect=https%3A%2F%2Fwww.linkedin.com%2Ffeed%2Fhashtag%2Fwhatsapp&amp;trk=organization_guest_main-feed-card-text\" target=\"_self\" data-tracking-control-name=\"organization_guest_main-feed-card-text\" data-tracking-will-navigate>#WhatsApp</a> <a class=\"link\" href=\"https://www.linkedin.com/signup/cold-join?session_redirect=https%3A%2F%2Fwww.linkedin.com%2Ffeed%2Fhashtag%2Faiagents&amp;trk=organization_guest_main-feed-card-text\" target=\"_self\" data-tracking-control-name=\"organization_guest_main-feed-card-text\" data-tracking-will-navigate>#AIAgents</a> <a class=\"link\" href=\"https://www.linkedin.com/signup/cold-join?session_redirect=https%3A%2F%2Fwww.linkedin.com%2Ffeed%2Fhashtag%2Fconversationalai&amp;trk=organization_guest_main-feed-card-text\" target=\"_self\" data-tracking-control-name=\"organization_guest_main-feed-card-text\" data-tracking-will-navigate>#ConversationalAI</a> <a class=\"link\" href=\"https://www.linkedin.com/signup/cold-join?session_redirect=https%3A%2F%2Fwww.linkedin.com%2Ffeed%2Fhashtag%2Fmessaging&amp;trk=organization_guest_main-feed-card-text\" target=\"_self\" data-tracking-control-name=\"organization_guest_main-feed-card-text\" data-tracking-will-navigate>#Messaging</a>"
+      },
+      {
+        "likes_count": 19,
+        "text": "LBV started as a radio program in Rio de Janeiro in 1949. This December it is talking to Brazil in a new way. Legião da Boa Vontade is one of Brazil's best known nonprofits. Every December its Natal Permanente campaign raises donations to put food on tables, and part of that happens by phone. This year LBV built AI voice agents on Telnyx that hold those conversations in Brazilian Portuguese. One agent opens the call and introduces the campaign, then hands over to the next agent for the next step. Along the way they can look things up, like the nearest LBV office. Read the story: https://lnkd.in/gMS3VyAd #VoiceAI #CustomerStory #Nonprofit #Brazil",
+        "time": "5d",
+        "title": "Telnyx",
+        "images": [
+          "https://media.licdn.com/dms/image/v2/D5622AQGkDCFVxdJ6_g/feedshare-shrink_800/B56aIU82xiHgAk-/0/1795647827306?e=2147483647&v=beta&t=7BrsFXa1GEdKMTx_EvEniCuG2CdyVXXSqPfA0avNOuo"
+        ],
+        "post_url": "https://www.linkedin.com/posts/telnyx_voiceai-customerstory-nonprofit-activity-7531492869963100160-EaqG",
+        "post_id": "7531492869963100160",
+        "date": "2026-11-25T23:03:48.569Z",
+        "tagged_companies": null,
+        "tagged_people": null,
+        "repost": {
+          "tagged_companies": null,
+          "tagged_users": null,
+          "images": null,
+          "videos": null,
+          "external_links": null,
+          "repost_hangtags": null
+        },
+        "text_html": "LBV started as a radio program in Rio de Janeiro in 1949. This December it is talking to Brazil in a new way.\n\nLegi&#xE3;o da Boa Vontade is one of Brazil&apos;s best known nonprofits. Every December its Natal Permanente campaign raises donations to put food on tables, and part of that happens by phone.\n\nThis year LBV built AI voice agents on Telnyx that hold those conversations in Brazilian Portuguese. One agent opens the call and introduces the campaign, then hands over to the next agent for the next step. Along the way they can look things up, like the nearest LBV office.\n\nRead the story: <a class=\"link\" href=\"https://lnkd.in/gMS3VyAd?trk=organization_guest_main-feed-card-text\" target=\"_self\" rel=\"nofollow\" data-tracking-control-name=\"organization_guest_main-feed-card-text\" data-tracking-will-navigate>https://lnkd.in/gMS3VyAd</a>\n\n<a class=\"link\" href=\"https://www.linkedin.com/signup/cold-join?session_redirect=https%3A%2F%2Fwww.linkedin.com%2Ffeed%2Fhashtag%2Fvoiceai&amp;trk=organization_guest_main-feed-card-text\" target=\"_self\" data-tracking-control-name=\"organization_guest_main-feed-card-text\" data-tracking-will-navigate>#VoiceAI</a> <a class=\"link\" href=\"https://www.linkedin.com/signup/cold-join?session_redirect=https%3A%2F%2Fwww.linkedin.com%2Ffeed%2Fhashtag%2Fcustomerstory&amp;trk=organization_guest_main-feed-card-text\" target=\"_self\" data-tracking-control-name=\"organization_guest_main-feed-card-text\" data-tracking-will-navigate>#CustomerStory</a> <a class=\"link\" href=\"https://www.linkedin.com/signup/cold-join?session_redirect=https%3A%2F%2Fwww.linkedin.com%2Ffeed%2Fhashtag%2Fnonprofit&amp;trk=organization_guest_main-feed-card-text\" target=\"_self\" data-tracking-control-name=\"organization_guest_main-feed-card-text\" data-tracking-will-navigate>#Nonprofit</a> <a class=\"link\" href=\"https://www.linkedin.com/signup/cold-join?session_redirect=https%3A%2F%2Fwww.linkedin.com%2Ffeed%2Fhashtag%2Fbrazil&amp;trk=organization_guest_main-feed-card-text\" target=\"_self\" data-tracking-control-name=\"organization_guest_main-feed-card-text\" data-tracking-will-navigate>#Brazil</a>"
+      },
+      {
+        "likes_count": 14,
+        "text": "A voice agent shouldn’t replace your front desk. It should hand off to it. Next Wednesday, Anusha Thukral demos the full loop live: the agent calls a patient and books the appointment, then the front desk picks up the thread over SMS. Same network the whole way. Wed 2 Dec, 10am PT / 1pm ET: https://lnkd.in/dUMV7wYk",
+        "time": "5d",
+        "title": "Telnyx",
+        "videos": [
+          "https://dms.licdn.com/playlist/vid/v2/D4D05AQG5LBNFvBCn8A/mp4-640p-30fp-crf28/B4DaIUHGy.HkB8-/0/1795633738119?e=2147483647&v=beta&t=R8sByAWEbnPoMG3Zy7u6j0Q0fDr9btE_ZAJw0VueAu0",
+          "https://dms.licdn.com/playlist/vid/v2/D4D05AQG5LBNFvBCn8A/mp4-720p-30fp-crf28/B4DaIUHGy.HkCA-/0/1795633738539?e=2147483647&v=beta&t=woqymiEwor9Qeo9Pq6VMPYVqycQfccD-seaiZ_U7RHQ"
+        ],
+        "post_url": "https://www.linkedin.com/posts/telnyx_a-voice-agent-shouldnt-replace-your-front-activity-7531433795418296323-gEH3",
+        "post_id": "7531433795418296323",
+        "date": "2026-11-25T19:09:04.100Z",
+        "tagged_companies": null,
+        "tagged_people": null,
+        "repost": {
+          "tagged_companies": null,
+          "tagged_users": null,
+          "images": null,
+          "videos": null,
+          "external_links": null,
+          "repost_hangtags": null
+        },
+        "text_html": "A voice agent shouldn&#x2019;t replace your front desk. It should hand off to it.\n\nNext Wednesday, <a class=\"link\" href=\"https://www.linkedin.com/in/anushathukral?trk=organization_guest_main-feed-card-text\" target=\"_self\" data-tracking-control-name=\"organization_guest_main-feed-card-text\" data-tracking-will-navigate>Anusha Thukral</a> demos the full loop live: the agent calls a patient and books the appointment, then the front desk picks up the thread over SMS. Same network the whole way.\n\nWed 2 Dec, 10am PT / 1pm ET: <a class=\"link\" href=\"https://lnkd.in/dUMV7wYk?trk=organization_guest_main-feed-card-text\" target=\"_self\" rel=\"nofollow\" data-tracking-control-name=\"organization_guest_main-feed-card-text\" data-tracking-will-navigate>https://lnkd.in/dUMV7wYk</a>"
+      },
+      {
+        "likes_count": 6,
+        "text": "#1 on Ora. Agent-ready means an agent can find us, understand us and build on us without a human in the loop. #AgentFirst #AIInfra",
+        "time": "5d",
+        "title": "Telnyx",
+        "post_url": "https://www.linkedin.com/posts/telnyx_agentfirst-aiinfra-activity-7531393997324341248-3EZH",
+        "post_id": "7531393997324341248",
+        "date": "2026-11-25T16:30:55.495Z",
+        "tagged_companies": null,
+        "tagged_people": null,
+        "repost": {
+          "tagged_companies": null,
+          "tagged_users": null,
+          "images": null,
+          "videos": [
+            "https://dms.licdn.com/playlist/vid/v2/D4D05AQFkFSGObG9YcA/mp4-720p-30fp-crf28/B4DaITV2S9JUB4-/0/1795620825747?e=2147483647&v=beta&t=KVMMCrzU6zJCsQK-bC6CCf2joAIV4ll6If3WMcvVd8Y",
+            "https://dms.licdn.com/playlist/vid/v2/D4D05AQFkFSGObG9YcA/mp4-640p-30fp-crf28/B4DaITV2S9JUB0-/0/1795620825650?e=2147483647&v=beta&t=wgSMHfsnYJqHoU2RdMKp2fGqD9e89oeAadc8jLoHF8c"
+          ],
+          "external_links": null,
+          "repost_hangtags": null
+        },
+        "text_html": "#1 on Ora. Agent-ready means an agent can find us, understand us and build on us without a human in the loop. \n\n<a class=\"link\" href=\"https://www.linkedin.com/signup/cold-join?session_redirect=https%3A%2F%2Fwww.linkedin.com%2Ffeed%2Fhashtag%2Fagentfirst&amp;trk=organization_guest_main-feed-card-text\" target=\"_self\" data-tracking-control-name=\"organization_guest_main-feed-card-text\" data-tracking-will-navigate>#AgentFirst</a> <a class=\"link\" href=\"https://www.linkedin.com/signup/cold-join?session_redirect=https%3A%2F%2Fwww.linkedin.com%2Ffeed%2Fhashtag%2Faiinfra&amp;trk=organization_guest_main-feed-card-text\" target=\"_self\" data-tracking-control-name=\"organization_guest_main-feed-card-text\" data-tracking-will-navigate>#AIInfra</a>"
+      }
+    ],
+    "slogan": "Infrastructure for agents that act in the real world. Carrier network, edge compute, voice AI. One platform, one API.",
+    "formatted_locations": [
+      "600 Congress Ave, 14th Floor, Austin, Texas 78701, US",
+      "Waterways House, Grand Canal Quay, 6th Floor, Dublin, Dublin D02 PD39, IE",
+      "1600 Wynkoop St, 5A-B, Denver, Colorado 80202, US",
+      "Keizersgracht 221, 1016 DV Amsterdam, Amsterdam, NL",
+      "44 Martin PL, Suite 1107S, Sydney, NSW 2000, AU"
+    ],
+    "get_directions_url": [
+      {
+        "directions_url": "https://www.bing.com/maps?where=600+Congress+Ave+14th+Floor+Austin+78701+Texas+US&trk=org-locations_url"
+      },
+      {
+        "directions_url": "https://www.bing.com/maps?where=Waterways+House%2C+Grand+Canal+Quay+6th+Floor+Dublin+D02+PD39+Dublin+IE&trk=org-locations_url"
+      },
+      {
+        "directions_url": "https://www.bing.com/maps?where=1600+Wynkoop+St+5A-B+Denver+80202+Colorado+US&trk=org-locations_url"
+      },
+      {
+        "directions_url": "https://www.bing.com/maps?where=Keizersgracht+221+1016+DV+Amsterdam+Amsterdam+NL&trk=org-locations_url"
+      },
+      {
+        "directions_url": "https://www.bing.com/maps?where=44+Martin+PL+Suite+1107S+Sydney+2000+NSW+AU&trk=org-locations_url"
+      }
+    ],
+    "description": "Telnyx | 34,951 followers on LinkedIn. Infrastructure for agents that act in the real world. Carrier network, edge compute, voice AI. One platform, one API. | Infrastructure for real-time AI. Edge compute, voice AI agents, and global communications, all on one platform. We combine global telephony, dedicated AI infrastructure, and full customizability under one roof so you can design and deploy AI-powered agents that feel like part of your team.",
+    "additional_information": "Additional jobs info: Account Executive (71,457 open jobs). Manager (1,880,925 open jobs). Analyst (694,057 open jobs). Account Manager (121,519 open jobs). Engineer (555,845 open jobs). Head of Sales (12,761 open jobs). Director (1,220,357 open jobs). Business Development Representative (52,084 open jobs). Sales Director (83,949 open jobs). Sales Manager (310,050 open jobs). Vice President of Sales (6,682 open jobs). Operational Specialist (58,644 open jobs). Project Manager (253,048 open jobs). Vice President (235,270 open jobs). Account Director (75,061 open jobs). Associate (1,091,945 open jobs). Partner (644,825 open jobs). Marketing Manager (106,879 open jobs). Specialist (768,666 open jobs). Consultant (760,907 open jobs)",
+    "country_codes_array": [
+      "US",
+      "IE",
+      "NL",
+      "AU"
+    ],
+    "alumni": null,
+    "alumni_information": null,
+    "website_simplified": "telnyx.com",
+    "unformatted_about": "\n              Infrastructure for real-time AI. Edge compute, voice AI agents, and global communications, all on one platform. \n\nWe combine global telephony, dedicated AI infrastructure, and full customizability under one roof so you can design and deploy AI-powered agents that feel like part of your team. From low-latency voice streaming to scalable, multi-language support, Telnyx gives you everything you need to build real-time, intelligent voice experiences.\n\nWhether you’re enhancing customer support, automating outbound calls, or embedding voice AI into your product, Telnyx makes it easy to launch and scale with confidence. And you never have to worry about piecing together multiple providers or sacrificing performance.\n\nBuild agile. Launch faster. Scale globally. All on one platform built for real-time engagement.\n          ",
+    "timestamp": "2026-12-01T02:22:08.640Z",
+    "input": {
+      "url": "https://www.linkedin.com/company/telnyx"
+    }
+  }
+]

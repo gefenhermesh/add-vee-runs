@@ -1,0 +1,51 @@
+{
+  "company": "Telnyx",
+  "domain": "telnyx.com",
+  "checked_at": "2026-12-01",
+  "recipient": {
+    "name": "Andy Muns",
+    "title": "Director of AEO",
+    "why": "The Off-Page AEO/SEO Manager reports to the 'Senior Director of AEO' (job post); Telnyx's own author page names Andy Muns as Director of AEO, the AEO team's lead found publicly. He may be the Senior Director under a newer title, or the role may report to someone above him: not verified.",
+    "sources": [
+      "https://telnyx.com/authors/andy-muns",
+      "https://job-boards.greenhouse.io/telnyx54/jobs/8183128003"
+    ],
+    "email_guess": "andy@telnyx.com",
+    "email_status": "unverified guess from the pattern below; verify with Hunter before sending",
+    "email_alternates": [
+      "andym@telnyx.com",
+      "andy.muns@telnyx.com"
+    ],
+    "linkedin": "not opened (rule); a site:linkedin.com/in search returned no profile snippet for him"
+  },
+  "email_pattern": {
+    "pattern": "firstname@telnyx.com, first name plus last initial when the first name is taken",
+    "evidence": [
+      "fiona@telnyx.com (Fiona McDonnell, media contact on 2025-2026 press releases)",
+      "deniz@telnyx.com (Deniz Yakisikli, Email API release, Aug 2026)",
+      "ian@telnyx.com (Ian Reither, NTT release)",
+      "michaelb@telnyx.com (Michael Bratschi, May 2025 release)"
+    ],
+    "status": "pattern seen in public press releases; individual mailboxes not verified"
+  },
+  "linkedin_company": {
+    "source": "Bright Data LinkedIn company dataset, snapshot sd_mx42mebi27ru4lnmzx (public company page only)",
+    "company_size": "201-500 employees",
+    "employees_on_linkedin": 425,
+    "followers": 34951,
+    "headquarters": "Austin, Texas",
+    "founded": 2009,
+    "file": "outreach/linkedin_company.json"
+  },
+  "job": {
+    "title": "Off-Page AEO/SEO Manager (Remote)",
+    "url": "https://job-boards.greenhouse.io/telnyx54/jobs/8183128003",
+    "updated_at": "2026-11-06",
+    "reports_to": "Senior Director of AEO",
+    "what_it_owns": "off-page AEO and SEO end to end: links, digital PR, guest content, AI citations, Reddit and X engagement; measured on citation share, referral traffic, signups and contact-sales leads"
+  },
+  "not_verified": [
+    "the recipient's mailbox",
+    "whether Andy Muns is the Senior Director of AEO the post names"
+  ]
+}

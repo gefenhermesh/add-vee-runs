@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30T20:31:51+00:00",
+ "updated_at": "2026-12-01T02:34:09+00:00",
  "rows": [
   {
    "company": "Gambit Security",
@@ -33,8 +33,8 @@
    "max_followups": 2,
    "last_touch": "2026-11-25",
    "next_due": "2026-12-01",
-   "state": "scheduled",
-   "action": "Next step due 2026-12-01",
+   "state": "due",
+   "action": "Next step due now",
    "draft_id": null,
    "links": {
     "report": "https://claude.ai/artifact/GpBWy1KzUDPwbQUqrvuWda",
@@ -226,33 +226,29 @@
     "story": "https://claude.ai/artifact/HQbGH2yV1Ndx2GRQrpvk6K"
    },
    "job_url": "https://jobs.ashbyhq.com/kraken.com/fe8ccd40-5fcb-4bd1-bc40-3d145d35121c"
+  },
+  {
+   "company": "Telnyx",
+   "slug": "telnyx",
+   "draft_id": "r-607364550962540664",
+   "note": "Email 1 drafted to gefen@etico.cr (address unknown): recipient Andy Muns, Director of AEO; Hunter: andy@ and andy.muns@telnyx.com both undeliverable. Need the right address or another recipient.",
+   "links": {
+    "report": "https://claude.ai/artifact/RpZq6K5EJDt4kZwukKCsD5",
+    "action_plan": "https://claude.ai/artifact/8UmgBfdbVNH6KjySWqVJFq",
+    "scope": "https://claude.ai/artifact/M6u6Cvn3H2H9F2sxyJbi18",
+    "story": "https://claude.ai/artifact/Wt8nGBaMoWHL3FDtAN8J7U"
+   },
+   "job_url": "https://job-boards.greenhouse.io/telnyx54/jobs/8183128003"
   }
  ],
  "next_runs": {
   "running": [
    {
-    "slug": "telnyx",
-    "company": "Telnyx",
-    "status": "released",
-    "label": "Running (gate approved)",
-    "position": null,
-    "track": "job",
-    "role": "Off-Page AEO/SEO Manager (Remote)",
-    "location": "United States - Remote (Greenhouse office 'United States - Remote'; the JD names no other countries)",
-    "job_url": "https://job-boards.greenhouse.io/telnyx54/jobs/8183128003",
-    "links": {},
-    "fit": null,
-    "why": "Profitable private CPaaS / voice-AI API company selling to developers, who (its own JD says) ask ChatGPT, Perplexity and Google which voice, messaging, IoT or inference provider to use. It has an AEO team under a Director of AEO and is\u2026",
-    "stage": null
-   }
-  ],
-  "queue": [
-   {
     "slug": "chainguard",
     "company": "Chainguard",
-    "status": "queued",
-    "label": "Released, waiting its turn",
-    "position": 1,
+    "status": "starting",
+    "label": "Starting",
+    "position": null,
     "track": "job",
     "role": "Sr. Growth Marketing Manager, AI Discovery",
     "location": "United States - Remote",
@@ -261,13 +257,15 @@
     "fit": null,
     "why": "Chainguard ($3.5B, Series D Apr 2025, ARR 7x in FY25) is hiring a Sr. Growth Marketing Manager to 'run Chainguard's SEO program end to end' and get ChatGPT, Claude, Perplexity, Gemini and coding agents to recommend Chainguard. Hardened\u2026",
     "stage": null
-   },
+   }
+  ],
+  "queue": [
    {
     "slug": "supabase",
     "company": "Supabase",
     "status": "queued",
     "label": "Released, waiting its turn",
-    "position": 2,
+    "position": 1,
     "track": "job",
     "role": "Growth Manager, GEO / AEO",
     "location": "Remote, AMER (Ashby: isRemote true, workplaceType Remote, no secondary locations); full-time; compensation not displayed",
@@ -287,7 +285,7 @@
     "company": "Colossyan",
     "status": "queued",
     "label": "Released, waiting its turn",
-    "position": 3,
+    "position": 2,
     "track": "job",
     "role": "SEO Manager",
     "location": "London (hybrid); UK visa sponsorship offered",
@@ -302,7 +300,7 @@
     "company": "Cognition",
     "status": "approved_waiting",
     "label": "Gate approved, waiting its turn",
-    "position": 4,
+    "position": 3,
     "track": "job",
     "role": "SEO & AEO",
     "location": "San Francisco",
@@ -317,7 +315,7 @@
     "company": "DealHub",
     "status": "queued",
     "label": "Released, waiting its turn \u00b7 SEO-job backlog: 2 a week among the scout picks",
-    "position": 5,
+    "position": 4,
     "track": "job",
     "role": "Senior SEO & GEO Specialist",
     "location": "Holon, Israel (per DealHub careers page and Comeet)",
@@ -332,7 +330,7 @@
     "company": "Amenitiz",
     "status": "queued",
     "label": "Released, waiting its turn \u00b7 SEO-job backlog: 2 a week among the scout picks",
-    "position": 6,
+    "position": 5,
     "track": "job",
     "role": "Senior SEO & AI Search",
     "location": "Barcelona (office-based)",
@@ -347,7 +345,7 @@
     "company": "Payhawk",
     "status": "approved_waiting",
     "label": "Gate approved, waiting its turn \u00b7 SEO-job backlog: 2 a week among the scout picks",
-    "position": 7,
+    "position": 6,
     "track": "job",
     "role": "SEO Manager",
     "location": "Sofia (office 4 days/week, 5 during probation)",
@@ -362,7 +360,7 @@
     "company": "Pump.co",
     "status": "queued",
     "label": "Released, waiting its turn \u00b7 SEO-job backlog: 2 a week among the scout picks",
-    "position": 8,
+    "position": 7,
     "track": "job",
     "role": "SEO/AEO Manager",
     "location": "San Francisco, on-site 5 days a week",
@@ -377,7 +375,7 @@
     "company": "Buildots",
     "status": "queued",
     "label": "Released, waiting its turn",
-    "position": 9,
+    "position": 8,
     "track": "prospect",
     "role": null,
     "location": null,
@@ -397,7 +395,7 @@
     "company": "Daylight Security",
     "status": "queued",
     "label": "Released, waiting its turn",
-    "position": 10,
+    "position": 9,
     "track": "prospect",
     "role": null,
     "location": null,
@@ -417,7 +415,7 @@
     "company": "Pliant",
     "status": "queued",
     "label": "Released, waiting its turn",
-    "position": 11,
+    "position": 10,
     "track": "prospect",
     "role": null,
     "location": null,
@@ -831,6 +829,19 @@
    "company": "Cognism",
    "title": "Cognism: address not verified",
    "detail": "James Bradbury, VP Performance Marketing: address is a guess. Address not verified yet",
+   "links": [],
+   "options": [
+    "Check with Hunter",
+    "Hold"
+   ]
+  },
+  {
+   "id": "verify-telnyx",
+   "kind": "verify",
+   "slug": "telnyx",
+   "company": "Telnyx",
+   "title": "Telnyx: address not verified",
+   "detail": "Email 1 drafted to gefen@etico.cr (address unknown): recipient Andy Muns, Director of AEO; Hunter: andy@ and andy.muns@telnyx.com both undeliverable. Need the right address or another recipient.",
    "links": [],
    "options": [
     "Check with Hunter",
