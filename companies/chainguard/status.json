@@ -1,8 +1,6 @@
 {
- "stage": "waiting_gate_1_2",
- "ts": "2026-12-01T03:13:16Z",
- "note": "Loop A approved (round 2 + patch); Gate 1-2 presented, Scope & Prompts published",
- "branch": "campaign/chainguard",
- "scope_url": "https://claude.ai/artifact/3JftX8Hzm26Za6JahCswGH",
- "story_url": "https://claude.ai/artifact/NEGsDDE9m2fTPCUNtQ6moV"
+  "stage": "waiting_gate_1_2",
+  "ts": "2026-12-01T03:13:16Z",
+  "note": "Loop A approved (round 2 + patch); Gate 1-2 presented, Scope & Prompts published",
+  "branch": "campaign/chainguard"
 }
