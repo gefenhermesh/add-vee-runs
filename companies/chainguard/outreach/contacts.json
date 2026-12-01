@@ -1,0 +1,90 @@
+{
+  "company": "Chainguard (chainguard.dev)",
+  "researched_on": "2026-12-01",
+  "job": {
+    "title": "Sr. Growth Marketing Manager, AI Discovery",
+    "url": "https://job-boards.greenhouse.io/chainguard/jobs/4726046006",
+    "posted": "Greenhouse API: first_published 2026-11-02, updated 2026-11-20 (the 2026-11-24 date in the brief is presumably the LinkedIn post date)",
+    "location": "United States - Remote; base $140,000-$167,500 USD",
+    "department": "Greenhouse department 'Demand Generation'; careers-page department metadata 'Marketing'",
+    "reports_to_quote": null,
+    "reports_to_note": "The post does NOT name a manager or a reporting line. The closest lines: 'This is a builder role measured on signups and pipeline, not rankings or mentions. It's also highly cross-functional. You'll work daily with Product, Product Marketing, Growth, Web, and Paid Media, and you'll drive the work forward, not wait on it.' and 'A track record of driving work through cross-functional partners without direct authority' (so an individual contributor). Sibling Demand Generation posts (Senior Growth Operations Manager 4726048006, Senior ABM Manager 4725964006, Field Marketing Manager - South 4730876006) also name no manager.",
+    "scope_quotes": [
+      "Developers find tools by searching, by asking an LLM, and, more and more, by prompting a coding agent to do the work. We're hiring a technical Sr. Growth Marketing Manager to make sure that across all three, Chainguard gets discovered, recommended, and used.",
+      "Own search. Run Chainguard's SEO program end to end: keyword strategy, content, programmatic pages, and technical optimization. Partner with Web and PMM to turn high-intent traffic into signups, demos, and pipeline.",
+      "Agent as researcher. Get ChatGPT, Claude, Perplexity, Gemini, and Google AI Overviews to surface and recommend Chainguard. Your levers are content, structured data, and the third-party sources models learn from. Track how often we're cited and recommended, and grow it.",
+      "Agent as user. Make Chainguard the default choice when Claude Code, Cursor, or Codex picks tools for a developer. Map the agent adoption journey (discover, auth, pull, build, verify) and remove friction at every step.",
+      "Measure what works. Run evals of real developer prompts across models and coding agents to learn which assets actually get Chainguard recommended and used. Build attribution that ties organic, AI-referred, and agent-originated signups to pipeline."
+    ]
+  },
+  "recommended_recipient": {
+    "name": "Liz Egan (Liz Walton Egan; legal first name Elizabeth)",
+    "title": "Chief Marketing Officer",
+    "why": "The post names no manager. The role sits in Marketing > Demand Generation, and the only marketing leader above Demand Generation who can be identified from public sources is the CMO. No public source names a VP/Head of Demand Generation or Growth at Chainguard (searched: chainguard.dev About and all 199 blog author pages, TheOrg, Bing and Yahoo snippets incl. site:linkedin.com/in). Chainguard is ~800 people, so the role most likely reports to a demand-gen/growth lead under Liz; she is the right public recipient because she owns that org and can forward it. Not the CEO (company is not small), not a recruiter.",
+    "sources": [
+      "https://www.chainguard.dev/about-us (Exec team: 'Liz Egan, Chief Marketing Officer', fetched 2026-12-01)",
+      "https://www.chainguard.dev/unchained/author/liz-egan (byline: 'Liz Egan, Chief Marketing Officer, Chainguard')",
+      "https://theorg.com/org/chainguard/org-chart/liz-walton-egan ('Liz Walton Egan, Chief Marketing Officer')",
+      "Yahoo search snippet of linkedin.com/in/elizabethwaltonegan: 'Liz Walton Egan - Chief Marketing Officer @ Chainguard | LinkedIn ... Works For: Chainguard' (snippet only; profile page not opened)",
+      "https://yespress.io/liz-egan (profile dated 2026-09-04: 'joined Chainguard in 2024 to lead marketing'; secondary source of unclear editorial quality)"
+    ],
+    "still_in_role_evidence": "Listed as CMO on Chainguard's live About page fetched 2026-12-01; LinkedIn snippet (Yahoo, Dec 2026) shows the current CMO headline; Equilar and The Official Board (Sep 2026) also list her as CMO. Was 'SVP Marketing' in 2024 (Peerbound podcast, YouTube Oct 2024), promoted to CMO since.",
+    "email_guess": "liz.egan@chainguard.dev",
+    "email_guess_alternates": ["elizabeth.egan@chainguard.dev", "liz@chainguard.dev"],
+    "email_pattern_evidence": "WEAK. No first-party personal @chainguard.dev address was found in public sources checked (press releases on PR Newswire, chainguard.dev newsroom/contact/security pages, security.txt, Go module sources for apko/melange/cosign, raw GitHub governance files, npm registry). Only role addresses were found: security@chainguard.dev, conduct@chainguard.dev. The only pattern evidence is a third-party aggregator snippet (Bing, RocketReach): 'The most common Chainguard email format is [first].[last] (ex. jane.doe@chainguard.dev), which is being used by 88.4% of ...'. Not a real published address. First name ambiguity: she goes by Liz but her LinkedIn slug is 'elizabethwaltonegan', so liz.egan vs elizabeth.egan is unresolved. Sponsor must verify with Hunter.",
+    "verified": false
+  },
+  "alternates": [
+    {
+      "name": "Ed Sawma",
+      "title": "VP, Product Marketing",
+      "why": "Most senior named marketing leader under the CMO with recent public activity; the post says the role partners with 'Web and PMM'. Product Marketing is a partner team, not the likely manager.",
+      "sources": ["https://www.chainguard.dev/unchained/author/ed-sawma (byline 'VP, Product Marketing'; latest post seen April 10, 2026)"],
+      "still_in_role_evidence": "Blog byline only; most recent post April 2026. Not confirmed as of late 2026.",
+      "email_guess": "ed.sawma@chainguard.dev",
+      "verified": false
+    },
+    {
+      "name": "Kaylin Trychon",
+      "title": "VP, Marketing (per blog byline)",
+      "why": "Only other person with a general marketing VP title on chainguard.dev. Her posts are comms/news.",
+      "sources": ["https://www.chainguard.dev/unchained/author/kaylin-trychon"],
+      "still_in_role_evidence": "STALE: newest post found is July 18, 2024; not on the 2026 exec page; no 2026 evidence she is still at Chainguard. Do not use without checking.",
+      "verified": false
+    },
+    {
+      "name": "Sarah O'Rourke",
+      "title": "Director, Communications",
+      "why": "Not a hiring manager; only useful if a press/comms route is wanted. Listed for completeness.",
+      "sources": ["https://www.chainguard.dev/unchained/author/sarah-orourke (byline)"],
+      "verified": false
+    }
+  ],
+  "unidentified_likely_manager": "A VP/Head/Senior Director of Demand Generation or Growth almost certainly exists (Greenhouse 'Demand Generation' department; the post mentions a 'Growth' team; a 'Senior Director, AMER Field Marketing' is being hired into Demand Generation), but no public source checked names that person. If the sponsor can see a name via LinkedIn themselves, that person is a better recipient than the CMO.",
+  "linkedin_company_check": {
+    "url": "https://www.linkedin.com/company/chainguard-dev",
+    "fetched_via": "Bright Data Web Unlocker (content_crawler), 2026-12-01",
+    "company_size_band": "201-500 employees (self-reported band)",
+    "employees_on_linkedin": "843 ('View all 843 employees')",
+    "followers": "73,556",
+    "industry": "Computer and Network Security",
+    "headquarters": "Kirkland, WA",
+    "founded": 2021,
+    "note": "The 201-500 band is stale relative to 843 associated members; third parties put headcount at ~751 (Revelio Labs, June 2026) to ~807 (Mandos, Nov 2026). Not a small company, so the CEO is not the recipient."
+  },
+  "warm_opener_fact": {
+    "fact": "On November 17, 2026 Chainguard went self-serve and free to start (Starter and Team plans), two weeks after this role was posted. The launch post: 'The person who needs us now is an engineer with a deploy tonight. Or someone running agents on a laptop ... None of them want a call with us — they have a Dockerfile and a deadline.' It ties directly to the role being 'measured on signups' and to 'Agent as user'.",
+    "url": "https://www.chainguard.dev/unchained/chainguard-is-now-self-serve-and-free-to-start",
+    "attribution_caveat": "Byline is 'Chainguard Team', not Liz Egan. It is a company milestone her org markets, not something she personally wrote or is publicly credited with. Phrase it as Chainguard's milestone.",
+    "backup_fact": "Liz spent nearly a decade at Yext (a search/answers company) through its 2017 IPO, moving from brand and communications into demand generation; she joined Chainguard in 2024. Source: https://yespress.io/liz-egan (2026-09-04, secondary profile of unclear quality) and YouTube 'Liz Walton Egan Ex CMO, Lattice, Yext now Chainguard' (2025-09-17). Use only if checked against a primary source."
+  },
+  "not_verified": [
+    "Who the role actually reports to: not stated in the post; Liz Egan is an inference from the org structure, not a confirmed reporting line.",
+    "Every email address above: no mailbox verified, no Hunter call made; pattern is from a third-party aggregator only.",
+    "Whether Liz uses 'liz' or 'elizabeth' in her address.",
+    "Kaylin Trychon's current employment (no evidence after July 2024).",
+    "Ed Sawma's current role after April 2026.",
+    "The identity of the Demand Generation / Growth lead."
+  ],
+  "notes": "No one was contacted; no LinkedIn profile page was opened (only search-result snippets and the public company page). Google SERP via the Web Unlocker returned empty bodies; Bing and Yahoo were used instead. GitHub API/github.com pages were not available in this session (add_repo was denied), so commit-email evidence could not be gathered. Scratch material: /tmp/claude-0/-home-user-add-vee/ec5a1a87-bdfc-5105-ac19-52b942be1abc/scratchpad/contacts/."
+}

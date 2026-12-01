@@ -1,0 +1,83 @@
+{
+  "company": "Chainguard",
+  "domain": "chainguard.dev",
+  "track": "seo_job",
+  "job": {
+    "title": "Sr. Growth Marketing Manager, AI Discovery",
+    "url": "https://job-boards.greenhouse.io/chainguard/jobs/4726046006",
+    "posted": "2026-11-24 (campaign trigger; Greenhouse shows first published 2026-11-02, updated 2026-11-20)",
+    "note": "Measured on signups and pipeline, not rankings or mentions; no stated manager."
+  },
+  "situation": "category_leader (Gartner SSCS MQ Leader, $3.5B Series D, enterprise and federal customers) that moved to self-serve on 17 Nov 2026",
+  "need": "Find the openings",
+  "finding_pattern": "losing_to_named_competitors in the newer territories; strong in hardened images and FIPS",
+  "angle": "ChatGPT already treats Chainguard as the hardened-image leader, but buyers of its newer products meet other vendors first, and many answers that do name it still quote last month's pricing.",
+  "lead_claims": [
+    {
+      "id": "C-016",
+      "figure": "12.5% (5 of 40 blind malicious-package answers)",
+      "email_words": "about once in eight answers"
+    },
+    {
+      "id": "C-017",
+      "figure": "15 of 20 blind malicious-package conversations lost; most often Socket",
+      "email_words": "points to Socket, JFrog and Sonatype"
+    },
+    {
+      "id": "SC-P06",
+      "figure": "VP Engineering (agents): 23 conversations, 0 recommended, 15 lost to a rival, avg 0.91/5",
+      "email_words": "never hears it recommend Chainguard; 15 of 23 conversations go to rivals"
+    },
+    {
+      "id": "C-133",
+      "figure": "18 answers across 16 conversations repeat the retired pricing",
+      "email_words": "18 answers still quote 'from $19K for a team of 10'"
+    }
+  ],
+  "opener": {
+    "text": "I saw you're hiring a Sr. Growth Marketing Manager, AI Discovery, and wanted to show how I'd start.",
+    "source_url": "https://job-boards.greenhouse.io/chainguard/jobs/4726046006"
+  },
+  "image": {
+    "file": "diagnosis.jpg",
+    "what": "Action Plan #diagnosisTiles at 600 px, 2x, light",
+    "why": "Section 3c/3d: the scorecard persona x stage matrix has 7 roles x 5 stages, too dense to read at 600 px, so the Diagnosis tiles were used; they name the same problems as the bullets."
+  },
+  "contacts": {
+    "recipient": {
+      "name": "Liz Egan (Liz Walton Egan; legal first name Elizabeth)",
+      "title": "Chief Marketing Officer",
+      "why": "The post names no manager. The role sits in Marketing > Demand Generation, and the only marketing leader above Demand Generation who can be identified from public sources is the CMO. No public source names a VP/Head of Demand Generation or Growth at Chainguard (searched: chainguard.dev About and all 199 blog author pages, TheOrg, Bing and Yahoo snippets incl. site:linkedin.com/in). Chainguard is ~800 people, so the role most likely reports to a demand-gen/growth lead under Liz; she is the right public recipient because she owns that org and can forward it. Not the CEO (company is not small), not a recruiter.",
+      "sources": [
+        "https://www.chainguard.dev/about-us (Exec team: 'Liz Egan, Chief Marketing Officer', fetched 2026-12-01)",
+        "https://www.chainguard.dev/unchained/author/liz-egan (byline: 'Liz Egan, Chief Marketing Officer, Chainguard')",
+        "https://theorg.com/org/chainguard/org-chart/liz-walton-egan ('Liz Walton Egan, Chief Marketing Officer')",
+        "Yahoo search snippet of linkedin.com/in/elizabethwaltonegan: 'Liz Walton Egan - Chief Marketing Officer @ Chainguard | LinkedIn ... Works For: Chainguard' (snippet only; profile page not opened)",
+        "https://yespress.io/liz-egan (profile dated 2026-09-04: 'joined Chainguard in 2024 to lead marketing'; secondary source of unclear editorial quality)"
+      ],
+      "still_in_role_evidence": "Listed as CMO on Chainguard's live About page fetched 2026-12-01; LinkedIn snippet (Yahoo, Dec 2026) shows the current CMO headline; Equilar and The Official Board (Sep 2026) also list her as CMO. Was 'SVP Marketing' in 2024 (Peerbound podcast, YouTube Oct 2024), promoted to CMO since.",
+      "email_guess": "liz.egan@chainguard.dev",
+      "email_guess_alternates": [
+        "elizabeth.egan@chainguard.dev",
+        "liz@chainguard.dev"
+      ],
+      "email_pattern_evidence": "WEAK. No first-party personal @chainguard.dev address was found in public sources checked (press releases on PR Newswire, chainguard.dev newsroom/contact/security pages, security.txt, Go module sources for apko/melange/cosign, raw GitHub governance files, npm registry). Only role addresses were found: security@chainguard.dev, conduct@chainguard.dev. The only pattern evidence is a third-party aggregator snippet (Bing, RocketReach): 'The most common Chainguard email format is [first].[last] (ex. jane.doe@chainguard.dev), which is being used by 88.4% of ...'. Not a real published address. First name ambiguity: she goes by Liz but her LinkedIn slug is 'elizabethwaltonegan', so liz.egan vs elizabeth.egan is unresolved. Sponsor must verify with Hunter.",
+      "verified": false
+    },
+    "alternates": [
+      "Ed Sawma",
+      "Kaylin Trychon",
+      "Sarah O'Rourke"
+    ],
+    "email_verified": false
+  },
+  "artifacts": {
+    "visibility_report": "https://claude.ai/artifact/XpyTBedDY5Woh7hr2PWkgf",
+    "action_plan": "https://claude.ai/artifact/X22bCLxMf9dEqYqCs6psJy",
+    "conversation_scorecard": "https://claude.ai/artifact/FhqfZUHZ86ZX4vQjyZmG6z",
+    "scope": "https://claude.ai/artifact/3JftX8Hzm26Za6JahCswGH",
+    "story": "https://claude.ai/artifact/NEGsDDE9m2fTPCUNtQ6moV"
+  },
+  "rationale": "Chainguard is hiring the exact role this audit does, so the email leads with intent and shows the work. Its need is 'find the openings': ChatGPT already leads with Chainguard on hardened images (85.7% of unprompted answers) and FIPS, but the newer products the homepage now leads with (Libraries, the agent products) are nearly absent, and the people they're built for (the VP Engineering rolling out coding agents, the startup engineer on the new self-serve plans) hear about Chainguard least. The stale $19K pricing ties straight to the role's signup goal: the self-serve launch hasn't reached ChatGPT's answers yet. Liz Egan (CMO) is recommended because the job post names no manager; if a demand-gen or growth lead under her is visible on LinkedIn, they're the better recipient. Her email address is a pattern guess (first.last, third-party estimate) and must be verified with Hunter before sending.",
+  "word_count": 220
+}

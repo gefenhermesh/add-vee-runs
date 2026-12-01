@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T08:33:28+00:00",
+ "updated_at": "2026-12-01T08:34:41+00:00",
  "rows": [
   {
    "company": "Gambit Security",
@@ -176,6 +176,19 @@
    "job_url": "https://jobs.ashbyhq.com/cosuno/cef58f9d-3b4c-49b4-a343-83c17adee058"
   },
   {
+   "company": "Chainguard",
+   "slug": "chainguard",
+   "draft_id": "r5458329722104495381",
+   "note": "Email 1 to liz.egan@chainguard.dev (Liz Egan, CMO; Hunter verified 2026-12-01, 100). Sends Wed 2 Dec 09:15 ET unless the sponsor says hold.. Scheduled Wed 2 Dec 09:15 ET once you confirm the address",
+   "links": {
+    "report": "https://claude.ai/artifact/XpyTBedDY5Woh7hr2PWkgf",
+    "action_plan": "https://claude.ai/artifact/X22bCLxMf9dEqYqCs6psJy",
+    "scope": "https://claude.ai/artifact/3JftX8Hzm26Za6JahCswGH",
+    "story": "https://claude.ai/artifact/NEGsDDE9m2fTPCUNtQ6moV"
+   },
+   "job_url": "https://job-boards.greenhouse.io/chainguard/jobs/4726046006"
+  },
+  {
    "company": "Synthesia",
    "slug": "synthesia",
    "draft_id": "r-1076424249237753404",
@@ -244,28 +257,11 @@
  "next_runs": {
   "running": [
    {
-    "slug": "chainguard",
-    "company": "Chainguard",
-    "status": "running",
-    "label": "Running",
-    "position": null,
-    "track": "job",
-    "role": "Sr. Growth Marketing Manager, AI Discovery",
-    "location": "United States - Remote",
-    "job_url": "https://job-boards.greenhouse.io/chainguard/jobs/4726046006",
-    "links": {},
-    "fit": null,
-    "why": "Chainguard ($3.5B, Series D Apr 2025, ARR 7x in FY25) is hiring a Sr. Growth Marketing Manager to 'run Chainguard's SEO program end to end' and get ChatGPT, Claude, Perplexity, Gemini and coding agents to recommend Chainguard. Hardened\u2026",
-    "stage": null
-   }
-  ],
-  "queue": [
-   {
     "slug": "supabase",
     "company": "Supabase",
-    "status": "approved_waiting",
-    "label": "Gate approved, waiting its turn",
-    "position": 1,
+    "status": "released",
+    "label": "Running (gate approved)",
+    "position": null,
     "track": "job",
     "role": "Growth Manager, GEO / AEO",
     "location": "Remote, AMER (Ashby: isRemote true, workplaceType Remote, no secondary locations); full-time; compensation not displayed",
@@ -282,13 +278,15 @@
     },
     "why": "Open-source Postgres backend platform (~350-400 people, $500M Series F at $10B pre-money, June 2026) hiring a fully remote AMER 'Growth Manager, GEO / AEO' that is ~90% GEO/AEO/SEO work, workable from LATAM. Caution: a $10B category\u2026",
     "stage": null
-   },
+   }
+  ],
+  "queue": [
    {
     "slug": "colossyan",
     "company": "Colossyan",
     "status": "queued",
     "label": "Released, waiting its turn",
-    "position": 2,
+    "position": 1,
     "track": "job",
     "role": "SEO Manager",
     "location": "London (hybrid); UK visa sponsorship offered",
@@ -303,7 +301,7 @@
     "company": "Cognition",
     "status": "approved_waiting",
     "label": "Gate approved, waiting its turn",
-    "position": 3,
+    "position": 2,
     "track": "job",
     "role": "SEO & AEO",
     "location": "San Francisco",
@@ -318,7 +316,7 @@
     "company": "DealHub",
     "status": "queued",
     "label": "Released, waiting its turn \u00b7 SEO-job backlog: 2 a week among the scout picks",
-    "position": 4,
+    "position": 3,
     "track": "job",
     "role": "Senior SEO & GEO Specialist",
     "location": "Holon, Israel (per DealHub careers page and Comeet)",
@@ -333,7 +331,7 @@
     "company": "Amenitiz",
     "status": "queued",
     "label": "Released, waiting its turn \u00b7 SEO-job backlog: 2 a week among the scout picks",
-    "position": 5,
+    "position": 4,
     "track": "job",
     "role": "Senior SEO & AI Search",
     "location": "Barcelona (office-based)",
@@ -348,7 +346,7 @@
     "company": "Payhawk",
     "status": "approved_waiting",
     "label": "Gate approved, waiting its turn \u00b7 SEO-job backlog: 2 a week among the scout picks",
-    "position": 6,
+    "position": 5,
     "track": "job",
     "role": "SEO Manager",
     "location": "Sofia (office 4 days/week, 5 during probation)",
@@ -363,7 +361,7 @@
     "company": "Pump.co",
     "status": "queued",
     "label": "Released, waiting its turn \u00b7 SEO-job backlog: 2 a week among the scout picks",
-    "position": 7,
+    "position": 6,
     "track": "job",
     "role": "SEO/AEO Manager",
     "location": "San Francisco, on-site 5 days a week",
@@ -378,7 +376,7 @@
     "company": "Buildots",
     "status": "queued",
     "label": "Released, waiting its turn",
-    "position": 8,
+    "position": 7,
     "track": "prospect",
     "role": null,
     "location": null,
@@ -398,7 +396,7 @@
     "company": "Daylight Security",
     "status": "queued",
     "label": "Released, waiting its turn",
-    "position": 9,
+    "position": 8,
     "track": "prospect",
     "role": null,
     "location": null,
@@ -418,7 +416,7 @@
     "company": "Pliant",
     "status": "queued",
     "label": "Released, waiting its turn",
-    "position": 10,
+    "position": 9,
     "track": "prospect",
     "role": null,
     "location": null,

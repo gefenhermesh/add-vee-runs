@@ -1,0 +1,18 @@
+{
+  "industry": "software supply chain security (hardened container images, trusted open source packages)",
+  "stage": "late-stage private (Series D, ~$3.5B)",
+  "situation": "category_leader",
+  "size_band": "501-1000 (LinkedIn lists 843 employees)",
+  "geo": "US (Kirkland, WA; remote)",
+  "marketing_gating": "sales-led enterprise plus new self-serve (free Starter, $500/month Team since 2026-11-17)",
+  "trigger": "seo_job_post",
+  "finding_pattern": "losing_to_named_competitors",
+  "need": "Find the openings",
+  "recipient_role": "CMO",
+  "ask_track": "job_application",
+  "opener_type": "job_post",
+  "email_variant": "v7_need_feedback",
+  "image": "diagnosis_tiles",
+  "subject_style": "role + how ChatGPT sees the company",
+  "contact_verified": false
+}

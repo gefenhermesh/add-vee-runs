@@ -3,6 +3,10 @@
 The manager appends one line per tick. Cohort learning notes go under "## Cohorts".
 
 ## Ticks
+- 2026-12-01T08:34:41+00:00 mark chainguard done
+- 2026-12-01T08:34:41+00:00 draft chainguard
+- 2026-12-01T08:34:41+00:00 notify chainguard done
+- 2026-12-01T08:34:41+00:00 release_gate supabase
 - 2026-12-01T05:33:40+00:00 mark chainguard running
 - 2026-12-01T04:33:18+00:00 mark supabase waiting_gate
 - 2026-12-01T04:33:18+00:00 notify supabase gate
@@ -319,3 +323,4 @@ Queue: 400 longlist + 36 hand leads added or merged.
 - 2026-12-01T08:08:04Z sponsor: GC AI redraft + blog rerun. Email 1 redrafted without blog figures (persona bullet C-142, name-pairing C-211/C-188 replace the blog lines; narrative_check clean); draft r-6582441126314334397 (old r2653 deleted); sends Wed 2 Dec 09:00 PT (trig_01QPvhfgTC5fHWEqbaYyc6YW). Blog audit rerun after the reset: Mon 7 Dec 06:00Z (trig_017jvbgz8a2mTn9Ux9bqW3pG), ahead of Colossyan. followup_must_include on gc-ai; followup.py facts() passes it to every strategist.
 - 2026-12-01T08:14:22Z sponsor: schedule all ready mails. Hunter verified (100, deliverable) adit@reducto.ai, borys.khodan@synthesia.io, james.bradbury@cognism.com. html_body fix checked on 12 posts each: no change, blog figures stand. Redrafted to v5 (3d sentence + buying-role bullet: C-071, C-146, C-090), narrative_check clean; new drafts reducto r4001545942437964485, synthesia r-1076424249237753404, cognism r-920618201520837669 (old deleted). Thu 3 Dec: Synthesia 09:00 London, Cognism 09:30 London, YipitData 09:00 ET, Reducto 09:00 PT (4 cold that day; settings.send_capacity). Telnyx not schedulable (no deliverable address).
 - 2026-12-01T08:33:28Z board decisions applied: q-gcai-blog, verify-cognism/reducto/synthesia (done earlier this hour), verify-telnyx (andym@ undeliverable too).
+- 2026-12-01T08:34:41Z chainguard done: live check + pitch check clean; liz.egan@chainguard.dev Hunter 100; draft r5458329722104495381; sends Wed 2 Dec 09:15 ET (4th cold that day, capacity 4). supabase gate file pushed (2e225b93), session told to merge master (#48/#49), Focused depth.
