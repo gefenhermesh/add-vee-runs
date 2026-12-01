@@ -2273,6 +2273,53 @@
         "craig.cannon@supabase.io",
         "craig@supabase.io"
       ]
+    },
+    {
+      "slug": "aiven",
+      "company": "Aiven",
+      "domain": "aiven.io",
+      "status": "proposed",
+      "b2b": true,
+      "reason": "Late-stage Helsinki data-infrastructure unicorn (~400+ people, $100M+ ARR, Series D 2022) is hiring a Technical AEO Manager to own its visibility in AI answers and technical SEO, in a contest where Instaclustr's 'best managed Kafka/PostgreSQL' listicles and Confluent own category answers. Borderline startup fit (late-stage scale-up, not an incumbent) and the role is Ireland/hybrid, so the engagement/audit angle may land better than the application.",
+      "gating_rating": "seo_job_opening",
+      "features": {
+        "remote_hiring": "office",
+        "moment": "hiring_seo",
+        "industry": "data_ai_infra",
+        "stage": "series_c_plus",
+        "situation": "scaling",
+        "size_band": "201_1000",
+        "geo": "eu",
+        "marketing_gating": "sweet_spot",
+        "trigger": "job_post",
+        "finding_pattern": "unknown",
+        "recipient_role": "cmo_vp_marketing",
+        "ask_track": "job_application",
+        "opener_type": "their_words",
+        "email_variant": "v4_two_images",
+        "subject_style": "how_ai_sees_x",
+        "send_slot": "sun_thu_morning_local",
+        "contact_verified": "no",
+        "buying_journey": "committee",
+        "seo_need": "high"
+      },
+      "source": "scout",
+      "track": "seo_job",
+      "job": {
+        "title": "Technical AEO Manager",
+        "url": "https://careers.aiven.io/openings/4838352101",
+        "linkedin_url": "https://ie.linkedin.com/jobs/view/technical-aeo-manager-at-aiven-4495020742",
+        "source_url": "https://ie.linkedin.com/jobs/view/technical-aeo-manager-at-aiven-4495020742",
+        "posted": "2026-11-30",
+        "posted_note": "LinkedIn post ~2026-11-30/12-01 (Ireland). The same title was already on Aiven's board earlier: Duunitori (Finland) listing published 2026-10-19 (Helsinki); a Built In copy ('3 Locations', 'In-Office or Remote', 'lead SEO agencies') was removed 2026-11-05; aggregators also show an earlier 'SEO/AEO Manager' / 'SEO/AEO Specialist' (remote Ireland). So the role has been open 6+ weeks and was re-scoped/re-posted, now Ireland only.",
+        "location": "Ireland (careers board tag 'GTM Ireland Regular'; Aiven Ireland Ltd office in Cork, National Software Centre, Mahon). JD benefit: 'Balance work and life with our hybrid work policy'. No remote wording in the current JD.",
+        "open_checked": "2026-12-01T14:48:26+00:00",
+        "open_check_note": "jobs.py check-open (no --key) on https://careers.aiven.io/openings/4838352101: state open, post open, company_board null (Aiven's own careers site isn't a Greenhouse/Ashby board the script reads), careers_page_mentions_seo true. On the LinkedIn URL: state unknown (login wall). The role is also listed on careers.aiven.io (46 open roles) as 'Technical AEO Manager | Ireland', read 2026-12-01.",
+        "seniority": "manager-level hands-on IC (no reports): owns AI-answer visibility measurement (Peec, Ahrefs), commercial reporting (Omni, Salesforce), content structure for LLM retrieval, technical SEO roadmap for aiven.io, agent-journey insight, third-party presence, experimentation. Requires proven AEO results at a B2B tech brand, strong technical SEO, Python + LLM APIs.",
+        "reports_to": "not named. JD: IC in the Revenue Marketing team; weekly report 'to marketing and sales leadership'. Revenue Marketing's head (Director of Revenue Marketing, EMEA) is itself an open role; marketing is led by a VP of Marketing (unnamed; 'her' in the Marketing Ops JD) inside the GTM org under CRO Conor Forde. Likely line: Director of Revenue Marketing (vacant) -> VP Marketing (inferred).",
+        "seo_share_of_jd": "~100%: all 7 responsibilities are AEO/SEO/measurement work."
+      },
+      "priority": 1
     }
   ],
   "rules": {

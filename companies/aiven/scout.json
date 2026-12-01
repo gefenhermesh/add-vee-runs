@@ -1,0 +1,483 @@
+{
+ "scout_version": 6,
+ "company": "Aiven",
+ "domain": "aiven.io",
+ "slug": "aiven",
+ "scouted": "2026-12-01",
+ "b2b": true,
+ "track": "seo_job",
+ "job": {
+  "title": "Technical AEO Manager",
+  "url": "https://careers.aiven.io/openings/4838352101",
+  "linkedin_url": "https://ie.linkedin.com/jobs/view/technical-aeo-manager-at-aiven-4495020742",
+  "source_url": "https://ie.linkedin.com/jobs/view/technical-aeo-manager-at-aiven-4495020742",
+  "posted": "2026-11-30",
+  "posted_note": "LinkedIn post ~2026-11-30/12-01 (Ireland). The same title was already on Aiven's board earlier: Duunitori (Finland) listing published 2026-10-19 (Helsinki); a Built In copy ('3 Locations', 'In-Office or Remote', 'lead SEO agencies') was removed 2026-11-05; aggregators also show an earlier 'SEO/AEO Manager' / 'SEO/AEO Specialist' (remote Ireland). So the role has been open 6+ weeks and was re-scoped/re-posted, now Ireland only.",
+  "location": "Ireland (careers board tag 'GTM Ireland Regular'; Aiven Ireland Ltd office in Cork, National Software Centre, Mahon). JD benefit: 'Balance work and life with our hybrid work policy'. No remote wording in the current JD.",
+  "open_checked": "2026-12-01T14:48:26+00:00",
+  "open_check_note": "jobs.py check-open (no --key) on https://careers.aiven.io/openings/4838352101: state open, post open, company_board null (Aiven's own careers site isn't a Greenhouse/Ashby board the script reads), careers_page_mentions_seo true. On the LinkedIn URL: state unknown (login wall). The role is also listed on careers.aiven.io (46 open roles) as 'Technical AEO Manager | Ireland', read 2026-12-01.",
+  "seniority": "manager-level hands-on IC (no reports): owns AI-answer visibility measurement (Peec, Ahrefs), commercial reporting (Omni, Salesforce), content structure for LLM retrieval, technical SEO roadmap for aiven.io, agent-journey insight, third-party presence, experimentation. Requires proven AEO results at a B2B tech brand, strong technical SEO, Python + LLM APIs.",
+  "reports_to": "not named. JD: IC in the Revenue Marketing team; weekly report 'to marketing and sales leadership'. Revenue Marketing's head (Director of Revenue Marketing, EMEA) is itself an open role; marketing is led by a VP of Marketing (unnamed; 'her' in the Marketing Ops JD) inside the GTM org under CRO Conor Forde. Likely line: Director of Revenue Marketing (vacant) -> VP Marketing (inferred).",
+  "seo_share_of_jd": "~100%: all 7 responsibilities are AEO/SEO/measurement work."
+ },
+ "source_of_lead": "LinkedIn Ireland post 2026-11-30/12-01 handed over by the manager; confirmed on Aiven's own careers site (careers.aiven.io/openings/4838352101) 2026-12-01",
+ "reason": "Late-stage Helsinki data-infrastructure unicorn (~400+ people, $100M+ ARR, Series D 2022) is hiring a Technical AEO Manager to own its visibility in AI answers and technical SEO, in a contest where Instaclustr's 'best managed Kafka/PostgreSQL' listicles and Confluent own category answers. Borderline startup fit (late-stage scale-up, not an incumbent) and the role is Ireland/hybrid, so the engagement/audit angle may land better than the application.",
+ "gating_rating": "seo_job_opening",
+ "gating_note": "Hiring the AEO/technical SEO owner itself. Organic is already invested in: 552 blog URLs, 569 programmatic /tools pages (incl. 'kafka-vs-kinesis' style comparisons), own 'aiven-vs-confluent' and 'kafka-as-a-service-alternative' pages; an earlier version of the JD said the role would 'lead SEO agencies', and the current one asks for 'experience directing agency partners', so SEO is at least partly agency-run. No in-house SEO team found (couldn't verify on LinkedIn). Not a block on this route.",
+ "marketing_leadership": {
+  "status": "found (VP of Marketing exists, name couldn't verify)",
+  "who": [
+   {
+    "name": "(not identified)",
+    "role": "VP of Marketing (a woman per the Marketing Ops JD: 'primary business partner to our VP of Marketing ... challenge her thinking')",
+    "kind": "direct (role), couldn't verify (name)"
+   },
+   {
+    "name": "(vacant)",
+    "role": "Director of Revenue Marketing (EMEA), open role leading field, demand gen and digital specialists",
+    "kind": "direct"
+   },
+   {
+    "name": "Conor Forde",
+    "role": "Chief Revenue Officer (GTM org that Revenue Marketing sits in)",
+    "kind": "direct (aiven.io/about leadership list, accessed 2026-12-01)"
+   },
+   {
+    "name": "Ian Massingham",
+    "role": "CMO appointed June 2023 (press release); not on the current leadership list, likely gone",
+    "kind": "unverified / probably stale"
+   }
+  ],
+  "evidence": [
+   "careers.aiven.io/openings/4870465101 (Manager, Marketing Operations): VP of Marketing, 'her'",
+   "careers.aiven.io/openings/4951386101: Director of Revenue Marketing open",
+   "careers.aiven.io/openings/10000002390 (Growth Marketing Manager, Ireland, temporary cover): Revenue Marketing sits in GTM; growth lead on leave from Christmas",
+   "aiven.io/about leadership list 2026-12-01: CEO Oskari Saarenmaa, CRO Conor Forde, no marketing exec listed"
+  ]
+ },
+ "seo_team": {
+  "status": "couldn't verify",
+  "evidence": [
+   "JD makes the hire the owner of AEO + technical SEO; past JD copy says 'lead SEO agencies'",
+   "No SEO-titled employees checked (no Bright Data, no LinkedIn People tab)"
+  ]
+ },
+ "situation": {
+  "estimate": "Aiven (founded 2016, Helsinki HQ; offices in Berlin, Cork, London, Paris, Lisbon and more) runs managed open-source data infrastructure (Kafka, PostgreSQL, OpenSearch, ClickHouse, Valkey) on all major clouds. Last priced round: $210M Series D at $3B pre-money (May 2022, Eurazeo, BlackRock; ~$420M raised in total). It cut ~20% of staff in Jan 2023, passed $100M ARR in July 2025, and in 2026 is pushing into AI/agents (Runtime and DataHub launch Sept 2026, Flow AI acquisition July 2026, Bay Area presence). 46 open roles, 'global team of over 400 people' per its JDs. Marketing is being rebuilt around PLG + SLG: open Director of Revenue Marketing, Marketing Ops manager, PMM AI, Bay Area marketing lead, and this AEO role. A late-stage scale-up rather than an early startup; growth looks steady, not explosive (ARR Club claims +12% to $109M, unverified).",
+  "confidence": "medium"
+ },
+ "startup_fit": {
+  "verdict": "borderline but in: a private, VC-backed late-stage scale-up (unicorn), not an established incumbent of the Wix/monday/Check Point kind (all public or 1,000+ people). Size (~400-450) sits inside the jobs route's 'roughly up to 500 people' startup class; Supabase (350-400 people, $10B) was proposed on the same route. Against it: 10 years old, $100M+ ARR, no round since May 2022, 2023 layoffs, modest growth.",
+  "evidence": [
+   {
+    "claim": "'We're a global team of over 400 people' / 'over 400+ people'",
+    "kind": "direct",
+    "url": "https://careers.aiven.io/openings/4912951101",
+    "date": "accessed 2026-12-01"
+   },
+   {
+    "claim": "$210M Series D at $3B pre-money, led by Eurazeo, BlackRock",
+    "kind": "direct",
+    "url": "https://aiven.io/press/Aiven-raises-210M-to-invest-in-sustainable-open-source-cloud",
+    "date": "2022-05-11"
+   },
+   {
+    "claim": "surpassed $100M ARR",
+    "kind": "direct",
+    "url": "https://aiven.io/blog/aiven-surpasses-100m-arr",
+    "date": "2025-07-03"
+   },
+   {
+    "claim": "~20% layoffs",
+    "kind": "unverified (press)",
+    "url": "https://www.theregister.com/2023/01/23/aiven_layoffs",
+    "date": "2023-01-23"
+   },
+   {
+    "claim": "ARR $109M at 2026-03-31, +12%",
+    "kind": "unverified",
+    "url": "https://www.arr.club/aiven/aiven-arr-hit-109m",
+    "date": "2026-03-31"
+   },
+   {
+    "claim": "46 open roles",
+    "kind": "direct",
+    "url": "https://careers.aiven.io/",
+    "date": "2026-12-01"
+   }
+  ]
+ },
+ "trigger": {
+  "type": "job_post",
+  "detail": "Technical AEO Manager (Ireland) on Aiven's careers site; LinkedIn Ireland post ~2026-11-30; first seen on board copies 2026-10-19",
+  "date": "2026-11-30",
+  "source": "https://careers.aiven.io/openings/4838352101"
+ },
+ "fit_evidence": [
+  {
+   "claim": "buying_journey committee: developers evaluate, engineering leaders/CTOs decide on cost, reliability, scale (JD names both audiences); hybrid PLG + enterprise SLG motion",
+   "kind": "direct",
+   "url": "https://careers.aiven.io/openings/4951386101",
+   "date": "accessed 2026-12-01"
+  },
+  {
+   "claim": "JD: 'Developers and engineering leaders now find, compare and choose infrastructure through ChatGPT, Gemini, Claude, Perplexity and AI Overviews more than through a results page'",
+   "kind": "direct",
+   "url": "https://careers.aiven.io/openings/4838352101",
+   "date": "accessed 2026-12-01"
+  }
+ ],
+ "site_and_content": {
+  "sitemap": "aiven.io/sitemap.xml: 552 /blog, 569 /tools (programmatic: SQL tools, streaming-comparison pages like kafka-vs-kinesis), 76 /developer, 70 /press, 42 case studies, 40 webinars, 5 glossary",
+  "comparison_pages": "aiven-vs-confluent, kafka-as-a-service-alternative(-2), clickhouse-as-a-service-alternative; blog postgresql-vs-alloydb-omni etc.",
+  "craft_read": "A real organic program (programmatic tools, comparison pages, planned blog). Gaps are the JD's own: retrieval structure, entity markup, agent journey, third-party citations."
+ },
+ "blog_signal": {
+  "impression": "looks planned",
+  "reading": [
+   "developed blog: 495 posts under /blog/ (2018-11-23 to 2026-12-01)",
+   "3.2 in-body links to other posts on average, 10% of sampled posts with none",
+   "46% of posts in the 6 main topics (scattered)",
+   "blog taxonomy pages: category",
+   "3 hub-like posts (e.g. Inkless/KIP-1150 Kafka posts)",
+   "413 posts with lastmod in the last 12 months, median 1,239 words"
+  ],
+  "tool": "blog_sample.py aiven.io, 2026-12-01"
+ },
+ "jobs": {
+  "board": "careers.aiven.io (own site, Greenhouse IDs behind it; public Greenhouse API boards 'aiven' 404 on US, EU API host unreachable)",
+  "open_roles": 46,
+  "marketing_roles": [
+   "Technical AEO Manager (Ireland)",
+   "Director of Revenue Marketing (EMEA)",
+   "Growth Marketing Manager (Ireland, temporary)",
+   "Senior Field Marketing Manager (Ireland)",
+   "Manager, Marketing Operations (EMEA)",
+   "Product Marketing Manager AI (USA)",
+   "Bay Area Marketing Lead (SF, in-person)"
+  ]
+ },
+ "seo_need": {
+  "rating": "high",
+  "buyer_research": "Managed Kafka/Postgres/ClickHouse buyers research heavily: G2, Gartner Peer Insights, TrustRadius and PeerSpot compare Aiven vs Confluent/MSK; 'best managed Kafka service' and 'best managed PostgreSQL' listicles and 'X vs Y' pages abound; PLG signups plus enterprise deals with engineering-leader committees. Aiven's own JD says buyers now choose through AI answers.",
+  "competitors": [
+   {
+    "name": "NetApp Instaclustr",
+    "seo_investment": "very high: a large /education/ hub of 'best managed Kafka/PostgreSQL ... top N in 2026' listicles that dominate category searches (and .md copies for LLMs)",
+    "evidence_url": "https://www.instaclustr.com/education/apache-kafka/best-managed-kafka-solutions-top-10-services-in-2026/"
+   },
+   {
+    "name": "Confluent",
+    "seo_investment": "very high: blog plus /learn/ hub; tops managed-Kafka roundups",
+    "evidence_url": "https://www.confluent.io/learn/"
+   },
+   {
+    "name": "ClickHouse",
+    "seo_investment": "high: engineering resource guides on choosing a managed PostgreSQL provider, in 8 languages",
+    "evidence_url": "https://clickhouse.com/resources/engineering/choose-managed-postgresql-provider"
+   },
+   {
+    "name": "Redpanda",
+    "seo_investment": "high (active blog; inferred from cadence, not counted)",
+    "evidence_url": "https://www.redpanda.com/blog"
+   },
+   {
+    "name": "Neon / Supabase (managed Postgres)",
+    "seo_investment": "high (developer content, named in 'best PostgreSQL hosting 2026' lists)",
+    "evidence_url": "https://neon.com/blog"
+   }
+  ],
+  "serp_checks": [
+   {
+    "query": "best managed Kafka service 2026 (WebSearch, not Google)",
+    "top_results": [
+     "Instaclustr: best managed Apache Kafka tools top 5 in 2026",
+     "Instaclustr: best managed Kafka solutions top 10 in 2026",
+     "Instaclustr: best Kafka as a service platforms",
+     "slashdot managed hosting for Kafka",
+     "itechguides event streaming platforms"
+    ],
+    "date": "2026-12-01"
+   },
+   {
+    "query": "best managed PostgreSQL providers 2026 comparison (WebSearch)",
+    "top_results": [
+     "clickhouse.com postgres hosting startups 2026",
+     "clickhouse.com choose managed postgresql provider",
+     "dev.to RDS vs Supabase vs Neon",
+     "Instaclustr best managed PostgreSQL platforms",
+     "render.com choose managed postgresql provider"
+    ],
+    "date": "2026-12-01"
+   },
+   {
+    "query": "Aiven vs Confluent (WebSearch)",
+    "top_results": [
+     "cbinsights compare",
+     "G2 Aiven for Kafka vs Confluent",
+     "TrustRadius",
+     "Gartner Peer Insights",
+     "aiven.io/aiven-vs-confluent"
+    ],
+    "date": "2026-12-01"
+   },
+   {
+    "query": "Aiven alternatives managed Kafka PostgreSQL (WebSearch)",
+    "top_results": [
+     "slashdot comparisons",
+     "AWS Marketplace",
+     "sourceforge compare",
+     "Capterra Aiven for Kafka alternatives",
+     "aiven.io/kafka-as-a-service-alternative-2"
+    ],
+    "date": "2026-12-01"
+   }
+  ],
+  "cost_of_absence": "Competitors write the category's shortlists: Instaclustr's 'best managed Kafka/PostgreSQL in 2026' listicles and ClickHouse's 'choose a managed PostgreSQL provider' guides are what search and AI answers draw on, while Aiven's new AI/agent products (Runtime, DataHub, MCP) have to reach AI answers developers now use to choose infrastructure. Aiven doesn't appear in the PostgreSQL results checked.",
+  "why_not_yet": "agency_run: strong programmatic and comparison SEO built by marketing and SEO agencies (earlier JD: 'lead SEO agencies'); no in-house AEO/technical SEO owner, which this role fixes.",
+  "evidence": [
+   "careers.aiven.io JD 2026-12-01 (direct)",
+   "aiven.io sitemap 2026-12-01 (direct)",
+   "blog_sample 2026-12-01 (direct)",
+   "WebSearch results 2026-12-01 (direct, not Google)"
+  ]
+ },
+ "moment_read": {
+  "stage": "hiring_seo",
+  "why_now": "Aiven wants one hands-on owner for AI-answer visibility and technical SEO because its buyers now pick infrastructure through ChatGPT and AI Overviews. Rivals' listicles own the category answers, and the role has been open since at least mid-October and was re-posted, so it hasn't been easy to fill.",
+  "signals": [
+   {
+    "signal": "Technical AEO Manager JD: own AI answer visibility (Peec, Ahrefs), technical SEO roadmap, agent journey, third-party citations",
+    "source": "https://careers.aiven.io/openings/4838352101",
+    "date": "2026-11-30"
+   },
+   {
+    "signal": "Same title listed 2026-10-19 (Helsinki, Duunitori) and an In-Office-or-Remote copy removed 2026-11-05: open 6+ weeks, re-scoped to Ireland",
+    "source": "https://duunitori.fi/tyopaikat/tyo/technical-aeo-manager-scsom-20665718",
+    "date": "2026-10-19"
+   },
+   {
+    "signal": "Marketing rebuild: Director of Revenue Marketing, Marketing Ops manager, PMM AI and Growth Marketing cover roles open",
+    "source": "https://careers.aiven.io/",
+    "date": "2026-12-01"
+   },
+   {
+    "signal": "Instaclustr listicles dominate 'best managed Kafka service 2026'; ClickHouse guides dominate managed-Postgres choice queries",
+    "source": "https://www.instaclustr.com/education/apache-kafka/best-managed-kafka-solutions-top-10-services-in-2026/",
+    "date": "accessed 2026-12-01"
+   }
+  ],
+  "help_kind": "the role itself (Ireland/hybrid, so likely not open to a LATAM-based hire); otherwise an AI-search visibility audit or fractional AEO help until the role is filled, alongside their SEO agencies",
+  "confidence": "medium"
+ },
+ "work_fit": {
+  "hq": "Helsinki, Finland",
+  "offices": [
+   "Helsinki",
+   "Berlin",
+   "Cork",
+   "London",
+   "Paris",
+   "Lisbon",
+   "Bengaluru (team)",
+   "US (Bay Area presence being built)"
+  ],
+  "remote_policy": "JDs: 'Balance work and life with our hybrid work policy'; about page: 'headquartered in Helsinki, offices in major cities, and distributed team members in multiple remote locations'",
+  "open_roles_remote": "0 of 46 roles tagged remote on careers.aiven.io; all country-tagged (Finland, USA, Ireland, UK, Germany, France, Sweden, Israel, India, EMEA). This role: Ireland. An earlier copy said 'In-Office or Remote' (3 locations).",
+  "marketing_team": "Marketing under a VP of Marketing in the GTM org (CRO Conor Forde): Revenue Marketing (growth, field, demand gen, digital), Product Marketing, DevRel, Docs, Web Engineering; Marketing Ops in RevOps",
+  "contractor_signals": "yes: earlier JD 'lead SEO agencies' and 'managing specialized external consultants'; current JD bonus 'experience directing agency partners'",
+  "employee_rating": "low",
+  "consultant_rating": "medium",
+  "one_line": "Hybrid, office-based in Europe (role is Ireland/Cork); employee route from LATAM unlikely, but they already use SEO agencies, so an outside audit/consulting angle is plausible.",
+  "sources": [
+   "https://careers.aiven.io/",
+   "https://careers.aiven.io/openings/4838352101",
+   "https://aiven.io/about",
+   "https://builtin.com/job/seo-aeo-manager/9118433"
+  ],
+  "checked": "2026-12-01"
+ },
+ "reply_odds": {
+  "rating": "medium",
+  "why": "High need, an open role that is exactly this work, a funded $100M+ ARR company that can pay and already pays SEO agencies. But no named hiring manager (Director of Revenue Marketing vacant, VP Marketing unnamed), a 400+ person company where cold email is easier to ignore, and an Ireland/hybrid role the sponsor likely can't take from LATAM."
+ },
+ "brightdata_requests": 0,
+ "features": {
+  "industry": "data_ai_infra",
+  "stage": "series_c_plus",
+  "situation": "scaling",
+  "size_band": "201_1000",
+  "geo": "eu",
+  "marketing_gating": "sweet_spot",
+  "trigger": "job_post",
+  "finding_pattern": "unknown",
+  "recipient_role": "cmo_vp_marketing",
+  "ask_track": "job_application",
+  "opener_type": "their_words",
+  "email_variant": "v4_two_images",
+  "subject_style": "how_ai_sees_x",
+  "send_slot": "sun_thu_morning_local",
+  "contact_verified": "no",
+  "buying_journey": "committee",
+  "seo_need": "high",
+  "remote_hiring": "office",
+  "moment": "hiring_seo"
+ },
+ "contacts": [
+  {
+   "name": "VP of Marketing (name couldn't verify)",
+   "role": "Head of marketing; likely second-line manager of the role",
+   "email": null,
+   "email_verified": false,
+   "source": "https://careers.aiven.io/openings/4870465101 (accessed 2026-12-01)",
+   "recipient_rank": 1
+  },
+  {
+   "name": "Conor Forde",
+   "role": "Chief Revenue Officer (GTM org incl. Revenue Marketing; the role reports weekly to sales leadership)",
+   "email": null,
+   "email_verified": false,
+   "source": "https://aiven.io/about (accessed 2026-12-01)",
+   "recipient_rank": 2
+  },
+  {
+   "name": "Oskari Saarenmaa",
+   "role": "Co-founder and CEO",
+   "email": null,
+   "email_verified": false,
+   "source": "https://aiven.io/about (accessed 2026-12-01)",
+   "recipient_rank": 3
+  }
+ ],
+ "outreach_angle": {
+  "hook": "Their words: 'Developers and engineering leaders now find, compare and choose infrastructure through ChatGPT, Gemini, Claude, Perplexity and AI Overviews ... Your job is to make Aiven the answer they get.' Show who AI answers name for 'best managed Kafka' and 'managed PostgreSQL provider' (Instaclustr's and ClickHouse's guides shape them), plus the 495-post blog audit, as 'how I'd start in the role'.",
+  "source": "https://careers.aiven.io/openings/4838352101",
+  "date": "2026-11-30"
+ },
+ "sources": [
+  {
+   "url": "https://careers.aiven.io/openings/4838352101",
+   "date": "accessed 2026-12-01",
+   "kind": "direct",
+   "result": "Technical AEO Manager full JD, GTM Ireland Regular, hybrid policy, Revenue Marketing IC"
+  },
+  {
+   "url": "https://careers.aiven.io/",
+   "date": "accessed 2026-12-01",
+   "kind": "direct",
+   "result": "46 open roles with locations; none tagged remote"
+  },
+  {
+   "url": "https://ie.linkedin.com/jobs/view/technical-aeo-manager-at-aiven-4495020742",
+   "date": "2026-11-30",
+   "kind": "direct",
+   "result": "post given by manager; jobs.py check-open: unknown (login wall)"
+  },
+  {
+   "url": "https://careers.aiven.io/openings/4870465101",
+   "date": "accessed 2026-12-01",
+   "kind": "direct",
+   "result": "Manager, Marketing Operations: VP of Marketing ('her'), reports to Sr Director RevOps"
+  },
+  {
+   "url": "https://careers.aiven.io/openings/4951386101",
+   "date": "accessed 2026-12-01",
+   "kind": "direct",
+   "result": "Director of Revenue Marketing open (EMEA)"
+  },
+  {
+   "url": "https://careers.aiven.io/openings/10000002390",
+   "date": "accessed 2026-12-01",
+   "kind": "direct",
+   "result": "Growth Marketing Manager temp cover, Ireland; 'over 400+ people'"
+  },
+  {
+   "url": "https://careers.aiven.io/openings/4912951101",
+   "date": "accessed 2026-12-01",
+   "kind": "direct",
+   "result": "PMM AI; 'global team of over 400 people'"
+  },
+  {
+   "url": "https://aiven.io/about",
+   "date": "accessed 2026-12-01",
+   "kind": "direct",
+   "result": "leadership list (CEO Saarenmaa, CRO Forde, no marketing exec), offices incl. Cork"
+  },
+  {
+   "url": "https://aiven.io/press/Aiven-raises-210M-to-invest-in-sustainable-open-source-cloud",
+   "date": "2022-05-11",
+   "kind": "inferred",
+   "result": "Series D $210M at $3B pre-money (via search snippet, page not opened)"
+  },
+  {
+   "url": "https://aiven.io/blog/aiven-surpasses-100m-arr",
+   "date": "2025-07-03",
+   "kind": "direct",
+   "result": "surpassed $100M ARR"
+  },
+  {
+   "url": "https://www.theregister.com/2023/01/23/aiven_layoffs",
+   "date": "2023-01-23",
+   "kind": "unverified",
+   "result": "~20% layoffs (search snippet)"
+  },
+  {
+   "url": "https://www.arr.club/aiven/aiven-arr-hit-109m",
+   "date": "2026-03-31",
+   "kind": "unverified",
+   "result": "ARR $109M, +12% (paywalled aggregator)"
+  },
+  {
+   "url": "https://duunitori.fi/tyopaikat/tyo/technical-aeo-manager-scsom-20665718",
+   "date": "2026-10-19",
+   "kind": "unverified",
+   "result": "same title, Helsinki, published 19.10.2026"
+  },
+  {
+   "url": "https://builtin.com/job/seo-aeo-manager/9118433",
+   "date": "removed 2026-11-05",
+   "kind": "unverified",
+   "result": "earlier JD copy: 3 locations, In-Office or Remote, 'lead SEO agencies'"
+  },
+  {
+   "url": "https://aiven.io/sitemap.xml",
+   "date": "accessed 2026-12-01",
+   "kind": "direct",
+   "result": "552 blog, 569 tools, comparison/alternative pages"
+  },
+  {
+   "url": "https://aiven.io/blog (blog_sample.py)",
+   "date": "2026-12-01",
+   "kind": "direct",
+   "result": "495 posts, looks planned"
+  },
+  {
+   "url": "https://www.instaclustr.com/education/apache-kafka/best-managed-kafka-solutions-top-10-services-in-2026/",
+   "date": "accessed 2026-12-01",
+   "kind": "direct",
+   "result": "ranks top for 'best managed Kafka service 2026' (WebSearch); direct fetch 403"
+  },
+  {
+   "url": "https://clickhouse.com/resources/engineering/choose-managed-postgresql-provider",
+   "date": "accessed 2026-12-01",
+   "kind": "direct",
+   "result": "ranks for managed PostgreSQL provider queries (WebSearch)"
+  }
+ ],
+ "sources_tried_failed": [
+  "Greenhouse API boards-api.greenhouse.io/v1/boards/{aiven,aivenoy,aiven-oy,aivenio}: 404; boards-api.eu.greenhouse.io: proxy 502; Ashby 'aiven' 404; Lever 'aiven' 404 (the board is on careers.aiven.io)",
+  "LinkedIn guest jobPosting API for 4495020742: not run (permission denied in this session)",
+  "WebSearch for Aiven's current VP of Marketing name: not found (2020 VP Emma Paajanen and 2023 CMO Ian Massingham are probably stale)",
+  "instaclustr.com pages: 403 on direct fetch"
+ ],
+ "linkedin_checks_for_sponsor": [
+  "Who is Aiven's VP of Marketing now (female per JD)? Is the Director of Revenue Marketing filled?",
+  "Any SEO/AEO-titled employees at Aiven (team size)?"
+ ],
+ "open_questions": [
+  "Is the role open to remote/contract outside Ireland? An earlier copy said 'In-Office or Remote'.",
+  "Which SEO agencies does Aiven use?",
+  "Startup fit: late-stage unicorn, no round since 2022; the sponsor may judge it too mature."
+ ],
+ "proposed": "2026-12-01"
+}
