@@ -1,27 +1,6 @@
 {
- "updated_at": "2026-12-01T14:33:38+00:00",
+ "updated_at": "2026-12-01T15:31:15+00:00",
  "rows": [
-  {
-   "company": "Gambit Security",
-   "slug": "gambit-security",
-   "contact": "Morgan Cole",
-   "role": "VP Marketing",
-   "email": "morgan.cole@gambit.security",
-   "sent_at": "2026-11-24",
-   "followups_sent": 0,
-   "max_followups": 2,
-   "last_touch": "2026-11-24",
-   "next_due": "2026-11-30",
-   "state": "scheduled_send",
-   "action": "Follow-up drafted; sends Tue 1 Dec 10:30 ET unless a reply comes in",
-   "draft_id": "r-7218903664957711986",
-   "links": {
-    "report": "https://claude.ai/artifact/226w857Sn9pyFvWcBACAhy",
-    "action_plan": "https://claude.ai/artifact/B3QFKqoG7diPJFGiAvx5iv",
-    "story": "https://claude.ai/artifact/XfMydQkKNhnKxK3QTDezcP"
-   },
-   "job_url": null
-  },
   {
    "company": "glow.io",
    "slug": "glow-io",
@@ -119,6 +98,27 @@
    "links": {
     "report": "https://claude.ai/artifact/WnaB4ARiioYVbGQxyeeaEA",
     "action_plan": "https://claude.ai/artifact/HZ6kiRyE1q5De4NsYRi8eU"
+   },
+   "job_url": null
+  },
+  {
+   "company": "Gambit Security",
+   "slug": "gambit-security",
+   "contact": "Morgan Cole",
+   "role": "VP Marketing",
+   "email": "morgan.cole@gambit.security",
+   "sent_at": "2026-11-24",
+   "followups_sent": 1,
+   "max_followups": 2,
+   "last_touch": "2026-12-01",
+   "next_due": "2026-12-07",
+   "state": "scheduled",
+   "action": "Next step due 2026-12-07",
+   "draft_id": null,
+   "links": {
+    "report": "https://claude.ai/artifact/226w857Sn9pyFvWcBACAhy",
+    "action_plan": "https://claude.ai/artifact/B3QFKqoG7diPJFGiAvx5iv",
+    "story": "https://claude.ai/artifact/XfMydQkKNhnKxK3QTDezcP"
    },
    "job_url": null
   },
@@ -443,6 +443,26 @@
     "links": {},
     "fit": null,
     "why": "Belgian developer-security unicorn ($60M Series B at $1B, Jan 2026) hiring a Content Engineer whose JD is SEO work: programmatic SEO, AI content workflows, Google + AI search, technical SEO, internal linking, refreshing underperforming\u2026",
+    "stage": null
+   },
+   {
+    "slug": "aiven",
+    "company": "Aiven",
+    "status": "proposed",
+    "label": "Found, not released",
+    "position": null,
+    "track": "job",
+    "role": "Technical AEO Manager",
+    "location": "Ireland (careers board tag 'GTM Ireland Regular'; Aiven Ireland Ltd office in Cork, National Software Centre, Mahon). JD benefit: 'Balance work and life with our hybrid work policy'. No remote wording in the current JD.",
+    "job_url": "https://careers.aiven.io/openings/4838352101",
+    "links": {},
+    "fit": {
+     "employee_rating": "low",
+     "consultant_rating": "medium",
+     "one_line": "Hybrid, office-based in Europe (role is Ireland/Cork); employee route from LATAM unlikely, but they already use SEO agencies, so an outside audit/consulting angle is plausible.",
+     "checked": "2026-12-01"
+    },
+    "why": "Late-stage Helsinki data-infrastructure unicorn (~400+ people, $100M+ ARR, Series D 2022) is hiring a Technical AEO Manager to own its visibility in AI answers and technical SEO, in a contest where Instaclustr's 'best managed\u2026",
     "stage": null
    },
    {
