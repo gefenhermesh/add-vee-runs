@@ -42,7 +42,13 @@ QUERY = "search engine optimization"
 REGIONS = {"latam": "Latin America", "us": "United States", "europe": "Europe"}
 SEOJOBS = False   # sponsor, 2026-11-25: seojobs.com dropped from the daily run (paid pages; its posts reach LinkedIn,
 #                    where his own LinkedIn posts search finds them). Set True to read it again.
-MAX_DETAILS = 200          # 3 searches x 60 cards, before de-duplication
+MAX_DETAILS = 600          # detail pages opened per run (relevant titles only, after de-duplication)
+# Every page, newest first (sponsor, 2026-12-01: "sorting by date first, going over every page while filtering").
+# The search page LinkedIn serves to guests stops at 60 cards; the US remote search alone had 241+ posts in 24 hours
+# on 2026-11-30 (156 with SEO titles). The guest list API pages 10 at a time; read until a page is empty or adds
+# nothing new, capped at MAX_PAGES per region.
+PAGE_SIZE = 10
+MAX_PAGES = 60             # 600 cards per region, far above a normal day
 
 LATAM = r"latin america|latam|south america|central america|costa rica|the americas|americas|north and south america"
 POS = re.compile(rf"\b({LATAM}|worldwide|anywhere in the world|work from anywhere|globally remote|remote[- ]first,? global|"
@@ -181,9 +187,41 @@ def get(url, timeout=40):
         return r.read().decode("utf-8", "ignore")
 
 
-def search_url(region, window_s=86400):
-    return "https://www.linkedin.com/jobs/search?" + urllib.parse.urlencode(
-        {"keywords": QUERY, "location": REGIONS[region], "f_TPR": f"r{int(window_s)}", "f_WT": "2"})
+def search_url(region, window_s=86400, start=0):
+    """One page (10 cards) of the remote search, newest first (sortBy=DD)."""
+    return "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?" + urllib.parse.urlencode(
+        {"keywords": QUERY, "location": REGIONS[region], "f_TPR": f"r{int(window_s)}", "f_WT": "2",
+         "sortBy": "DD", "start": start})
+
+
+def title_relevant(p):
+    """An SEO or growth title, not junior, not in Asia: the only posts stored and opened."""
+    return bool((SEO_ROLE.search(p["title"]) or GROWTH_ROLE.search(p["title"])) and not JUNIOR.search(p["title"])
+                and not ASIA.search(p.get("location") or ""))
+
+
+def search_all(region, fetcher, max_pages=None):
+    """Every page of a region's search; returns (cards, pages read, error or None)."""
+    cards, ids, pages = [], set(), 0
+    for n in range(max_pages or MAX_PAGES):
+        got, last = None, None
+        for attempt in range(4):  # LinkedIn answers 429 to bursts; wait and try again
+            try:
+                got = jobs.parse(fetcher(search_url(region, start=n * PAGE_SIZE)), region)
+                break
+            except Exception as e:
+                last = e
+                time.sleep(15 * (attempt + 1))
+        if got is None:
+            return cards, pages, last
+        pages += 1
+        new = [c for c in got if c["job_id"] not in ids]
+        if not new:  # past the last page (empty) or the same page again
+            break
+        ids.update(c["job_id"] for c in new)
+        cards += new
+        time.sleep(3)
+    return cards, pages, None
 
 
 def description(page):
@@ -347,25 +385,24 @@ def fetch(now=None, fetcher=get, detail_fetcher=get, paid=None):
     known, keyset = seen()
     coverage, posts, all_ids = [], [], []
     for region in REGIONS:
-        got, last = None, None
-        for attempt in range(3):  # LinkedIn answers 429 to bursts; wait and try again
-            try:
-                got = jobs.parse(fetcher(search_url(region)), region)
-                break
-            except Exception as e:
-                last = e
-                time.sleep(30 * (attempt + 1))
-        if got is None:
+        got, pages, last = search_all(region, fetcher)
+        if not got and last is not None:
             coverage.append(f"linkedin_{region}_remote: FAILED ({type(last).__name__}: {last})")
             continue
-        coverage.append(f"linkedin_{region}_remote: {len(got)} posts")
-        time.sleep(5)
+        kept = 0
         for p in got:
             all_ids.append((p["job_id"], role_key(p)))
             if p["job_id"] in known or role_key(p) in keyset:  # the same role re-posted for many cities counts once
                 continue
             keyset.add(role_key(p))
+            if not title_relevant(p):  # filtered on the title before anything is opened or stored
+                continue
+            kept += 1
             posts.append({**p, "region": region})
+        coverage.append(f"linkedin_{region}_remote: {len(got)} posts over {pages} pages, {kept} new with SEO/growth titles"
+                        + (f"; stopped early ({type(last).__name__})" if last is not None else "")
+                        + ("; page cap reached, older posts may be missed" if pages >= MAX_PAGES else ""))
+        time.sleep(5)
     if not SEOJOBS:
         coverage.append("seojobs: not read (sponsor, 2026-11-25: the LinkedIn posts search covers it)")
     try:  # seojobs.com refuses plain requests; it goes through the capped Web Unlocker
@@ -393,8 +430,7 @@ def fetch(now=None, fetcher=get, detail_fetcher=get, paid=None):
         coverage.append(f"seojobs: FAILED ({type(e).__name__}: {str(e)[:120]})")
     for i, p in enumerate(posts):
         desc = ""
-        relevant = ((SEO_ROLE.search(p["title"]) or GROWTH_ROLE.search(p["title"])) and not JUNIOR.search(p["title"])
-                    and not ASIA.search(p.get("location", "")))
+        relevant = title_relevant(p)
         if p["region"] == "seojobs" and not SEO_ROLE.search(p["title"]):
             relevant = False  # seojobs pages are paid: growth titles there aren't opened
         if p["region"] != "seojobs" and relevant and i < MAX_DETAILS:
@@ -406,7 +442,7 @@ def fetch(now=None, fetcher=get, detail_fetcher=get, paid=None):
                 except Exception as e:
                     p["detail_error"] = str(e)[:80]
                     time.sleep(5 * (attempt + 1))
-            time.sleep(1.5)
+            time.sleep(2)
         elif p["region"] != "seojobs" and relevant:
             p["detail_error"] = "over the daily detail-page limit"
         # seojobs' Remote / Hybrid / In-Office label is filled by a collecting bot and can be wrong (a "full-time,

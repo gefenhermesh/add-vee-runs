@@ -108,6 +108,41 @@ class FetchAndDigest(unittest.TestCase):
         self.assertIn("Apply: https://", md)
 
 
+class PagingTest(unittest.TestCase):
+    def test_reads_every_page_newest_first_until_empty(self):
+        page = (FX / "li_seeker_latam_remote.html").read_text(errors="ignore")
+        cards = S.jobs.parse(page, "latam")
+        self.assertGreater(len(cards), 3)
+        urls = []
+
+        def fetcher(u):  # page 1 = the fixture, page 2 = the same cards (nothing new), then empty
+            urls.append(u)
+            return page if "start=0" in u or "start=10" in u else ""
+        S.time.sleep = lambda s: None
+        got, pages, err = S.search_all("latam", fetcher)
+        self.assertIsNone(err)
+        self.assertEqual(len(got), len({c["job_id"] for c in cards}))  # no duplicates across pages
+        self.assertEqual(pages, 2)  # stopped when a page added nothing new
+        self.assertIn("sortBy=DD", urls[0])
+        self.assertIn("seeMoreJobPostings", urls[0])
+
+    def test_page_cap(self):
+        n = iter(range(10 ** 6))
+
+        def fetcher(u):  # every page has a fresh card: the cap stops it
+            i = next(n)
+            return (f'<li><div data-entity-urn="urn:li:jobPosting:{i}"><h3 class="base-search-card__title">SEO Lead</h3>'
+                    f'<h4 class="base-search-card__subtitle">Acme</h4></div></li>')
+        S.time.sleep = lambda s: None
+        got, pages, err = S.search_all("us", fetcher, max_pages=5)
+        self.assertEqual((len(got), pages), (5, 5))
+
+    def test_title_filter(self):
+        self.assertTrue(S.title_relevant({"title": "Senior SEO Manager", "location": "United States"}))
+        self.assertFalse(S.title_relevant({"title": "Senior Data Analyst", "location": "United States"}))
+        self.assertFalse(S.title_relevant({"title": "SEO Intern", "location": "United States"}))
+
+
 if __name__ == "__main__":
     unittest.main()
 
