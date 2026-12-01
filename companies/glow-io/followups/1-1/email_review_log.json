@@ -1,0 +1,42 @@
+[
+  {
+    "round": 1,
+    "mode": "narrative (follow-up email, type T)",
+    "file": "followups/1-1/email.md",
+    "sha256": "d2cf59ae1a6f088f698e7c71c116923e0e98cbe81da1f6734d7b8ff16e03db6a",
+    "date": "2026-12-01T14:38:58+00:00",
+    "verdict": "APPROVE_WITH_PATCH",
+    "checks": [
+      "C-039, C-064, C-081 all CONFIRMED. 'ChatGPT recommends Harmonic' (C-064), cites harmonic.security/harmonic-vs-glow in the answer (C-039/C-081), and 'no comparison page of its own' (C-081) all match.",
+      "Quotes 'primarily an endpoint intelligence and software-control platform' and 'what employees and their AI agents are doing' appear verbatim in raw_slim/fullrun_ChatGPT.json (entry 28, the Glow vs Harmonic Security prompt = research.json prompts[26]). The email's attribution of the second quote follows C-081's CONFIRMED wording.",
+      "Asker: prompts[26] is persona P2 ('CIO / VP Engineering / Head of AI enablement'), and the prompt says 'give every employee AI assistants and coding agents within six months'. The description matches.",
+      "Trigger page fetched: dated Nov 24, 2026. 'At Glow, we define Shadow AI as any AI used outside the company's approved path, covering everything from the AI client to the model.' and 'Most of the industry defines Shadow AI as the use of AI tools that IT hasn't approved.' are both verbatim. The page is authored by Noam Kesten (JSON-LD author and byline), not Roi Tiger.",
+      "shot.jpg matches the 4 winners_tiles in action_plan_narrative.json word for word (sha 91407d36..., the hash after the approved patch in action_plan_narrative_review_log.json). Tiles 2 and 3 are tagged C-081 and C-083 (both CONFIRMED). Tiles 1 and 4 rest on content_inventory, as accepted at Action Plan review. It is a different image from email 1's findings.jpg and plan.jpg.",
+      "The close is word for word with {Company}=Glow, as the last paragraph before 'Best, Gefen'. There is no 'just following up' or similar phrasing, and the email opens with the trigger. Its point is a finding email 1 didn't use (email 1 used C-010 and C-090). Prose is about 170 words, with one image and one ask."
+    ],
+    "findings": [
+      {
+        "id": "F1",
+        "severity": "must_fix",
+        "issue": "'I read your post' says Roi (Co-founder & CEO, the recipient) wrote the post, but the byline and JSON-LD author are Noam Kesten. This is a misattribution, and the Never rule forbids inventing familiarity."
+      },
+      {
+        "id": "F2",
+        "severity": "should_fix",
+        "issue": "\"apps IT hasn't approved\" is in quotation marks but isn't the post's wording. The post says \"AI tools that IT hasn't approved\"."
+      }
+    ],
+    "patches": [
+      {
+        "file": "output/glow-io/followups/1-1/email.md",
+        "item": "paragraph 2 (line 3, first line after 'Hi Roi,')",
+        "field": "text",
+        "old": "I read your post on the four layers of Shadow AI. Drawing the line at any AI used outside the company's approved path, from the client all the way to the model, is far more useful than \"apps IT hasn't approved.\"",
+        "new": "I read Glow's post on the four layers of Shadow AI. Drawing the line at any AI used outside the company's approved path, from the client all the way to the model, is far more useful than \"AI tools that IT hasn't approved.\"",
+        "why": "F1: Noam Kesten wrote the post, not Roi. F2: the quoted words now match the post verbatim."
+      }
+    ],
+    "note": "email.md is Markdown, so apply_review_patch.py may not address it. If not, apply this single exact string replacement by hand and check that the resulting sha256 differs from the one recorded here.",
+    "summary": "Every research fact, quote, asker description, the image and the close check out. One exact fix is needed: the trigger post is credited to the recipient, but Noam Kesten wrote it, and one quoted phrase isn't verbatim. Approve once the patch is applied."
+  }
+]

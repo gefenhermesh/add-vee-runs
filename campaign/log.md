@@ -163,6 +163,7 @@ The manager appends one line per tick. Cohort learning notes go under "## Cohort
 - 2026-12-01T14:01:02+00:00 followup: help-scout/1 email1 sent to Chief Revenue Officer
 - 2026-12-01T14:33:38+00:00 followup: strategist started for glow-io/1 (session_01FkmvpNfQKSEbQWZdahikry)
 - 2026-12-01T15:31:14+00:00 followup: gambit-security/1 step 1 (V) sent
+- 2026-12-01T16:06:03+00:00 followup: glow-io/1 decision send T (Glow's Shadow AI definition vs ChatGPT picking Harmonic via Harmonic's own comparison page (C-039, C-064, C-081))
 
 ## Cohorts
 
@@ -336,3 +337,4 @@ Queue: 400 longlist + 36 hand leads added or merged.
 - 2026-12-01T14:33:38Z daily block: no replies or bounces (Bay, Vega, Gambit, Upwind, glow.io, Help Scout, Paddle). Help Scout e1 sent 14:01Z. glow.io strategist started session_01FkmvpNfQKSEbQWZdahikry (lean, usage warning). Jobs scout session_01FkmvpQZgL326nGT7MwRGNP.
 - 2026-12-01T15:31:14Z SENT gambit follow-up V (draft r-7218903664957711986, msg 1a2323b3172ac6ef) to morgan.cole@gambit.security; no reply beforehand.
 - 2026-12-01T15:33:14Z jobs scout done: seeker 7 apply, 2 maybe; proposed aiven (Technical AEO Manager, Ireland hybrid). Digest posted to the sponsor.
+- 2026-12-01T16:06:03Z glow strategist done: send T (Shadow AI post + Harmonic comparison, C-039/064/081), reviewer APPROVE_WITH_PATCH (applied by hand), narrative_check clean; scorecard REJECT round 1 (missing accuracy census, inconsistent cautioned labels) - not used, fix before follow-up 2. Draft r-7662481705543686487 reply in thread; sends Sun 6 Dec 09:00 Israel (trig_01RdEHvAPT4nbytFA9N7BaTa). CI red on campaign/glow-io: master merge kept the branch's test for retrieved_urls (bba18c02, never on master) without the code; test aligned with master, pushed. Open: retrieved_urls (ChatGPT search_sources) lives only on glow-io/gambit history - PR candidate.

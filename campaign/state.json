@@ -262,12 +262,16 @@
             4,
             5
           ],
-          "steps": [],
-          "status": "active",
-          "pending": {
-            "session_id": "session_01FkmvpNfQKSEbQWZdahikry",
-            "started_at": "2026-12-01T14:33:38+00:00"
-          }
+          "steps": [
+            {
+              "n": 1,
+              "type": "T",
+              "decided_at": "2026-12-01T16:06:03+00:00",
+              "draft_id": "r-7662481705543686487",
+              "reason": "Glow's Shadow AI definition vs ChatGPT picking Harmonic via Harmonic's own comparison page (C-039, C-064, C-081)"
+            }
+          ],
+          "status": "active"
         }
       ]
     },
@@ -2633,6 +2637,14 @@
       "trigger_id": "trig_01JX4FmjBJZYmf8EiXRKF3SG",
       "condition": "met: address verified by Hunter 2026-12-01",
       "to": "adit@reducto.ai"
+    },
+    {
+      "slug": "glow-io",
+      "kind": "followup",
+      "send_at": "2026-12-06T07:00:00Z",
+      "local": "Sun 6 Dec 09:00 Israel",
+      "trigger_id": "trig_01RdEHvAPT4nbytFA9N7BaTa",
+      "to": "roi@glow.io"
     }
   ],
   "open_questions": [

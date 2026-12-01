@@ -1,0 +1,34 @@
+{
+  "decision": "send",
+  "type": "T",
+  "to": {
+    "name": "Roi Tiger",
+    "role": "Co-founder & CEO",
+    "email": "roi@glow.io",
+    "email_status": "unverified (address pattern; the person is verified as CEO in brief.json contacts, the address itself was never verified)"
+  },
+  "send_on": "2026-12-06",
+  "wait_until": null,
+  "angle": "Glow's new Shadow AI definition (Nov 24 post) is the argument ChatGPT's Glow-vs-Harmonic answer is missing; today ChatGPT recommends Harmonic by citing Harmonic's own 'Harmonic vs Glow' page.",
+  "why": "Email 1 (Nov 25) led with the 0-of-68 blind result and Gemini's ISO 27001 mix-up; no reply, 0 follow-ups so far, no sign of moving away from the problem. Since then Glow published 'Beyond Unapproved Apps: The Four Layers of Shadow AI' (Nov 24, just before email 1 went out) and SPARC, an open AI-agent risk framework (Nov 30): the company is actively defining its category's language. That ties directly to a CONFIRMED finding email 1 didn't use: on the Glow-vs-Harmonic question ChatGPT recommends Harmonic, cites harmonic.security/harmonic-vs-glow and adopts its framing of Glow as an endpoint/software-control platform, while Glow publishes no comparison page of its own (C-039, C-064, C-081). A trigger beats the default V here because the news makes one finding timely and specific to them; V's full-engagement bullets stay available for the second follow-up. The Conversation Scorecard was built for this thread as the doc asks for older threads (42 ChatGPT conversations, 21 SC- claims), but its first review was a REJECT (a missed factual error and inconsistent 'cautioned' labels), so nothing from it goes in this email; once fixed it is the natural exhibit for the second follow-up (V or N). Learning: 7 sent, 0 settled, so it carried no weight. Send Sunday Dec 6 (Israel work week starts Sunday; Hanukkah starts the evening of Dec 4 but is a working holiday).",
+  "evidence": [
+    "C-039",
+    "C-064",
+    "C-081",
+    "https://www.glow.io/blogs/beyond-unapproved-apps-the-four-layers-of-shadow-ai (2026-11-24)",
+    "https://www.glow.io/blogs/sparc-an-open-framework-for-ai-agent-risk (2026-11-30, context only)",
+    "image: Action Plan 'What winners have that Glow doesn't, yet' tiles (C-081, C-083)"
+  ],
+  "subject": null,
+  "image": "shot.jpg",
+  "scorecard": {
+    "built": "scorecard_claims.json (claims stage only)",
+    "review": "REJECT round 1 (15 of 21 DISPUTED: missing accuracy census, inconsistent 'cautioned' stances); not published, not used in this email",
+    "used_in_email": false
+  },
+  "checks": {
+    "narrative_check": "clean",
+    "reviewer": "APPROVE_WITH_PATCH applied (by hand: apply_review_patch.py has no review-log mapping for email.md; exact replacement from email_review_log.json round 1)"
+  },
+  "notes": "Trigger post's byline is Noam Kesten, so the email says 'Glow's post'. Email address roi@glow.io is still unverified."
+}
