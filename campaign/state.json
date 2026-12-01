@@ -261,7 +261,11 @@
             5
           ],
           "steps": [],
-          "status": "active"
+          "status": "active",
+          "pending": {
+            "session_id": "session_01FkmvpNfQKSEbQWZdahikry",
+            "started_at": "2026-12-01T14:33:38+00:00"
+          }
         }
       ]
     },
