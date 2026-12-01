@@ -1,6 +1,6 @@
 {
-  "stage": "waiting_gate_1_2",
-  "ts": "2026-12-01T03:13:16Z",
-  "note": "Loop A approved (round 2 + patch); Gate 1-2 presented, Scope & Prompts published",
+  "stage": "loop_b",
+  "ts": "2026-12-01T04:34:33Z",
+  "note": "Gate 1-2 approved by sponsor (via manager); Stage 3-4 ChatGPT collection starting",
   "branch": "campaign/chainguard"
 }
