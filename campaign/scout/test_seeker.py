@@ -172,6 +172,13 @@ class PagingTest(unittest.TestCase):
         day = json.loads((tmp / "2026-11-24.json").read_text())
         self.assertTrue(any("dropped" in c for c in day["coverage"]))
 
+    def test_growth_titles_only_in_latam(self):
+        self.assertTrue(S.worth_opening({"title": "Growth Marketing Manager", "region": "latam", "location": "Mexico"}))
+        self.assertFalse(S.worth_opening({"title": "Growth Marketing Manager", "region": "us", "location": "United States"}))
+        self.assertFalse(S.worth_opening({"title": "Content Marketing Manager", "region": "europe", "location": "Spain"}))
+        self.assertTrue(S.worth_opening({"title": "Senior SEO Manager", "region": "europe", "location": "Spain"}))
+        self.assertFalse(S.worth_opening({"title": "SEO Intern", "region": "us", "location": "United States"}))
+
     def test_open_order(self):
         ps = [{"title": "Growth Marketer", "region": "europe"}, {"title": "Growth Marketer", "region": "latam"},
               {"title": "SEO Manager", "region": "europe"}]

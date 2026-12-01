@@ -213,6 +213,17 @@ def title_relevant(p):
                 and not ASIA.search(p.get("location") or ""))
 
 
+# Growth titles only where they pay off (sponsor, 2026-12-01, the scout's recommendation): on 2026-12-01 LATAM growth
+# titles gave 4 to apply out of 85 opened, US 0 of 5, and European ones rarely fit (office, local language, EU
+# residence). US and European growth titles are dropped on the title; SEO titles are opened in every region.
+GROWTH_REGIONS = {"latam"}
+
+
+def worth_opening(p):
+    """Stored and opened: an SEO title anywhere, or a growth title in GROWTH_REGIONS (not junior, not Asia)."""
+    return title_relevant(p) and bool(SEO_ROLE.search(p["title"]) or p.get("region") in GROWTH_REGIONS)
+
+
 def search_all(region, fetcher, max_pages=None):
     """Every page of a region's search; returns (cards, pages read, error or None)."""
     cards, ids, pages = [], set(), 0
@@ -408,11 +419,12 @@ def fetch(now=None, fetcher=get, detail_fetcher=get, paid=None):
             if p["job_id"] in known or role_key(p) in keyset:  # the same role re-posted for many cities counts once
                 continue
             keyset.add(role_key(p))
-            if not title_relevant(p):  # filtered on the title before anything is opened or stored
+            if not worth_opening(p):  # filtered on the title before anything is opened or stored
                 continue
             kept += 1
             posts.append({**p, "region": region})
-        coverage.append(f"linkedin_{region}_remote: {len(got)} posts over {pages} pages, {kept} new with SEO/growth titles"
+        coverage.append(f"linkedin_{region}_remote: {len(got)} posts over {pages} pages, {kept} new to open"
+                        + (" (SEO and growth titles)" if region in GROWTH_REGIONS else " (SEO titles only)")
                         + (f"; stopped early ({type(last).__name__})" if last is not None else "")
                         + ("; page cap reached, older posts may be missed" if pages >= MAX_PAGES else ""))
         time.sleep(5)
@@ -452,6 +464,8 @@ def fetch(now=None, fetcher=get, detail_fetcher=get, paid=None):
     if pending.exists():
         for q in json.loads(pending.read_text() or "[]"):
             age = (now - dt.datetime.fromisoformat(q.get("queued_at", now.isoformat()))).days
+            if not worth_opening(q):  # waiting from before the growth-region rule
+                continue
             if age > PENDING_MAX_DAYS:
                 dropped_old += 1
             else:
