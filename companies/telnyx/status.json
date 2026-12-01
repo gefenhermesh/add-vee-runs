@@ -1,6 +1,6 @@
 {
-  "stage": "report",
-  "ts": "2026-12-01T00:16:58Z",
-  "note": "Visibility Report published: https://claude.ai/artifact/RpZq6K5EJDt4kZwukKCsD5; scorecard review round 3 running",
+  "stage": "loop_c",
+  "ts": "2026-12-01T01:02:13Z",
+  "note": "Loop C: crawler done, blog read (92 focus posts), content-mapper building the plan",
   "branch": "campaign/telnyx"
 }
