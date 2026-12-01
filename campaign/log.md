@@ -313,3 +313,4 @@ Queue: 400 longlist + 36 hand leads added or merged.
 - 2026-12-01T03:28:50Z sponsor: cancel the repeat; ChatGPT only, one run per question. Engineer asked for a PR (CLAUDE.md 7a, loop-b.md, formulas, report limits). Chainguard told to collect run1 only.
 - 2026-12-01T03:41:01Z sponsor: 'Approve chainguard'. approved_waiting (Supabase's Loop A is running; one at a time); tick releases it when Supabase stops at its gate.
 - 2026-12-01T04:44:17Z sponsor: 'approve' (Supabase gate). approved_waiting; released when Chainguard finishes.
+- 2026-12-01T04:49:40Z sponsor: hold Colossyan and the rest (weekly usage). hold_new_work_until 2026-12-05T05:00Z; Supabase allow_during_hold (approved, runs after Chainguard). tick.py: under a hold only allow_during_hold companies are released/started.

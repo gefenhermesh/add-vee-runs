@@ -157,7 +157,8 @@ def plan(state, sessions, now):
         return actions  # audits need Bright Data: start nothing new until the sponsor resumes payment
     cap = state["settings"]["max_concurrent_running"]
     hold = state["settings"].get("hold_new_work_until")
-    if hold and now < parse(hold):
+    held = bool(hold and now < parse(hold))
+    if held and not any(p.get("allow_during_hold") and p.get("status") in ("approved_waiting", "queued") for p in state["prospects"]):
         return actions  # sponsor, 2026-11-25: weekly usage limit; release and start nothing until it renews
     # Manager's judgment, 2026-11-28: one audit at a time also means not piling up finished Loop As while the sponsor
     # hasn't answered their gates (each costs real usage). At most MAX_WAITING_GATES may wait; then nothing new starts.
@@ -170,7 +171,8 @@ def plan(state, sessions, now):
     # next: a gate-approved one is released (the manager writes its approval file), a queued one is started.
     # Ties and unranked companies fall back to priority, then gate-approval time.
     if state["settings"].get("one_at_a_time") and running < cap:
-        waiting = [p for p in state["prospects"] if p.get("status") in ("approved_waiting", "queued")]
+        waiting = [p for p in state["prospects"] if p.get("status") in ("approved_waiting", "queued")
+                   and (not held or p.get("allow_during_hold"))]  # sponsor, 2026-12-01: hold all but the ones let through
         if waiting:
             def key(p):
                 return (p.get("queue_rank") or 999, 0 if p.get("status") == "approved_waiting" else 1, -int(p.get("priority") or 0),

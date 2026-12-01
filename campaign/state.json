@@ -13,7 +13,8 @@
    "protected_through_rank": 5,
    "max_per_7d": 2,
    "why": "sponsor 2026-11-30: after #4 (Cognition), 1-2 SEO-job startups a week among the scout picks; Supabase inserted at #3 (sponsor 2026-11-30), so the protected head is now ranks 1-5 (through Cognition)"
-  }
+  },
+  "hold_new_work_until": "2026-12-05T05:00:00Z"
  },
  "prospects": [
   {
@@ -2217,7 +2218,8 @@
     "ts": "2026-12-01T04:44:17+00:00",
     "sponsor_words": "approve (Supabase Gate 1-2, situation read as is)",
     "order": 1
-   }
+   },
+   "allow_during_hold": true
   }
  ],
  "rules": {
