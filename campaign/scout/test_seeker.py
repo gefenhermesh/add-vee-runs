@@ -151,10 +151,32 @@ class PagingTest(unittest.TestCase):
         finally:
             S.DETAIL_BUDGET_S = budget
         self.assertEqual(posts, [])
-        self.assertTrue(any("left for the next run" in c for c in cov))
-        cov2, posts2 = S.fetch(now, fetcher=lambda u: page if "start=0" in u else "", detail_fetcher=lambda u: detail,
+        waiting = json.loads((tmp / "pending.json").read_text())
+        self.assertGreater(len(waiting), 0)  # kept, not lost
+        day = json.loads((tmp / "2026-11-24.json").read_text())
+        self.assertTrue(any("waiting for the next run" in c for c in day["coverage"]))
+        later = now + dt.timedelta(days=1)  # the next day's search no longer lists them: the waiting list does
+        cov2, posts2 = S.fetch(later, fetcher=lambda u: "", detail_fetcher=lambda u: detail,
                                paid=lambda u: ("", "dry_run"))
-        self.assertGreater(len(posts2), 0)  # picked up by the next run
+        self.assertEqual(len(posts2), len(waiting))
+        self.assertEqual(json.loads((tmp / "pending.json").read_text()), [])
+
+    def test_old_waiting_posts_are_dropped(self):
+        tmp = Path(tempfile.mkdtemp())
+        S.OUT, S.SEEN = tmp, tmp / "seen.jsonl"
+        (tmp / "pending.json").write_text(json.dumps([{"job_id": "1", "title": "SEO Lead", "company": "A",
+                                                       "region": "us", "queued_at": "2026-11-01T00:00:00+00:00"}]))
+        now = dt.datetime(2026, 11, 24, 12, tzinfo=dt.timezone.utc)
+        cov, posts = S.fetch(now, fetcher=lambda u: "", detail_fetcher=lambda u: "", paid=lambda u: ("", "x"))
+        self.assertEqual(posts, [])
+        day = json.loads((tmp / "2026-11-24.json").read_text())
+        self.assertTrue(any("dropped" in c for c in day["coverage"]))
+
+    def test_open_order(self):
+        ps = [{"title": "Growth Marketer", "region": "europe"}, {"title": "Growth Marketer", "region": "latam"},
+              {"title": "SEO Manager", "region": "europe"}]
+        self.assertEqual([p["region"] for p in sorted(ps, key=S.open_priority)], ["europe", "latam", "europe"])
+        self.assertEqual(sorted(ps, key=S.open_priority)[0]["title"], "SEO Manager")
 
     def test_title_filter(self):
         self.assertTrue(S.title_relevant({"title": "Senior SEO Manager", "location": "United States"}))

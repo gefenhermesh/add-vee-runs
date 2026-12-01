@@ -42,16 +42,26 @@ QUERY = "search engine optimization"
 REGIONS = {"latam": "Latin America", "us": "United States", "europe": "Europe"}
 SEOJOBS = False   # sponsor, 2026-11-25: seojobs.com dropped from the daily run (paid pages; its posts reach LinkedIn,
 #                    where his own LinkedIn posts search finds them). Set True to read it again.
-MAX_DETAILS = 600          # detail pages opened per run (relevant titles only, after de-duplication)
 # Every page, newest first (sponsor, 2026-12-01: "sorting by date first, going over every page while filtering").
 # The search page LinkedIn serves to guests stops at 60 cards; the US remote search alone had 241+ posts in 24 hours
 # on 2026-11-30 (156 with SEO titles). The guest list API pages 10 at a time; read until a page is empty or adds
 # nothing new, capped at MAX_PAGES per region.
 PAGE_SIZE = 10
 MAX_PAGES = 60             # 600 cards per region, far above a normal day
-# Opening posts is the slow part (LinkedIn slows bursts down). A run opens posts for at most DETAIL_BUDGET_S, SEO
-# titles first, then growth titles; posts it didn't reach aren't stored or marked seen, so the next run picks them up.
-DETAIL_BUDGET_S = 35 * 60
+# Opening posts is the slow part (LinkedIn slows bursts down): about 400 new SEO/growth titles a day at roughly
+# 10 s each. A run opens posts for at most DETAIL_BUDGET_S (inside the 2-hour background limit), in open_priority
+# order; the rest wait in seeker/pending.json and are opened first by the next run. Progress is saved every CHECKPOINT_EVERY posts.
+DETAIL_BUDGET_S = 100 * 60
+PENDING_MAX_DAYS = 7       # a post waiting longer than this is likely filled: dropped, and counted in the coverage
+CHECKPOINT_EVERY = 20
+DELAY_MIN, DELAY_MAX = 2.0, 30.0
+# Opening order (sponsor, 2026-12-01): SEO titles in every region, then growth titles where they pay off (LATAM gave
+# 4 to apply out of 85 on 2026-12-01; US and Europe growth titles rarely fit).
+GROWTH_ORDER = {"latam": 1, "us": 2, "europe": 3}
+
+
+def open_priority(p):
+    return 0 if SEO_ROLE.search(p["title"]) else GROWTH_ORDER.get(p.get("region"), 4)
 
 LATAM = r"latin america|latam|south america|central america|costa rica|the americas|americas|north and south america"
 POS = re.compile(rf"\b({LATAM}|worldwide|anywhere in the world|work from anywhere|globally remote|remote[- ]first,? global|"
@@ -431,28 +441,71 @@ def fetch(now=None, fetcher=get, detail_fetcher=get, paid=None):
         pass
     except Exception as e:
         coverage.append(f"seojobs: FAILED ({type(e).__name__}: {str(e)[:120]})")
-    posts.sort(key=lambda p: 0 if SEO_ROLE.search(p["title"]) else 1)  # SEO titles first; stable, so newest first within
-    t0, deferred = time.monotonic(), set()
-    for i, p in enumerate(posts):
+    # Everything found is recorded as seen now; what isn't opened this run waits in pending.json, so nothing is lost when
+    # the time budget runs out (sponsor, 2026-12-01: "make him cover all that there is everyday, without make it break").
+    with SEEN.open("a") as f:
+        for jid, role in dict(all_ids).items():
+            if jid not in known:
+                f.write(json.dumps({"job_id": jid, "role": role, "seen_at": now.isoformat(timespec="seconds")}) + "\n")
+    queue, dropped_old = [], 0
+    pending = OUT / "pending.json"
+    if pending.exists():
+        for q in json.loads(pending.read_text() or "[]"):
+            age = (now - dt.datetime.fromisoformat(q.get("queued_at", now.isoformat()))).days
+            if age > PENDING_MAX_DAYS:
+                dropped_old += 1
+            else:
+                queue.append(q)
+    ids = {q["job_id"] for q in queue}
+    for p in posts:
+        if p["job_id"] not in ids:
+            queue.append({**p, "queued_at": now.isoformat(timespec="seconds")})
+    queue.sort(key=open_priority)  # stable: newest first within each group
+    day = now.date().isoformat()
+    path = OUT / f"{day}.json"
+    old = json.loads(path.read_text()) if path.exists() else {"posts": [], "coverage": []}  # a later run adds to the day
+
+    def save(done, left, final=False):
+        cov = list(coverage)
+        if left:
+            cov.append(f"{len(left)} posts waiting for the next run (opened first then)"
+                       + ("" if final else "; run still in progress"))
+        if dropped_old:
+            cov.append(f"{dropped_old} waiting posts dropped (older than {PENDING_MAX_DAYS} days)")
+        path.write_text(json.dumps({"date": day, "coverage": old["coverage"] + cov, "posts": old["posts"] + done},
+                                   indent=1, ensure_ascii=False) + "\n")
+        pending.write_text(json.dumps(left, ensure_ascii=False) + "\n")
+
+    t0, done, delay, opened = time.monotonic(), [], 2.0, 0
+    for i, p in enumerate(queue):
+        if time.monotonic() - t0 > DETAIL_BUDGET_S:
+            save(done, queue[i:], final=True)
+            return coverage, done
+        p = dict(p)
+        p.pop("queued_at", None)
         desc = ""
         relevant = title_relevant(p)
-        if p["region"] != "seojobs" and relevant and time.monotonic() - t0 > DETAIL_BUDGET_S:
-            deferred.add(p["job_id"])  # out of time: left unseen for the next run
-            continue
         if p["region"] == "seojobs" and not SEO_ROLE.search(p["title"]):
             relevant = False  # seojobs pages are paid: growth titles there aren't opened
-        if p["region"] != "seojobs" and relevant and i < MAX_DETAILS:
-            for attempt in range(3):  # LinkedIn rate-limits bursts; back off and retry
+        if relevant and p["region"] != "seojobs" and foreign_language(p["title"]):
+            # decided from the title alone, nothing opened (a language he doesn't work in: a no in every region)
+            p["screen"] = {"lean": "skip", "why": ["title in a language other than English or Spanish"], "quotes": []}
+            p["apply_url"], p["excerpt"] = p.get("url"), ""
+            done.append(p)
+            continue
+        if p["region"] != "seojobs" and relevant:
+            for attempt in range(4):  # LinkedIn slows bursts down: pause longer after a refusal, speed up after calm
                 try:
                     desc = description(detail_fetcher(f"https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/{p['job_id']}"))
                     p.pop("detail_error", None)
+                    delay = max(DELAY_MIN, delay * 0.9)
                     break
                 except Exception as e:
                     p["detail_error"] = str(e)[:80]
-                    time.sleep(20 * (attempt + 1))  # a 429 needs a real pause, not a quick retry
-            time.sleep(2)
-        elif p["region"] != "seojobs" and relevant:
-            p["detail_error"] = "over the daily detail-page limit"
+                    delay = min(DELAY_MAX, delay * 2)
+                    time.sleep(delay * 4)
+            time.sleep(delay)
+            opened += 1
         # seojobs' Remote / Hybrid / In-Office label is filled by a collecting bot and can be wrong (a "full-time,
         # remote" post was labelled In-Office on 2026-11-24): never skip on it; read every relevant post itself
         # (sponsor, 2026-11-24). The label is kept in work_type for reference only.
@@ -467,23 +520,11 @@ def fetch(now=None, fetcher=get, detail_fetcher=get, paid=None):
         p["screen"] = screen(p, desc)
         p["apply_url"] = p.get("apply_link") or p.get("url")
         p["excerpt"] = desc[:600]
-    if deferred:
-        posts = [p for p in posts if p["job_id"] not in deferred]
-        coverage.append(f"time budget ({DETAIL_BUDGET_S // 60} min) reached: {len(deferred)} posts left for the next run")
-    day = now.date().isoformat()
-    path = OUT / f"{day}.json"
-    if path.exists():  # a second run the same day adds to that day's list instead of replacing it
-        old = json.loads(path.read_text())
-        posts_all, coverage_all = old["posts"] + posts, old["coverage"] + coverage
-    else:
-        posts_all, coverage_all = posts, coverage
-    path.write_text(json.dumps({"date": day, "coverage": coverage_all, "posts": posts_all}, indent=1,
-                               ensure_ascii=False) + "\n")
-    with SEEN.open("a") as f:
-        for jid, role in dict(all_ids).items():
-            if jid not in known and jid not in deferred:
-                f.write(json.dumps({"job_id": jid, "role": role, "seen_at": now.isoformat(timespec="seconds")}) + "\n")
-    return coverage, posts
+        done.append(p)
+        if opened and opened % CHECKPOINT_EVERY == 0:  # a killed run keeps what it had done
+            save(done, queue[i + 1:])
+    save(done, [], final=True)
+    return coverage, done
 
 
 BOARD_REGIONS = {"wellfound", "accel", "general_catalyst", "berlinstartupjobs", "telegram_il", "nextplay"}
