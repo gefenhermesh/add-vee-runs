@@ -335,3 +335,4 @@ Queue: 400 longlist + 36 hand leads added or merged.
 - 2026-12-01T14:01:08Z SENT help-scout email 1 to andrea@helpscout.com (draft r6512290521638598276, msg 1a231e88f1f43e4a, thread 1a2259107ef72e24); no reply beforehand. followup.py sent + learn.py add.
 - 2026-12-01T14:33:38Z daily block: no replies or bounces (Bay, Vega, Gambit, Upwind, glow.io, Help Scout, Paddle). Help Scout e1 sent 14:01Z. glow.io strategist started session_01FkmvpNfQKSEbQWZdahikry (lean, usage warning). Jobs scout session_01FkmvpQZgL326nGT7MwRGNP.
 - 2026-12-01T15:31:14Z SENT gambit follow-up V (draft r-7218903664957711986, msg 1a2323b3172ac6ef) to morgan.cole@gambit.security; no reply beforehand.
+- 2026-12-01T15:33:14Z jobs scout done: seeker 7 apply, 2 maybe; proposed aiven (Technical AEO Manager, Ireland hybrid). Digest posted to the sponsor.
