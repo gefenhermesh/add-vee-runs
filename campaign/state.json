@@ -996,9 +996,10 @@
       },
       "followup_must_include": {
         "what": "blog findings from the rerun blog audit (html_body.py fix): the blog's weakest topic and the overlapping posts, from the reviewer-approved rerun only",
-        "status": "waiting: blog audit rerun after the usage reset, Mon 7 Dec (trig_017jvbgz8a2mTn9Ux9bqW3pG)",
+        "status": "waiting: blog audit rerun running now (session_01FkmvpP99RvdWR6oEoUxQ3p, Fable, Focused depth); summary in output/gc-ai/blog_rerun_summary.json",
         "set": "2026-12-01"
-      }
+      },
+      "blog_rerun_session": "session_01FkmvpP99RvdWR6oEoUxQ3p"
     },
     {
       "slug": "reducto",
@@ -2658,12 +2659,5 @@
       ]
     }
   ],
-  "scheduled_work": [
-    {
-      "what": "rerun GC AI blog audit (fixed parser), for a follow-up",
-      "at": "2026-12-07T06:00:00Z",
-      "trigger_id": "trig_017jvbgz8a2mTn9Ux9bqW3pG",
-      "why": "sponsor 2026-12-01; runs ahead of Colossyan"
-    }
-  ]
+  "scheduled_work": []
 }
