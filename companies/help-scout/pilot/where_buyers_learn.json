@@ -1,0 +1,508 @@
+{
+  "cell": {"company": "Help Scout", "persona_id": "P3", "territory": "AI Agents for Customer Support"},
+  "persona_lens": [
+    "A free Slack/Discord community for support professionals where a director asks 'has anyone deployed an AI agent on a team our size?'",
+    "In-person support conferences and smaller summits where peers present real AI rollouts (and where AI-agent vendors sponsor)",
+    "Small, host-run podcasts by and for support leaders that interview practitioners about AI in the queue",
+    "Independent newsletters for support leaders (weekly tips, ops digests) rather than vendor blogs",
+    "Invite-only or gated peer groups for support leaders navigating the AI shift (Slack Connect channels, paid memberships)",
+    "Vendor-neutral or analyst benchmark surveys used to justify an AI plan to leadership (Gartner, peer surveys, 'state of AI support' reports)",
+    "Certification and training bodies that sell AI-in-support courses to managers and directors",
+    "Vertical operator events where support is run by ecommerce or SaaS ops people (DTC/Shopify events)",
+    "Competitor-run communities and user groups that double as education (Intercom Community user groups, vendor podcasts)",
+    "Comparison/'best AI for X' content hubs that evaluators land on while shortlisting tools",
+    "Practitioner forums where small-team founders and support leads vent and compare tools (Reddit, Hacker News)",
+    "Contact-centre trade publications and communities that cover AI agents for the wider service function"
+  ],
+  "sources": [
+    {
+      "name": "Support Driven (Slack community)",
+      "type": "community",
+      "url": "https://supportdriven.com/",
+      "famous": true,
+      "access": "open",
+      "stated_reach": "30,000+ customer support professionals (own homepage); Hive Index lists 10K on Slack",
+      "reach_source_url": "https://supportdriven.com/",
+      "evidence_level": "practitioners say they use it",
+      "evidence": [
+        {"url": "https://www.buzzsprout.com/2208836/episodes/19757230-the-future-of-customer-support-6-takeaways-from-support-driven-expo", "quote": "Priscilla and Buzzsprout support specialist Serena return from the Support Driven Expo in Chicago"},
+        {"url": "https://helpscout.com/webinar/conversation-corner-live", "quote": "members of the Help Scout team host 'Conversation Corner' at Support Driven Expo, where support professionals from all over the country and the globe sit down together"},
+        {"url": "https://supportdriven.com/", "quote": "The community dedicated to Customer Support as a career."}
+      ],
+      "live": {"latest": "2026-12-03", "url": "https://www.supportdriven.com/blog"},
+      "on_topic": {"quote_or_title": "Blog: 'Mattering in Times of AI' (2026-09-23); 'A Look Back at Support Driven Summit NYC 2026' (slug: beyond-ai-what-support-leaders-were-thinking-about, 2026-11-10)", "url": "https://www.supportdriven.com/blog"},
+      "competitors_present": [
+        {"competitor": "Pylon, Plain, Kustomer, Hiver, Duckie, Assembled (sponsors of SD events, see event entry)", "how": "event sponsors", "url": "https://www.supportdriven.com/chicago-expo-2026-tabs-content/sponsors"}
+      ],
+      "help_scout_present": [
+        {"how": "Help Scout team hosts 'Conversation Corner' at Support Driven Expo (page undated); not on any 2026 sponsor list checked", "url": "https://helpscout.com/webinar/conversation-corner-live"}
+      ],
+      "opportunity": "Help Scout already has goodwill here from Conversation Corner; bring a 2027 Conversation Corner session framed around 'deploying an AI agent on a 3-30 person team: what to test before go-live', which matches the community's practitioner-to-practitioner format."
+    },
+    {
+      "name": "Support Driven Summits and Expo (LA, Amsterdam, Chicago, New York 2026; NY Apr 2027)",
+      "type": "event",
+      "url": "https://www.supportdriven.com/support-driven-expo",
+      "famous": false,
+      "access": "paid",
+      "stated_reach": "24 events, 16 cities, 650+ speakers, 700+ talks (cumulative, homepage)",
+      "reach_source_url": "https://supportdriven.com/",
+      "evidence_level": "practitioners say they use it",
+      "evidence": [
+        {"url": "https://www.buzzsprout.com/2208836/episodes/19757230-the-future-of-customer-support-6-takeaways-from-support-driven-expo", "quote": "Priscilla and Buzzsprout support specialist Serena return from the Support Driven Expo in Chicago"},
+        {"url": "https://www.supportdriven.com/blog/the-final-speakers-for-support-driven-expo-chicago-2026-are-here", "quote": "Speakers include Jil McKinney, Director of Customer Support, Descript; Abby Armada, Senior Customer Support Manager, Flickr; Tamara Wall, Head of Support, Common Room"}
+      ],
+      "live": {"latest": "2026-10 (NY Summit 2026, Oct 27-29); NY Summit 2027 tickets on sale 2026-12-03", "url": "https://www.supportdriven.com/blog"},
+      "on_topic": {"quote_or_title": "Chicago Expo 2026 sessions: Vincent Chan (NorthOak) on core ingredients of effective AI agents; Zach Michel (Atlan) on AI-powered support agents that improve from every interaction; Sam Chandler (Kustomer) on when to build vs buy AI", "url": "https://www.supportdriven.com/blog/the-final-speakers-for-support-driven-expo-chicago-2026-are-here"},
+      "competitors_present": [
+        {"competitor": "Kustomer", "how": "Chicago Expo 2026 sponsor and two speakers (Kim Walker on AI governance, Sam Chandler on build vs buy AI)", "url": "https://www.supportdriven.com/chicago-expo-2026-tabs-content/sponsors"},
+        {"competitor": "Hiver", "how": "Chicago Expo 2026 sponsor", "url": "https://www.supportdriven.com/chicago-expo-2026-tabs-content/sponsors"},
+        {"competitor": "Plain", "how": "Chicago Expo 2026 sponsor; Plain solutions engineer speaker", "url": "https://www.supportdriven.com/chicago-expo-2026-tabs-content/sponsors"},
+        {"competitor": "Pylon", "how": "sponsor at LA Summit 2026 and Chicago Expo 2026", "url": "https://www.supportdriven.com/la-summit-2026-tabs-content/sponsors"},
+        {"competitor": "Duckie, Mosaic AI, Decimal (AI-agent startups)", "how": "sponsors", "url": "https://www.supportdriven.com/chicago-expo-2026-tabs-content/sponsors"}
+      ],
+      "help_scout_present": [],
+      "opportunity": "Answer the NY Summit 2027 call for presentations (opens 2027-01-04 per SD blog) with a customer-led talk (e.g. eCatholic or EasyBroker's support lead) on resolution-based billing and weekly AI-resolution tracking; the 2026 agendas are full of practitioner AI talks but no SMB-help-desk voice."
+    },
+    {
+      "name": "Customer Support Leaders (podcast and community, Charlotte Ward)",
+      "type": "podcast",
+      "url": "https://www.buzzsprout.com/786260",
+      "famous": false,
+      "access": "open",
+      "stated_reach": "'Trusted by 1000+ support professionals'; 'insights from 250+ peers'",
+      "reach_source_url": "https://customersupportleaders.com/",
+      "evidence_level": "built for this role, stated reach",
+      "evidence": [
+        {"url": "https://www.buzzsprout.com/786260", "quote": "Whether you're a CS leader now, or you aspire to be, this is the podcast for you!"},
+        {"url": "https://customersupportleaders.com/", "quote": "Trusted by 1000+ support professionals"}
+      ],
+      "live": {"latest": "2026-10-28", "url": "https://www.buzzsprout.com/786260/episodes/20224771-326-managing-without-managers-with-charlotte-ward"},
+      "on_topic": {"quote_or_title": "322: What Happens When AI Won't Solve 80% of Your Tickets (2026-09-30); 321: If Deflection Is Your AI Strategy, You're Behind the Curve (2026-09-23); 317: How AI is Reshaping Customer Support Tools (2026-08-26)", "url": "https://www.buzzsprout.com/786260/episodes"},
+      "competitors_present": [
+        {"competitor": "AptEdge (AI support vendor, not on rival list)", "how": "founder guest, ep. 322, discussing outcome-based and consumption pricing", "url": "https://www.buzzsprout.com/786260/episodes/20183432-322-what-happens-when-ai-won-t-solve-80-of-your-tickets-with-aakrit-prasad"},
+        {"competitor": "Kodif (AI support vendor, not on rival list)", "how": "VP of Solutions Craig Stoss guest, ep. 320", "url": "https://www.buzzsprout.com/786260/episodes"}
+      ],
+      "help_scout_present": [
+        {"how": "Help Scout's Mat Patterson guest on ep. 324 'Where do humans fit in the world of AI?' (2026-10-14); transcript: 'in a content role at Help Scout' for about a decade", "url": "https://www.buzzsprout.com/786260/episodes/20186275-324-where-do-humans-fit-in-the-world-of-ai-with-mat-patterson"}
+      ],
+      "opportunity": "Follow Mat Patterson's philosophy episode with a practitioner one: a Help Scout customer's support lead on what a $0.75-per-resolution agent actually resolved in month one, which directly answers the show's recent 'AI won't solve 80%' and 'deflection is not a strategy' thread."
+    },
+    {
+      "name": "Happy to Help: A Customer Support Podcast (Buzzsprout)",
+      "type": "podcast",
+      "url": "https://www.buzzsprout.com/2208836",
+      "famous": false,
+      "access": "open",
+      "stated_reach": null,
+      "reach_source_url": "",
+      "evidence_level": "practitioners say they use it",
+      "evidence": [
+        {"url": "https://www.buzzsprout.com/2208836", "quote": "A monthly podcast about customer support... for customer support professionals, support team leaders, and anyone working to improve customer experience (hosted by Buzzsprout's Head of Podcaster Success)"}
+      ],
+      "live": {"latest": "2026-11-10", "url": "https://www.buzzsprout.com/2208836"},
+      "on_topic": {"quote_or_title": "'Customer Support Is Changing, Here's What's Next' (2026-11-10); 'Practical Uses of AI in Customer Support with Craig Stoss' (2026-04-14)", "url": "https://www.buzzsprout.com/2208836/episodes/18972340-practical-uses-of-ai-in-customer-support-with-craig-stoss"},
+      "competitors_present": [
+        {"competitor": "Kodif (via Craig Stoss, not on rival list)", "how": "guest on AI episode", "url": "https://www.buzzsprout.com/2208836/episodes/18972340-practical-uses-of-ai-in-customer-support-with-craig-stoss"}
+      ],
+      "help_scout_present": [],
+      "opportunity": "The show is run by a small SaaS support team (Buzzsprout) for peers; offer a guest from a comparable small team using Help Scout's AI agent to talk through testing in private and auditing conversations before go-live."
+    },
+    {
+      "name": "AI for Customer Support Summit (Customer Success Collective / The Alliance), San Francisco and Boston",
+      "type": "event",
+      "url": "https://events.customersuccesscollective.com/location/supportsf/",
+      "famous": false,
+      "access": "paid",
+      "stated_reach": "100+ support pros (executive summary)",
+      "reach_source_url": "https://events.customersuccesscollective.com/location/supportsf/",
+      "evidence_level": "built for this role, stated reach",
+      "evidence": [
+        {"url": "https://events.customersuccesscollective.com/location/supportsf/", "quote": "Audience: customer support, service, and customer experience leaders ... '100+ support pros'"}
+      ],
+      "live": {"latest": "2026-09-22/23 SF edition (per search snippet); next: SF 2027-09-14/15, Boston 2027-10-26", "url": "https://events.customersuccesscollective.com/location/aisupport/speakers"},
+      "on_topic": {"quote_or_title": "Agenda themes: smart escalation in a hybrid support model; redesigning support workflows for human and AI collaboration; building trust with ethical AI frameworks", "url": "https://events.customersuccesscollective.com/location/supportsf/"},
+      "competitors_present": [
+        {"competitor": "Intercom", "how": "summit partner", "url": "https://events.customersuccesscollective.com/location/supportsf/"},
+        {"competitor": "Ada", "how": "summit partner", "url": "https://events.customersuccesscollective.com/location/supportsf/"},
+        {"competitor": "Helply (formerly Groove, SMB help desk)", "how": "headline partner", "url": "https://events.customersuccesscollective.com/location/supportsf/"},
+        {"competitor": "Hiver, Kustomer, Plain, Pylon, Duckie", "how": "summit partners", "url": "https://events.customersuccesscollective.com/location/supportsf/"},
+        {"competitor": "Pylon", "how": "speaker (Boston 2027) and community partner", "url": "https://events.customersuccesscollective.com/location/aisupport/speakers"}
+      ],
+      "help_scout_present": [],
+      "opportunity": "A speaking slot on 'smart escalation in a hybrid support model' fits Help Scout's escalation-with-context story exactly; Groove/Helply (an SMB help-desk rival) holds the headline slot, so the SMB angle is contested but Help Scout is absent."
+    },
+    {
+      "name": "2026 AI for Customer Support Leaders Report (Customer Success Collective with TeamSupport)",
+      "type": "survey/report",
+      "url": "https://customersuccesscollective.com/ai-for-customer-support-leaders",
+      "famous": false,
+      "access": "open",
+      "stated_reach": "Customer Success Collective: 13,000+ customer success professionals",
+      "reach_source_url": "https://customersuccesscollective.com/ai-for-customer-support-leaders",
+      "evidence_level": "built for this role, stated reach",
+      "evidence": [
+        {"url": "https://www.customersuccesscollective.com/ai-customer-support-leaders-survey/", "quote": "the first industry report to capture what's actually happening inside support leadership ... 'What's your real deflection rate, and how is it changing?'"}
+      ],
+      "live": {"latest": "2026 (report page live; search snippet gives August 2026 publication)", "url": "https://customersuccesscollective.com/ai-for-customer-support-leaders"},
+      "on_topic": {"quote_or_title": "Page summary: 88% of teams aren't deploying agentic AI yet; 80% have AI summaries in production but only 38% have predictive escalation; 20% have reduced headcount because of AI", "url": "https://customersuccesscollective.com/ai-for-customer-support-leaders"},
+      "competitors_present": [
+        {"competitor": "TeamSupport (help desk, not on rival list)", "how": "report partner", "url": "https://customersuccesscollective.com/ai-for-customer-support-leaders"}
+      ],
+      "help_scout_present": [],
+      "opportunity": "Offer anonymised Help Scout AI-resolution data by team size (3-30 seats) as a benchmark section for the 2027 edition; the report's own questions (real deflection rate) are what Help Scout's per-resolution billing measures."
+    },
+    {
+      "name": "Field Notes (Plain), newsletter turned Slack Connect channel for support leaders",
+      "type": "community",
+      "url": "https://fieldnotes.plain.com/",
+      "famous": false,
+      "access": "gated",
+      "stated_reach": null,
+      "reach_source_url": "",
+      "evidence_level": "likely",
+      "evidence": [
+        {"url": "https://fieldnotes.plain.com/", "quote": "Support leaders navigating the AI shift ... invite-only, readers request access"},
+        {"url": "https://fieldnotes.plain.com/field-notes-is-becoming-a-conversation/", "quote": "Field Notes is becoming a conversation ... Slack is where the conversation will happen. (first monthly theme: Build vs. Buy)"}
+      ],
+      "live": {"latest": "2026-04-14 (last newsletter post; activity moved to a Slack Connect channel)", "url": "https://fieldnotes.plain.com/field-notes-is-becoming-a-conversation/"},
+      "on_topic": {"quote_or_title": "'Who's validating the AI?' (2025-12-14); 'Your biggest AI challenge' (2026-01-14)", "url": "https://fieldnotes.plain.com/whos-validating-the-ai/"},
+      "competitors_present": [
+        {"competitor": "Plain (B2B support platform, not on rival list)", "how": "owner and host (Plain's head of community)", "url": "https://fieldnotes.plain.com/"}
+      ],
+      "help_scout_present": [],
+      "opportunity": "Not joinable without footprint; note it as evidence that rivals are building owned, invite-only peer rooms for AI-shift support leaders, a format Help Scout could run for SMB support leads."
+    },
+    {
+      "name": "CX Accelerator (non-profit Slack community)",
+      "type": "community",
+      "url": "https://www.cxaccelerator.com/",
+      "famous": false,
+      "access": "open",
+      "stated_reach": null,
+      "reach_source_url": "",
+      "evidence_level": "likely",
+      "evidence": [
+        {"url": "https://www.cxaccelerator.com/", "quote": "equip, encourage, and connect Customer Experience professionals at every stage of their career journey"}
+      ],
+      "live": {"latest": "footer 2018-2026; no dated post visible", "url": "https://www.cxaccelerator.com/"},
+      "on_topic": {"quote_or_title": "Not verified: the homepage names no AI channel; a third-party 2026 list (search snippet, page returned 403) says it has facilitator-led channels 'from AI and VoC to contact center operations'", "url": "https://cxaccelerator.com/channellist"},
+      "competitors_present": [],
+      "help_scout_present": [],
+      "opportunity": "Member counts and current activity unverified; check the channel list before investing. If live, a facilitator-friendly resource (an AI-agent go-live checklist) suits a volunteer-run community."
+    },
+    {
+      "name": "Customer Service Tip of the Week (Jeff Toister)",
+      "type": "newsletter",
+      "url": "https://www.toistersolutions.com/tips",
+      "famous": false,
+      "access": "open",
+      "stated_reach": "8,560 customer service pros",
+      "reach_source_url": "https://www.toistersolutions.com/tips",
+      "evidence_level": "built for this role, stated reach",
+      "evidence": [
+        {"url": "https://www.toistersolutions.com/tips", "quote": "Join 8,560 customer service pros."}
+      ],
+      "live": {"latest": "2026-08-10 (latest blog post)", "url": "https://www.toistersolutions.com/blog"},
+      "on_topic": {"quote_or_title": "Weak: latest tips/blog titles are not about AI; a search snippet (not read directly) cites a September 2026 episode promoting his book 'Human Service: The Skills AI Can't Replace'", "url": "https://podscan.fm/e/ep_b63pjk2yz3vdjwoa"},
+      "competitors_present": [],
+      "help_scout_present": [],
+      "opportunity": "Toister publishes small studies (e.g. 'Conversational phone greetings shorten calls by 16%'); Help Scout could offer data on when customers ask for a human after an AI answer, which fits his research-tip format and his AI-skeptic angle."
+    },
+    {
+      "name": "Support Leaders Newsletter and Live Chat with Jen Weaver podcast (Supportman)",
+      "type": "newsletter",
+      "url": "https://newsletter.supportman.io/",
+      "famous": false,
+      "access": "open",
+      "stated_reach": null,
+      "reach_source_url": "",
+      "evidence_level": "likely",
+      "evidence": [
+        {"url": "https://newsletter.supportman.io/", "quote": "Showcasing the tools and workflows top support leaders use to optimize their customer and team experience."}
+      ],
+      "live": {"latest": "2025-11-25 (FLAG: no activity in the last 12 months; likely dormant)", "url": "https://newsletter.supportman.io/archive"},
+      "on_topic": {"quote_or_title": "Ep. 17 'How to Use AI to Audit, Scale, and Train Your Team With Confidence' (2025-08-05)", "url": "https://www.buzzsprout.com/2433498/episodes/17614575-how-to-use-ai-to-audit-scale-and-train-your-team-with-confidence-episode-17"},
+      "competitors_present": [
+        {"competitor": "Intercom (indirect)", "how": "sponsor Supportman connects Intercom to Slack", "url": "https://www.buzzsprout.com/2433498/episodes"}
+      ],
+      "help_scout_present": [],
+      "opportunity": "Dormant since Nov 2025; low priority unless it restarts."
+    },
+    {
+      "name": "HDI 'Artificial Intelligence in the Support Organization' certification",
+      "type": "course",
+      "url": "https://thinkhdi.com/Education/Courses/Artificial-Intelligence-in-the-Support-Organization",
+      "famous": false,
+      "access": "paid",
+      "stated_reach": null,
+      "reach_source_url": "",
+      "evidence_level": "likely",
+      "evidence": [
+        {"url": "https://thinkhdi.com/Education/Courses/Artificial-Intelligence-in-the-Support-Organization", "quote": "Audience: Directors, managers, IT and operational strategists, and transformation project teams ... $1,799.00, two days live virtual"}
+      ],
+      "live": {"latest": "sessions scheduled Feb 18-19, 2027 through Dec 2027", "url": "https://thinkhdi.com/Education/Courses/Artificial-Intelligence-in-the-Support-Organization"},
+      "on_topic": {"quote_or_title": "Covers AI strategy and vision, business case development, implementation planning, change management and governance, and performance measurement (no explicit AI-agent module named)", "url": "https://thinkhdi.com/Education/Courses/Artificial-Intelligence-in-the-Support-Organization"},
+      "competitors_present": [],
+      "help_scout_present": [],
+      "opportunity": "HDI skews to IT service desks rather than 3-30 seat customer support; a lower priority, but a business-case template (cost per resolution vs per seat) could be offered as course material."
+    },
+    {
+      "name": "Gartner Customer Service & Support research (press releases, webinars)",
+      "type": "survey/report",
+      "url": "https://www.gartner.com/en/newsroom/press-releases/2026-11-04-gartner-survey-reveals-just-4-percent-of-customer-service-leaders-have-achieved-the-expected-roi-of-their-ai-initiatives",
+      "famous": true,
+      "access": "paid",
+      "stated_reach": null,
+      "reach_source_url": "",
+      "evidence_level": "built for this role, stated reach",
+      "evidence": [
+        {"url": "https://gartner.com/en/newsroom/press-releases/2026-02-18-gartner-survey-finds-ninety-one-percent-of-customer-service-leaders-under-pressure-to-implement-ai-in-2026", "quote": "Gartner Survey Finds 91% of Customer Service Leaders Under Pressure to Implement AI in 2026 (survey of 321 leaders)"}
+      ],
+      "live": {"latest": "2026-11-05", "url": "https://www.gartner.com/en/newsroom/press-releases/2026-11-05-gartner-survey-finds-21-percent-of-service-and-support-leaders-have-reduced-human-agent-headcount-because-of-ai"},
+      "on_topic": {"quote_or_title": "Webinar: 'AI Agents and Agentic AI: What Today's Service and Support Leaders Need to Know' (2026-10-21)", "url": "https://www.gartner.com/en/webinar/992537/1976066-ai-agents-and-agentic-ai-what-todays-service-and-support-leaders-need-to-know"},
+      "competitors_present": [],
+      "help_scout_present": [],
+      "opportunity": "Gartner's own headlines (only 4% hit expected AI ROI; usage-based pricing makes cost unclear; 87% want a human) are the objections P3 brings to the table; Help Scout content that cites and answers them is more useful than chasing Gartner coverage, which targets larger enterprises."
+    },
+    {
+      "name": "CX Today",
+      "type": "other",
+      "url": "https://www.cxtoday.com/tag/ai-agents/",
+      "famous": true,
+      "access": "open",
+      "stated_reach": null,
+      "reach_source_url": "",
+      "evidence_level": "likely",
+      "evidence": [
+        {"url": "https://www.cxtoday.com/contact-center/raw-and-unfiltered-8-reddit-communities-where-cx-professionals-keep-it-real-in-2025/", "quote": "CX Today runs its own subreddit, r/CXTodayCommunity, for contact center and conversational AI discussion (2025-01-06 article)"}
+      ],
+      "live": {"latest": "2026-12-03", "url": "https://www.cxtoday.com/tag/ai-agents/"},
+      "on_topic": {"quote_or_title": "'Contact Center AI Agent Buyer's Handbook: Choose the Right Platform' (2026-11-13); 'Ignite Wrapped: The Real CX Launch Was a Billing Model, Not an Agent' (2026-11-25)", "url": "https://www.cxtoday.com/tag/ai-agents/"},
+      "competitors_present": [
+        {"competitor": "Zendesk", "how": "featured articles ('Zendesk: Your AI Is Only as Good as Your Knowledge', 2026-08-12)", "url": "https://www.cxtoday.com/tag/ai-agents/"},
+        {"competitor": "Freshworks", "how": "research coverage (2026-08-21)", "url": "https://www.cxtoday.com/tag/ai-agents/"}
+      ],
+      "help_scout_present": [],
+      "opportunity": "CX Today is writing about AI-agent billing models (Nov 2026); pitch Help Scout's per-resolution pricing and its 'what counts as a resolution' definition as a contribution to that billing story."
+    },
+    {
+      "name": "Call Centre Helper",
+      "type": "other",
+      "url": "https://www.callcentrehelper.com/",
+      "famous": true,
+      "access": "open",
+      "stated_reach": "'The Largest Online Community for Contact Centre Professionals' (no number on homepage; a search snippet cites 185,000+ members)",
+      "reach_source_url": "https://www.callcentrehelper.com/",
+      "evidence_level": "built for this role, stated reach",
+      "evidence": [
+        {"url": "https://www.callcentrehelper.com/", "quote": "The Largest Online Community for Contact Centre Professionals ... running for over 20 years"}
+      ],
+      "live": {"latest": "2026-12-03", "url": "https://www.callcentrehelper.com/"},
+      "on_topic": {"quote_or_title": "'Why AI Email Triage Beats Channel Deflection'; webinar 'The Rise of Personal Agents'", "url": "https://www.callcentrehelper.com/"},
+      "competitors_present": [
+        {"competitor": "Five9, UJET, 8x8 (contact-centre vendors, not on rival list); Assembled", "how": "named/advertised on homepage", "url": "https://www.callcentrehelper.com/"}
+      ],
+      "help_scout_present": [],
+      "opportunity": "Contact-centre skew means a weaker fit for 3-30 seat teams; an email-first angle ('AI agents for email, not just chat') matches its 'AI email triage' coverage."
+    },
+    {
+      "name": "Intercom Community (Support Operations User Group, AI-Customer Service Knowledge Exchange, live events)",
+      "type": "community",
+      "url": "https://community.intercom.com/support-operations-56/welcome-to-the-support-operations-user-group-6659",
+      "famous": false,
+      "access": "open",
+      "stated_reach": null,
+      "reach_source_url": "",
+      "evidence_level": "likely",
+      "evidence": [
+        {"url": "https://community.intercom.com/support-operations-56/welcome-to-the-support-operations-user-group-6659", "quote": "launched January 2024 to explore support operations in an AI-driven world (per search summary of the welcome post)"}
+      ],
+      "live": {"latest": "2026-05-27 (event 'The AI Agent Era: A New Blueprint for Customer Service')", "url": "https://community.intercom.com/events/the-ai-agent-era-a-new-blueprint-for-customer-service-144"},
+      "on_topic": {"quote_or_title": "The AI Agent Era: A New Blueprint for Customer Service (27 May 2026); 2026 planning series on AI roles in support", "url": "https://community.intercom.com/events/the-ai-agent-era-a-new-blueprint-for-customer-service-144"},
+      "competitors_present": [
+        {"competitor": "Intercom/Fin", "how": "owner; also publishes 2026 Customer Service Transformation Report (2,400+ support teams)", "url": "https://community.intercom.com/product-updates/customer-service-transformation-report-2026-13729"}
+      ],
+      "help_scout_present": [],
+      "opportunity": "Not a place for Help Scout to appear; it shows Intercom turning its user community into AI-agent education for support ops roles, a role-education format Help Scout's Supportive content could match for SMB teams."
+    },
+    {
+      "name": "The Supportive (Help Scout's podcast, host Mat Patterson)",
+      "type": "podcast",
+      "url": "https://www.helpscout.com/resources/supportive-podcast",
+      "famous": false,
+      "access": "open",
+      "stated_reach": null,
+      "reach_source_url": "",
+      "evidence_level": "likely",
+      "evidence": [
+        {"url": "https://www.helpscout.com/resources/supportive-podcast", "quote": "Help Scout's monthly show for customer-centric leaders"}
+      ],
+      "live": {"latest": "S3E6 'Stop hiring for fit' (no dates shown on page)", "url": "https://www.helpscout.com/resources/supportive-podcast"},
+      "on_topic": {"quote_or_title": "S3E4 'Adopting AI in Customer Support (and Getting Laid Off)'; S1E1 'The Future of AI-Enhanced Support Teams'", "url": "https://www.helpscout.com/resources/supportive-podcast"},
+      "competitors_present": [],
+      "help_scout_present": [
+        {"how": "owner", "url": "https://www.helpscout.com/resources/supportive-podcast"}
+      ],
+      "opportunity": "Help Scout's own channel; no dates are shown and no recent episode is about choosing or deploying an AI agent; an episode series with SMB support leads on their AI-agent go-live would fill exactly P3's question."
+    },
+    {
+      "name": "eesel AI blog (Help Scout AI comparison and 'best AI for Help Scout' guides)",
+      "type": "other",
+      "url": "https://www.eesel.ai/blog/helpscout-ai-agent",
+      "famous": false,
+      "access": "open",
+      "stated_reach": null,
+      "reach_source_url": "",
+      "evidence_level": "likely",
+      "evidence": [
+        {"url": "https://www.eesel.ai/blog/helpscout-ai-agent", "quote": "The Help Scout AI page separates AI Answers for customers from Inbox Assistant for your team."}
+      ],
+      "live": {"latest": "2026-09-08 (last updated)", "url": "https://www.eesel.ai/blog/helpscout-ai-agent"},
+      "on_topic": {"quote_or_title": "'Help Scout AI agent: features, pricing, and a CLI alternative (2026)'; 'The best AI for Help Scout in 2026 (7 tools compared)'", "url": "https://www.eesel.ai/blog/best-ai-for-help-scout"},
+      "competitors_present": [
+        {"competitor": "eesel AI", "how": "owner; pitches its own helpdesk teammate as alternative; publishes in 6+ languages", "url": "https://www.eesel.ai/blog/helpscout-ai-agent"}
+      ],
+      "help_scout_present": [
+        {"how": "subject of the content, described with the pre-24-Nov-2026 'AI Answers through Beacon' model (stale)", "url": "https://www.eesel.ai/blog/helpscout-ai-agent"}
+      ],
+      "opportunity": "Not an outreach target; Help Scout should publish its own current 'Scout agent' explainer (email plus Beacon, Roles) so evaluators researching Help Scout AI meet the current product, not eesel's stale description."
+    },
+    {
+      "name": "Hacker News",
+      "type": "forum",
+      "url": "https://news.ycombinator.com/",
+      "famous": true,
+      "access": "open",
+      "stated_reach": null,
+      "reach_source_url": "",
+      "evidence_level": "practitioners say they use it",
+      "evidence": [
+        {"url": "https://news.ycombinator.com/item?id=44522768", "quote": "I couldn't afford an Intercom/Front/HelpScout/Zendesk, and those don't really have fully functional agents anyway."},
+        {"url": "https://news.ycombinator.com/item?id=46967082", "quote": "we were paying $200/mo for HelpScout to manage support emails."}
+      ],
+      "live": {"latest": "2026-02-10", "url": "https://news.ycombinator.com/item?id=46967082"},
+      "on_topic": {"quote_or_title": "Thread 'The case for building operator interfaces before AI agents' (2025-07-10)", "url": "https://news.ycombinator.com/item?id=44522768"},
+      "competitors_present": [
+        {"competitor": "Intercom, Front, Zendesk", "how": "named alongside Help Scout by commenters", "url": "https://news.ycombinator.com/item?id=44522768"}
+      ],
+      "help_scout_present": [
+        {"how": "named by bootstrapped founders as their (sometimes cancelled) support tool", "url": "https://news.ycombinator.com/item?id=46967082"}
+      ],
+      "opportunity": "Fits founder-run SaaS support, not directors of 3-30 teams; the 2025 comment that help desks 'don't really have fully functional agents' is a perception to correct with a technical 'how the Scout agent works' post, not with outreach."
+    },
+    {
+      "name": "Reddit: r/CustomerSuccess, r/customerservice, r/AI_Agents",
+      "type": "forum",
+      "url": "https://www.reddit.com/r/CustomerSuccess/",
+      "famous": true,
+      "access": "open",
+      "stated_reach": "r/CustomerSuccess 25,000, r/AI_Agents 20,000+ (CX Today, Jan 2025); r/CustomerService 62K (Hive Index)",
+      "reach_source_url": "https://www.cxtoday.com/contact-center/raw-and-unfiltered-8-reddit-communities-where-cx-professionals-keep-it-real-in-2025/",
+      "evidence_level": "likely",
+      "evidence": [
+        {"url": "https://www.cxtoday.com/contact-center/raw-and-unfiltered-8-reddit-communities-where-cx-professionals-keep-it-real-in-2025/", "quote": "r/CustomerSuccess mixes business strategy discussion with frontline experiences and service delivery"}
+      ],
+      "live": {"latest": "not verified (Reddit could not be fetched)", "url": ""},
+      "on_topic": {"quote_or_title": "not verified (Reddit could not be fetched)", "url": ""},
+      "competitors_present": [],
+      "help_scout_present": [],
+      "opportunity": "Unverified in this pilot; needs a Reddit-capable fetch before any judgment."
+    },
+    {
+      "name": "DTCx (virtual ecommerce event series, Gorgias-sponsored)",
+      "type": "event",
+      "url": "https://www.gorgias.com/event/dtcx11-global",
+      "famous": false,
+      "access": "open",
+      "stated_reach": "over 20 industry leaders speaking (DTCx11)",
+      "reach_source_url": "https://www.gorgias.com/event/dtcx11-global",
+      "evidence_level": "likely",
+      "evidence": [
+        {"url": "https://www.gorgias.com/event/dtcx11-global", "quote": "the ultimate virtual event where the world's top eCommerce experts come together"}
+      ],
+      "live": {"latest": "2026-10-07 (DTCx12 Global, per search snippet; DTCx11 on 2026-04-30 read directly)", "url": "https://www.gorgias.com/event/dtcx11-global"},
+      "on_topic": {"quote_or_title": "Talks cover 'AI-driven innovations' along with retail trends (no AI-agent session named)", "url": "https://www.gorgias.com/event/dtcx11-global"},
+      "competitors_present": [
+        {"competitor": "Gorgias", "how": "sponsor / headline sponsor", "url": "https://www.gorgias.com/event/dtcx11-global"}
+      ],
+      "help_scout_present": [],
+      "opportunity": "Weak fit (DTC marketers more than support leads, and Gorgias-owned territory); only relevant for Help Scout's ecommerce-ops segment."
+    },
+    {
+      "name": "Hiver 'State of AI Customer Support 2026: 700+ Leaders Surveyed'",
+      "type": "survey/report",
+      "url": "https://hiverhq.com/reports/state-of-ai-customer-support-2026",
+      "famous": false,
+      "access": "open",
+      "stated_reach": "700+ support leaders surveyed (title)",
+      "reach_source_url": "https://hiverhq.com/reports/state-of-ai-customer-support-2026",
+      "evidence_level": "likely",
+      "evidence": [
+        {"url": "https://hiverhq.com/reports/state-of-ai-customer-support-2026", "quote": "State of AI Customer Support 2026: 700+ Leaders Surveyed"}
+      ],
+      "live": {"latest": "2026 (date not visible in fetched content)", "url": "https://hiverhq.com/reports/state-of-ai-customer-support-2026"},
+      "on_topic": {"quote_or_title": "State of AI Customer Support 2026", "url": "https://hiverhq.com/reports/state-of-ai-customer-support-2026"},
+      "competitors_present": [
+        {"competitor": "Hiver (shared-inbox help desk, not on given rival list)", "how": "publisher", "url": "https://hiverhq.com/reports/state-of-ai-customer-support-2026"}
+      ],
+      "help_scout_present": [],
+      "opportunity": "Shows a direct shared-inbox rival owning the 'peer benchmark' asset P3 uses to justify an AI plan; Help Scout's equivalent would be a benchmark of AI resolution rate by team size."
+    },
+    {
+      "name": "CX Now Podcast (Kustomer)",
+      "type": "podcast",
+      "url": "https://www.kustomer.com/resources/podcast/who-trains-the-ai-human-in-the-loop-stephanie-watson/",
+      "famous": false,
+      "access": "open",
+      "stated_reach": null,
+      "reach_source_url": "",
+      "evidence_level": "likely",
+      "evidence": [
+        {"url": "https://www.kustomer.com/resources/podcast/who-trains-the-ai-human-in-the-loop-stephanie-watson/", "quote": "You have to constantly train it. You have to monitor it. You have to keep on top of it."}
+      ],
+      "live": {"latest": "2026-11-05", "url": "https://www.kustomer.com/resources/podcast/who-trains-the-ai-human-in-the-loop-stephanie-watson/"},
+      "on_topic": {"quote_or_title": "'Who Trains the AI? Human in the Loop' with Stephanie Watson (2026-11-05)", "url": "https://www.kustomer.com/resources/podcast/who-trains-the-ai-human-in-the-loop-stephanie-watson/"},
+      "competitors_present": [
+        {"competitor": "Kustomer (not on rival list)", "how": "owner; host is Kustomer's CRO", "url": "https://www.kustomer.com/resources/podcast/who-trains-the-ai-human-in-the-loop-stephanie-watson/"}
+      ],
+      "help_scout_present": [],
+      "opportunity": "Competitor-owned; included to show the pattern that rivals run practitioner-interview shows on 'who trains the AI', the question P3 has about improving an agent after go-live."
+    }
+  ],
+  "patterns": [
+    "Support Driven events are the most practitioner-validated venue (a Buzzsprout support specialist reports back from Chicago; Help Scout staff historically host Conversation Corner), yet the 2026 sponsor lists for LA and Chicago are AI-agent challengers and adjacent help desks (Pylon, Plain, Kustomer, Hiver, Duckie, Mosaic AI, Decimal) and Help Scout is not on any 2026 sponsor list checked.",
+    "The AI for Customer Support Summit partner list (Intercom, Ada, Kustomer, Hiver, Plain, Pylon, headline partner Helply/ex-Groove) shows named rivals and SMB help-desk rivals buying the 'AI for support leaders' stage directly; Help Scout is absent.",
+    "Peer benchmarks P3 would use to justify an AI plan are increasingly vendor-published (Hiver 700+ leaders, Intercom 2,400+ teams, TeamSupport with Customer Success Collective) alongside Gartner; Help Scout has no comparable benchmark asset in the sources found.",
+    "Independent, host-run podcasts (Customer Support Leaders, Happy to Help) are live, on-topic about AI in 2026, and carry AI-support vendor guests (AptEdge, Kodif); Help Scout's one confirmed appearance is Mat Patterson on Customer Support Leaders ep. 324, which is a philosophy episode rather than a product or customer story.",
+    "Rivals run owned education channels for support leaders (Intercom Community user groups and events, Plain's invite-only Field Notes Slack, Kustomer's CX Now podcast); Help Scout's owned show, The Supportive, shows no dated recent episodes and none about choosing or deploying an AI agent.",
+    "Where evaluators research Help Scout's AI specifically, an AI-agent rival (eesel) dominates search with multi-language guides that still describe the pre-November-2026 'AI Answers through Beacon' model."
+  ],
+  "method": {
+    "searches": 30,
+    "pages_read": 48,
+    "brightdata_requests": 2,
+    "fetch_failures": [
+      "https://www.reddit.com/r/customerservice/search.json: Bright Data refused ('Requested site is not available for immediate residential (no KYC) access mode')",
+      "https://www.reddit.com/r/CustomerSuccess/search.json: Bright Data refused, same reason",
+      "old.reddit.com via Bright Data / direct curl: blocked by the session's permission policy, not attempted",
+      "WebSearch with allowed_domains reddit.com: tool error, reddit.com not accessible",
+      "https://thecxlead.com/career/best-customer-service-communities/ and /topics/ variant: HTTP 403",
+      "https://supportdrivenexpo2026.sched.com/list/descriptions/subject/AI: HTTP 403",
+      "https://www.cxnetwork.com/events-mastering-cx-ai-agents: HTTP 403",
+      "https://www.gorgias.com/event/the-shopify-ai-agent-stack: HTTP 404",
+      "https://helply.com/resources/state-of-ai-customer-support: returned blog index, no report",
+      "https://hiverhq.com/reports/state-of-ai-customer-support-2026: content truncated before report details"
+    ]
+  },
+  "not_covered": [
+    "Reddit threads (r/CustomerSuccess, r/customerservice, r/SaaS, r/startups): no fetch path worked, so no practitioner quotes from Reddit; this is the main reason 'practitioners say they use it' evidence is thin.",
+    "LinkedIn (where many support leaders post about what they read and attend) was not attempted: login walls.",
+    "Private/gated communities (Support Driven Slack, CX Accelerator Slack, Plain Field Notes Slack, Customer Success Collective paid tiers): existence and claimed size recorded only; content not seen, by design.",
+    "Subscriber counts for most newsletters and listener counts for podcasts are not public; CX Accelerator's member count could not be confirmed from its own site.",
+    "Vertical-specific channels for membership, education and marketplace operators were not found in the time available; the ecommerce slice found (DTCx) is Gorgias-owned and a weak fit.",
+    "The Ticket (Intercom) podcast: intercom.com/blog/podcasts showed nothing newer than Feb 2025, so it was left out as not confirmed live.",
+    "Candidates named in roundups but not verified live and on-topic (Support Experience/SupportLogic, Support Insights/SentiSum, Next in Queue, CX Network AI-agent webinar series, The Support Leader/IrisAgent, Peter Armaly's Substack) were left out instead of padded in.",
+    "Discord groups and in-person local meetups (SD Social, CX Accelerator meetups) were not checked for current dates."
+  ]
+}
