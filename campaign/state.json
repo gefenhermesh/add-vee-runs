@@ -2571,81 +2571,89 @@
   ],
   "send_queue": [
     {
-      "slug": "cosuno",
-      "kind": "email1",
-      "send_at": "2026-12-02T08:00:00Z",
-      "local": "Wed 2 Dec 09:00 Berlin",
-      "trigger_id": "trig_01LyQKLfX4DYXpZzY6ZhB6mp",
-      "to": "rena.smidt@cosuno.de"
-    },
-    {
-      "slug": "kraken",
-      "kind": "email1",
-      "send_at": "2026-12-02T14:00:00Z",
-      "local": "Wed 2 Dec 09:00 ET",
-      "trigger_id": "trig_018VUixF8wuHdoJbcLiaV9zw",
-      "to": "darius.tabatabai@kraken.com"
-    },
-    {
-      "slug": "chainguard",
-      "kind": "email1",
-      "send_at": "2026-12-02T14:15:00Z",
-      "local": "Wed 2 Dec 09:15 ET",
-      "trigger_id": "trig_01S1SiBvUEXzLeHHBJSpdrfd",
-      "condition": "met: address verified by Hunter 2026-12-01",
-      "to": "liz.egan@chainguard.dev"
-    },
-    {
-      "slug": "gc-ai",
-      "kind": "email1",
-      "send_at": "2026-12-02T17:00:00Z",
-      "local": "Wed 2 Dec 09:00 PT",
-      "trigger_id": "trig_01QPvhfgTC5fHWEqbaYyc6YW",
-      "condition": "met: address verified by Hunter 2026-11-26",
-      "to": "julien@getgc.ai"
-    },
-    {
-      "slug": "synthesia",
-      "kind": "email1",
-      "send_at": "2026-12-03T09:00:00Z",
-      "local": "Thu 3 Dec 09:00 London",
-      "trigger_id": "trig_017zcGmRcfZ7NNxv4k1NgZzr",
-      "condition": "met: address verified by Hunter 2026-12-01",
-      "to": "borys.khodan@synthesia.io"
-    },
-    {
-      "slug": "cognism",
-      "kind": "email1",
-      "send_at": "2026-12-03T09:30:00Z",
-      "local": "Thu 3 Dec 09:30 London",
-      "trigger_id": "trig_01JgDGxuKzcB8ZZK9e9D8LzR",
-      "condition": "met: address verified by Hunter 2026-12-01",
-      "to": "james.bradbury@cognism.com"
-    },
-    {
-      "slug": "yipitdata",
-      "kind": "email1",
-      "send_at": "2026-12-03T14:00:00Z",
-      "local": "Thu 3 Dec 09:00 ET",
-      "trigger_id": "trig_01KpVdbsB6nxe5AMqhBjLXBS",
-      "to": "bmartins@yipitdata.com"
-    },
-    {
-      "slug": "reducto",
-      "kind": "email1",
-      "send_at": "2026-12-03T17:00:00Z",
-      "local": "Thu 3 Dec 09:00 PT",
-      "trigger_id": "trig_01JX4FmjBJZYmf8EiXRKF3SG",
-      "condition": "met: address verified by Hunter 2026-12-01",
-      "to": "adit@reducto.ai"
-    },
-    {
       "slug": "glow-io",
       "kind": "followup",
       "send_at": "2026-12-06T07:00:00Z",
       "local": "Sun 6 Dec 09:00 Israel",
       "trigger_id": "trig_01RdEHvAPT4nbytFA9N7BaTa",
       "to": "roi@glow.io"
+    },
+    {
+      "slug": "cosuno",
+      "kind": "email1",
+      "send_at": "2026-12-08T08:00:00Z",
+      "local": "Tue 8 Dec 09:00 Berlin",
+      "trigger_id": "trig_01SztCpEEDUuAynUAw9gY8HV",
+      "to": "rena.smidt@cosuno.de",
+      "rescheduled": "missed during the weekly usage stop (2-4 Dec)"
+    },
+    {
+      "slug": "kraken",
+      "kind": "email1",
+      "send_at": "2026-12-08T14:00:00Z",
+      "local": "Tue 8 Dec 09:00 ET",
+      "trigger_id": "trig_015fZW2yxm3Q2qh7Lcf8pufb",
+      "to": "darius.tabatabai@kraken.com",
+      "rescheduled": "missed during the weekly usage stop (2-4 Dec)"
+    },
+    {
+      "slug": "chainguard",
+      "kind": "email1",
+      "send_at": "2026-12-08T14:15:00Z",
+      "local": "Tue 8 Dec 09:15 ET",
+      "trigger_id": "trig_01U1F8LWT7vkSE4XVv9bT1zg",
+      "condition": "met: address verified by Hunter 2026-12-01",
+      "to": "liz.egan@chainguard.dev",
+      "rescheduled": "missed during the weekly usage stop (2-4 Dec)"
+    },
+    {
+      "slug": "gc-ai",
+      "kind": "email1",
+      "send_at": "2026-12-08T17:00:00Z",
+      "local": "Tue 8 Dec 09:00 PT",
+      "trigger_id": "trig_01GHTuPLo5fEsYQh7Fmv5dzd",
+      "condition": "met: address verified by Hunter 2026-11-26",
+      "to": "julien@getgc.ai",
+      "rescheduled": "missed during the weekly usage stop (2-4 Dec)"
+    },
+    {
+      "slug": "synthesia",
+      "kind": "email1",
+      "send_at": "2026-12-09T09:00:00Z",
+      "local": "Wed 9 Dec 09:00 London",
+      "trigger_id": "trig_011w83M5W13FDEJW68gyX5XA",
+      "condition": "met: address verified by Hunter 2026-12-01",
+      "to": "borys.khodan@synthesia.io",
+      "rescheduled": "missed during the weekly usage stop (2-4 Dec)"
+    },
+    {
+      "slug": "cognism",
+      "kind": "email1",
+      "send_at": "2026-12-09T09:30:00Z",
+      "local": "Wed 9 Dec 09:30 London",
+      "trigger_id": "trig_01HdngS3Hd96BcaFxsh2uDLk",
+      "condition": "met: address verified by Hunter 2026-12-01",
+      "to": "james.bradbury@cognism.com",
+      "rescheduled": "missed during the weekly usage stop (2-4 Dec)"
+    },
+    {
+      "slug": "yipitdata",
+      "kind": "email1",
+      "send_at": "2026-12-09T14:00:00Z",
+      "local": "Wed 9 Dec 09:00 ET",
+      "trigger_id": "trig_01JZxzHZiRAigkuxKX58tW83",
+      "to": "bmartins@yipitdata.com",
+      "rescheduled": "missed during the weekly usage stop (2-4 Dec)"
+    },
+    {
+      "slug": "reducto",
+      "kind": "email1",
+      "send_at": "2026-12-09T17:00:00Z",
+      "local": "Wed 9 Dec 09:00 PT",
+      "trigger_id": "trig_01MGv6gJwZdix9GuhxRkL3mS",
+      "condition": "met: address verified by Hunter 2026-12-01",
+      "to": "adit@reducto.ai",
+      "rescheduled": "missed during the weekly usage stop (2-4 Dec)"
     }
   ],
   "open_questions": [

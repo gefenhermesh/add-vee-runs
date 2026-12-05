@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T16:06:03+00:00",
+ "updated_at": "2026-12-05T08:41:15+00:00",
  "hold_until": "2026-12-07T05:00:00Z",
  "rows": [
   {
@@ -440,7 +440,7 @@
    "group": "outreach",
    "stage": "Email 1 sent 2026-11-27",
    "queue_position": null,
-   "next": "Next step due 2026-12-03",
+   "next": "Next step due now",
    "owner": "campaign",
    "links": {
     "report": "https://claude.ai/artifact/UHFKrSuP7Ygw1HtDDwrqDH",
