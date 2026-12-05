@@ -52,6 +52,8 @@ While `state.json` → `settings.brightdata_paused` is true: no Bright Data call
    - `notify`: `PushNotification` with the message, and put it first in your reply.
    - `release_gate` (sponsor, 2026-11-25: one audit at a time): the sponsor already approved this company's Gate 1-2 in this chat (recorded in `state.json` → `gate_approval`) and it's now its turn. Do the approval steps from "When the sponsor replies here" with `sponsor_words` and `ts` from the action (plus its `note`, if any, in the message), then `send_message` the company session as usual.
    - `mark`: nothing to call.
+**Follow-up writing paused (sponsor, 2026-12-05: "we need a deep change in the email writing mechanism, I will take it to the engineer"):** while `state.json` → `settings.followups_paused` is set, start no strategist, nudge none, and draft nothing from `followup.py pending`; the replies and sent-mail checks still run. Already-scheduled sends wait for the sponsor's word.
+
 6. **Once a day (first tick after 09:00 US Eastern, America/New_York, so about 09:32 ET; sponsor, 2026-11-25; it was 08:00 Israel time before): mail and follow-ups** (design: `FOLLOWUPS.md`; rules and state: `followup.py`).
    a. **Sent mail** (gefen@etico.cr, `in:sent newer_than:3d`, excluding the sponsor's own addresses): for each send to a prospect contact, match it to the company by recipient domain and subject.
       - A new email 1 (or a committee email): `followup.py sent <slug> --email … --contact … --role … --thread <gmail thread id> --message <message id> --at-sent <date> [--kind committee] [--weekend fri,sat for Israel-only recipients]`, and `learn.py add` with `companies/<slug>/outreach/features.json` + the thread id.

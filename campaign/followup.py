@@ -241,6 +241,9 @@ def cmd_reply(a, state, at):
 
 
 def cmd_due(a, state, at):
+    paused = state.get("settings", {}).get("followups_paused")
+    if paused:  # sponsor, 2026-12-05: "stop the email follow up writing"; no strategist starts while paused
+        print(json.dumps([], indent=1)); print(f"follow-up writing paused: {paused}", file=sys.stderr); return
     print(json.dumps(due(state, at), indent=1))
 
 

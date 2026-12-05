@@ -19,7 +19,8 @@
       "cold_per_day_max": 4,
       "days": "Tue-Thu preferred",
       "why": "sponsor 2026-12-01 \"schedule all ready mails per domain capacity\": etico.cr Google Workspace, 1:1 personal mail, every address verified, ~1 week of sending at 1-3/day with no bounces; ramp to 4/day, revisit after a clean week (5/day)"
-    }
+    },
+    "followups_paused": "2026-12-05 sponsor: stop the email follow-up writing (resume by removing this setting)"
   },
   "prospects": [
     {
