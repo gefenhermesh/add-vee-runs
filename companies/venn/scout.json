@@ -1,0 +1,194 @@
+{
+  "scout_version": 6,
+  "company": "Venn",
+  "domain": "venn.com",
+  "slug": "venn",
+  "scouted": "2026-12-05",
+  "b2b": true,
+  "track": "seo_job",
+  "job": {
+    "title": "SEO & AI Search Lead",
+    "url": "https://ats.rippling.com/venncareers/jobs/5ce5400a-cdbf-4ff2-b56f-19d8161a4b4d",
+    "linkedin_url": "https://www.linkedin.com/jobs/view/seo-ai-search-lead-at-venn%C2%AE-4496666901",
+    "posted": "2026-12-01",
+    "location": "New York, NY (Hybrid, per Rippling workplaceType HYBRID)",
+    "open_checked": "2026-12-05T14:35:12+00:00",
+    "open_check_method": "Confirmed live on Venn's own Rippling board (listing API https://ats.rippling.com/api/v2/board/venncareers/jobs?page=0&pageSize=50 and the job page, createdOn 2026-12-01T06:50:35-08:00). jobs.py check-open was NOT re-run here: it fetches the LinkedIn post (avoided today, another process is on LinkedIn's guest API), and the earlier run returned 'likely_filled' only because it matched an unrelated Ashby board named 'venn', not Venn's Rippling board.",
+    "seniority": "senior, largely self-directed lead (4-5+ yrs hands-on SEO; owns SEO/AEO end to end; builds strategy from scratch); full-time exempt; no pay range published",
+    "reports_to": "marketing (JD: 'You'll report into marketing'); marketing is led by Scott Lavery, SVP Marketing (inferred manager)"
+  },
+  "source_of_lead": "Daily SEO-jobs route, LinkedIn post 2026-12-01; confirmed on Venn's own Rippling board 2026-12-05",
+  "reason": "Fast-growing NYC B2B security SaaS (Blue Border secure enclave for BYOD/contractor laptops; Inc. 5000 #98 in 2026, 114% new-business ARR growth in 2025) opened a senior SEO & AI Search Lead role on 2026-12-01 to own SEO/AEO end to end and 'track how Venn shows up in AI Overviews, ChatGPT'. Its 260-post /learn/ hub and comparison pages are big, and in head terms like 'VDI alternatives' it competes with Zscaler, CrowdStrike, Palo Alto, Island and Menlo, exactly where an AI-visibility audit plus blog audit helps.",
+  "gating_rating": "seo_job_opening",
+  "gating_note": "Hiring the role itself; the JD says the hire becomes 'Venn's central point of ownership for everything SEO' and will 'build Venn's SEO and AEO strategy from scratch', so no in-house SEO owner today. Content is heavily produced already (260 /learn/ knowledge articles since 2025-05, 168 /blog/ posts, comparison pages, Yoast SEO Premium), likely with outside help: WordPress author accounts exist for 'disruptive.advertising' (a digital-marketing agency name, no posts listed) and 'Kikilix Developer' (web agency, 2023 posts). Marketing led by SVP Marketing Scott Lavery (joined 2024), who is also the byline on recent posts.",
+  "marketing_leadership": {
+    "status": "found",
+    "who": [
+      {"name": "Scott Lavery", "role": "SVP, Marketing (joined 2024; ex-Pathlock, Appsian, Mimecast, PeopleFluent)", "kind": "direct (venn.com/about-us leadership team, 2026-12-05)"},
+      {"name": "Andy Vallila", "role": "Chief Revenue Officer (hired 2026-05-27, from Omnissa)", "kind": "direct (venn.com press release + about-us)"},
+      {"name": "David Matalon", "role": "CEO & Founder", "kind": "direct (venn.com/about-us)"}
+    ],
+    "evidence": [
+      "https://www.venn.com/about-us/ leadership team lists Scott Lavery, SVP, Marketing (accessed 2026-12-05)",
+      "WebSearch snippet of Venn author bio: SVP Marketing, joined Venn in 2024, 15+ years brand/demand gen/PMM (2026-12-05)",
+      "https://www.venn.com/author/scottlavery/ shows posts dated 2026-11-11 to 2026-12-02"
+    ]
+  },
+  "seo_team": {
+    "status": "not found",
+    "evidence": [
+      "Rippling JD 2026-12-01: the hire is the central owner of SEO and builds the strategy 'from scratch' (direct)",
+      "No SEO-titled person on the about-us leadership list (direct); LinkedIn not checked (couldn't verify beyond that)"
+    ]
+  },
+  "situation": {
+    "estimate": "Founded 2019 (spun out of OS33), NYC. $29M Series A led by NewSpring Capital (June 2023); no later round found. Strong growth: 300% YoY ARR in 2024 (own PR), 114% new-business ARR and 30% new-logo growth in 2025, Inc. 5000 #98 (Aug 2026), Gartner Hype Cycle sample vendor (2026). Building a senior GTM bench: CRO hired May 2026, AI Governance & Security product launched Sept 2026, now an SEO/AI-search owner. Heading from 'VDI replacement for BYOD' toward 'secure workspace for the AI era'.",
+    "confidence": "medium"
+  },
+  "trigger": {"type": "job_post", "detail": "SEO & AI Search Lead, NYC hybrid, on Rippling board", "date": "2026-12-01", "source": "https://ats.rippling.com/venncareers/jobs/5ce5400a-cdbf-4ff2-b56f-19d8161a4b4d"},
+  "fit_evidence": [
+    {"claim": "B2B security SaaS sold to IT/security teams; 700+ organizations incl. Fidelity, Guardian, Voya; FINRA/SEC/NAIC/SOC 2 buyers", "kind": "direct", "url": "https://ats.rippling.com/venncareers/jobs/5ce5400a-cdbf-4ff2-b56f-19d8161a4b4d", "date": "2026-12-01"},
+    {"claim": "buying_journey committee: enterprise IT/security purchase replacing VDI or corporate laptops, with compliance sign-off, demos, ROI calculator", "kind": "inferred", "url": "https://www.venn.com/about-us/", "date": "accessed 2026-12-05"},
+    {"claim": "114% new-business ARR growth and 30% new-logo growth in 2025", "kind": "direct", "url": "https://www.venn.com/press/venn-enters-2026-with-strong-momentum/", "date": "2026-03-04"},
+    {"claim": "Inc. 5000 2026 #98 overall, #9 in Software", "kind": "direct", "url": "https://www.venn.com/press/venn-ranks-no-98-on-the-2026-inc-5000-among-americas-fastest-growing-private-companies/", "date": "2026-08-10"},
+    {"claim": "$29M Series A led by NewSpring Capital", "kind": "unverified", "url": "https://www.securityweek.com/venn-software-snags-29m-to-build-mdm-for-laptops-technology/", "date": "2023-06-29"}
+  ],
+  "site_and_content": {
+    "cms": "WordPress (wp-content, WP Engine author account) with Yoast SEO Premium v28.9 and Yoast schema graph; HubSpot and Google Tag Manager on the homepage (direct, 2026-12-05)",
+    "sitemap": "16 sub-sitemaps, 663 URLs: 260 /learn/ knowledge articles, 168 /blog/ posts, comparison, use-case, solution, press, case-study, ebook/whitepaper/webinar types",
+    "learn_hub": "/learn/ knowledge hub organized by topic (BYOD, VDI, AI security, Intune, Island browser, SASE, DaaS...), first seen 2025-05-17, 253 of 259 with lastmod in the last 12 months, median ~4,800 words: a recent, scaled content program",
+    "comparison_pages": "/comparisons/ (vs VDI, enterprise browsers, SASE, UEM) plus many blog/learn 'vs' and 'alternatives' pages (Citrix, AVD, VMware Horizon, Intune, Island browser competitors, Venn vs Island 2026-11-11)",
+    "dns_txt": "google-site-verification x6, HubSpot SPF include, Microsoft 365, Zendesk, Rippling, Atlassian, OpenAI and Anthropic domain verification",
+    "outside_help": "WP author accounts 'disruptive.advertising' (agency name, no posts listed) and 'Kikilix Developer' (2023 posts): inferred agency involvement"
+  },
+  "blog_signal": {
+    "impression": "looks planned",
+    "reading": [
+      "developed blog: 259 posts under /learn/ (2025-05-17 to 2026-12-05); a separate /blog/ has 168 more URLs",
+      "internal linking looks decent: 5.4 in-body links to other posts on average, 0% of sampled posts link to none",
+      "47% of posts in the 6 main topics (scattered)",
+      "no blog taxonomy pages in the sitemap",
+      "5 hub-like pages (/learn/byod, /learn/ai-security, /learn/data-security...)",
+      "253 posts with lastmod in the last 12 months, median 4,837 words"
+    ],
+    "tool": "blog_sample.py venn.com, 2026-12-05"
+  },
+  "jobs": {
+    "board": "Rippling: https://ats.rippling.com/venncareers (7 listings on 2026-12-05)",
+    "open_roles": [
+      "SEO & AI Search Lead (Marketing, New York NY, hybrid)",
+      "Revenue Operations Engineer (Finance, remote: Brazil, Costa Rica, Argentina)",
+      "Account Executive (Sales, NYC hybrid)",
+      "Business Development Representative (Sales, NYC hybrid)",
+      "Solutions Architect (Sales, remote US)"
+    ],
+    "jd_notes": "Owns technical SEO hands-on in WordPress, audits, migrations/redesigns, international SEO; builds SEO+AEO strategy from scratch tied to pipeline; tracks AI Overviews/ChatGPT citations; works with BDRs and sales on customer-call insights; owns Ahrefs/Semrush, GSC, GA4, Screaming Frog.",
+    "checked": "2026-12-05"
+  },
+  "contacts": [
+    {"name": "Scott Lavery", "role": "SVP, Marketing (role reports into marketing; inferred hiring manager)", "email": null, "email_verified": false, "source": "https://www.venn.com/about-us/ (accessed 2026-12-05); Rippling JD 2026-12-01", "recipient_rank": 1},
+    {"name": "David Matalon", "role": "CEO & Founder", "email": null, "email_verified": false, "source": "https://www.venn.com/about-us/ (accessed 2026-12-05)", "recipient_rank": 2}
+  ],
+  "outreach_angle": {
+    "hook": "Their own JD: 'Track how Venn shows up in AI Overviews, ChatGPT, and other AI-driven search surfaces'. Show how AI answers describe 'VDI alternatives' / BYOD-for-contractors today (enterprise browsers, Zscaler, CrowdStrike framing vs a secure enclave) and what the blog audit of the 260-post /learn/ hub finds, as 'how I'd start in the role'.",
+    "source": "https://ats.rippling.com/venncareers/jobs/5ce5400a-cdbf-4ff2-b56f-19d8161a4b4d",
+    "date": "2026-12-01"
+  },
+  "moment_read": {
+    "stage": "hiring_seo",
+    "why_now": "Venn just opened its first dedicated SEO and AI-search owner role, after a year of scaling content without one, while a new product line (AI governance) and a new category story ('secure workspace for the AI era') need to reach search and AI answers against much larger security vendors.",
+    "signals": [
+      {"signal": "Open SEO & AI Search Lead role, build strategy 'from scratch', central owner of SEO", "source": "https://ats.rippling.com/venncareers/jobs/5ce5400a-cdbf-4ff2-b56f-19d8161a4b4d", "date": "2026-12-01"},
+      {"signal": "New product line: Blue Border for AI Governance & Security", "source": "https://www.venn.com/press/venn-launches-blue-border-for-ai-governance-security/", "date": "2026-09"},
+      {"signal": "Scaled /learn/ hub: 259 posts since 2025-05, 253 updated in the last 12 months, scattered topics (47% in top 6)", "source": "blog_sample.py venn.com", "date": "2026-12-05"},
+      {"signal": "Competitive pressure: 'VDI alternatives' results led by Zscaler, CrowdStrike, Menlo, Palo Alto content", "source": "WebSearch 'best VDI alternatives for contractors unmanaged devices'", "date": "2026-12-05"},
+      {"signal": "GTM build-out: new CRO from Omnissa", "source": "https://www.venn.com/press/venn-hires-andy-vallila-as-chief-revenue-officer/", "date": "2026-05-27"}
+    ],
+    "help_kind": "a senior SEO/AEO owner (the role) or, failing that, an AI-search visibility audit and blog/hub restructuring alongside the new hire",
+    "confidence": "high"
+  },
+  "work_fit": {
+    "hq": "New York, NY",
+    "offices": ["New York, NY"],
+    "remote_policy": "Mixed: the SEO role, AE and BDR are 'Hybrid (New York)'; Solutions Architect is 'Remote (United States)'; Revenue Operations Engineer is remote in Brazil, Costa Rica and Argentina. No written company-wide policy found.",
+    "open_roles_remote": "2 of 5 distinct roles remote: RevOps Engineer (remote LATAM: BR, CR, AR), Solutions Architect (remote US); the SEO role is NYC hybrid",
+    "marketing_team": "SVP Marketing Scott Lavery; size of team unknown; no SEO owner today",
+    "contractor_signals": "WP author accounts for 'disruptive.advertising' (agency) and 'Kikilix Developer' (2023), inferred outside help; hires remote staff in LATAM for RevOps",
+    "employee_rating": "medium",
+    "consultant_rating": "high",
+    "one_line": "NYC company; the SEO role itself is NYC hybrid, but Venn already hires remote in Brazil/Costa Rica/Argentina and appears to use outside agencies, so a LATAM-based consultant or a remote arrangement is plausible.",
+    "sources": ["https://ats.rippling.com/api/v2/board/venncareers/jobs?page=0&pageSize=50", "https://www.venn.com/author-sitemap.xml"],
+    "checked": "2026-12-05"
+  },
+  "seo_need": {
+    "rating": "high",
+    "buyer_research": "IT/security buyers research 'VDI alternatives', 'BYOD security', 'secure contractor access', Citrix/AVD/Intune alternatives and enterprise-browser comparisons; the category has analyst coverage (Gartner Hype Cycle 2026 sample vendor) and directory comparisons (cybersectools Island vs Venn). Considered enterprise purchase with demos and ROI calculators; search and AI answers shape the shortlist before sales.",
+    "competitors": [
+      {"name": "Island (enterprise browser)", "seo_investment": "high (inferred: large brand and content; Venn writes many pages aimed at it, incl. 'Island browser competitors' and 'Venn vs Island' 2026-11-11)", "evidence_url": "https://www.venn.com/learn/island-browser/island-browser-competitors/"},
+      {"name": "Zscaler", "seo_investment": "high: dedicated localized 'VDI alternative' landing pages ranking for the category", "evidence_url": "https://www.zscaler.com/products-and-solutions/vdi-alternative"},
+      {"name": "CrowdStrike", "seo_investment": "very high: cybersecurity-101 VDI article and a BYOD-and-contractors product page ranking for Venn's core queries", "evidence_url": "https://www.crowdstrike.com/en-us/platform/falcon-secure-access/byod-and-contractors/"},
+      {"name": "Menlo Security", "seo_investment": "high: 'The Best VDI Alternatives for Hybrid Workforces in 2026' listicle", "evidence_url": "https://www.menlosecurity.com/blog/the-best-vdi-alternatives-for-hybrid-workforces-in-2026"},
+      {"name": "Palo Alto Networks (Prisma Browser)", "seo_investment": "high: 'VDI Reduction: Enterprise Browsers Redefine Workspaces' blog", "evidence_url": "https://www.paloaltonetworks.com/blog/sase/vdi-reduction-enterprise-browsers-redefine-workspaces"}
+    ],
+    "serp_checks": [
+      {"query": "best VDI alternatives for contractors unmanaged devices (WebSearch, not Google)", "top_results": ["CrowdStrike cybersecurity-101 VDI", "Zscaler VDI alternative", "Menlo Security best VDI alternatives 2026", "Palo Alto enterprise browsers VDI reduction", "Tripwire beyond VDI", "venn.com /learn/ 5 unmanaged device security solutions"], "date": "2026-12-05"},
+      {"query": "BYOD security solution for contractors laptops (WebSearch)", "top_results": ["venn.com blog: securing remote contractors with BYOD laptops", "CrowdStrike Falcon BYOD and contractors", "venn.com how to secure contractor access", "NordLayer enterprise BYOD"], "date": "2026-12-05"},
+      {"query": "Venn alternatives BYOD secure enclave vs Island enterprise browser (WebSearch)", "top_results": ["venn.com Venn vs Island", "venn.com comparisons/venn-vs-enterprise-browsers", "cbinsights Island vs Venn", "cybersectools Island vs Venn Blue Border"], "date": "2026-12-05"}
+    ],
+    "cost_of_absence": "Venn owns its long-tail niche (BYOD for contractors) but the head category terms ('VDI alternatives', unmanaged-device security) and AI answers are framed by enterprise-browser and SASE vendors (Zscaler, CrowdStrike, Palo Alto, Menlo, Island) that position browsers as 'the' VDI alternative. With a new AI-governance product and a 'secure workspace for the AI era' story, if AI answers keep naming browsers and VDI, Venn's secure-enclave category loses the shortlist before sales sees the buyer.",
+    "why_not_yet": "agency_run / never had an owner: content has been produced at scale (likely with agency help and the SVP Marketing's own byline) without a dedicated SEO owner; the JD fixes that.",
+    "evidence": ["Rippling JD 2026-12-01 (direct)", "blog_sample 2026-12-05 (direct)", "sitemap read 2026-12-05 (direct)", "WebSearch results 2026-12-05 (direct, not Google)"]
+  },
+  "reply_odds": {
+    "rating": "medium",
+    "why": "High need, a named SVP Marketing to write to, clear growth (Inc. 5000 #98, 114% new ARR) and the ability to pay for a senior role. But the role is NYC hybrid, the content program is already large (they may expect an in-person hire), and the hiring manager is inferred, not named in the JD; an audit/engagement angle alongside the application may land better."
+  },
+  "brightdata_requests": 0,
+  "features": {
+    "industry": "security",
+    "stage": "series_a",
+    "situation": "scaling",
+    "size_band": "51_200",
+    "geo": "us",
+    "marketing_gating": "sweet_spot",
+    "trigger": "job_post",
+    "finding_pattern": "unknown",
+    "recipient_role": "cmo_vp_marketing",
+    "ask_track": "job_application",
+    "opener_type": "their_words",
+    "email_variant": "v4_two_images",
+    "subject_style": "how_ai_sees_x",
+    "send_slot": "sun_thu_morning_local",
+    "contact_verified": "no",
+    "buying_journey": "committee",
+    "seo_need": "high",
+    "remote_hiring": "office",
+    "moment": "hiring_seo"
+  },
+  "sources": [
+    {"url": "https://ats.rippling.com/api/v2/board/venncareers/jobs?page=0&pageSize=50", "date": "2026-12-05", "kind": "direct", "result": "7 listings; SEO & AI Search Lead live (checked 2026-12-05T14:35:12Z)"},
+    {"url": "https://ats.rippling.com/venncareers/jobs/5ce5400a-cdbf-4ff2-b56f-19d8161a4b4d", "date": "2026-12-01", "kind": "direct", "result": "full JD, createdOn 2026-12-01, NYC hybrid, reports into marketing, no pay range"},
+    {"url": "https://www.linkedin.com/jobs/view/seo-ai-search-lead-at-venn%C2%AE-4496666901", "date": "2026-12-01", "kind": "inferred", "result": "post found by the daily jobs route; not fetched here (LinkedIn avoided today)"},
+    {"url": "https://www.venn.com/about-us/", "date": "accessed 2026-12-05", "kind": "direct", "result": "leadership team incl. Scott Lavery SVP Marketing, Andy Vallila CRO"},
+    {"url": "https://www.venn.com/press/venn-enters-2026-with-strong-momentum/", "date": "2026-03-04", "kind": "direct", "result": "114% new-business ARR growth, 30% new-logo growth in 2025"},
+    {"url": "https://www.venn.com/press/venn-ranks-no-98-on-the-2026-inc-5000-among-americas-fastest-growing-private-companies/", "date": "2026-08-10", "kind": "direct", "result": "Inc. 5000 #98"},
+    {"url": "https://www.venn.com/press/venn-hires-andy-vallila-as-chief-revenue-officer/", "date": "2026-05-27", "kind": "direct", "result": "CRO hire from Omnissa"},
+    {"url": "https://www.securityweek.com/venn-software-snags-29m-to-build-mdm-for-laptops-technology/", "date": "2023-06-29", "kind": "unverified", "result": "$29M Series A, NewSpring (WebSearch snippet)"},
+    {"url": "https://www.venn.com/sitemap_index.xml", "date": "accessed 2026-12-05", "kind": "direct", "result": "663 URLs, comparison and learn sitemaps, author accounts"},
+    {"url": "https://www.venn.com/ (blog_sample.py venn.com)", "date": "2026-12-05", "kind": "direct", "result": "259 /learn/ posts, looks planned; homepage shows Yoast SEO Premium, HubSpot, GTM"},
+    {"url": "https://dns.google/resolve?name=venn.com&type=TXT", "date": "2026-12-05", "kind": "direct", "result": "Google, HubSpot SPF, M365, Zendesk, Rippling, OpenAI/Anthropic verification"},
+    {"url": "https://www.menlosecurity.com/blog/the-best-vdi-alternatives-for-hybrid-workforces-in-2026", "date": "2026", "kind": "direct", "result": "competitor listicle in WebSearch results (snippet only)"}
+  ],
+  "sources_tried_failed": [
+    "jobs.py check-open not re-run (it fetches the LinkedIn post; LinkedIn avoided today). The earlier run's 'likely_filled' came from an unrelated Ashby board 'venn'; Venn's real board is Rippling.",
+    "Google SERPs not checked (no Bright Data per brief); serp_checks are WebSearch results"
+  ],
+  "linkedin_checks_for_sponsor": [
+    "Confirm Scott Lavery is the hiring manager for the SEO & AI Search Lead role, and whether the role would consider remote."
+  ],
+  "open_questions": [
+    "Is the role NYC-hybrid only, or open to remote? Venn hires remote in LATAM for RevOps.",
+    "Is an agency (Disruptive Advertising?) producing the /learn/ hub today? Author account exists but shows no posts.",
+    "Any funding after the 2023 Series A? None found."
+  ]
+}

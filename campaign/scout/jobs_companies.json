@@ -26619,17 +26619,20 @@
   "class": "startup",
   "last_seen": "2026-12-05",
   "backlog": true,
-  "why": "Venn, VC-backed B2B security SaaS (secure BYOD remote work, Blue Border), NYC; SEO & AI Search Lead",
+  "why": "proposed 2026-12-05: B2B BYOD security SaaS (Blue Border), SEO & AI Search Lead, NYC hybrid, senior; open on Rippling 2026-12-05",
   "classified_at": "2026-12-05",
   "open_check": {
-   "url": "https://www.linkedin.com/jobs/view/seo-ai-search-lead-at-venn%C2%AE-4496666901",
-   "state": "likely_filled",
-   "post": "unknown (login wall)",
-   "company_board": "ashby:venn",
-   "matching_roles": [],
-   "careers_page_mentions_seo": true,
-   "checked": "2026-12-05T14:34:30+00:00"
-  }
+   "url": "https://ats.rippling.com/venncareers/jobs/5ce5400a-cdbf-4ff2-b56f-19d8161a4b4d",
+   "state": "open",
+   "company_board": "rippling:venncareers",
+   "matching_roles": [
+    "SEO & AI Search Lead"
+   ],
+   "checked": "2026-12-05T14:35:12+00:00",
+   "note": "check-open matched an unrelated Ashby board \"venn\"; confirmed by hand on Rippling"
+  },
+  "proposed": "2026-12-05",
+  "slug": "venn"
  },
  "brady-corporation": {
   "name": "Brady Corporation",

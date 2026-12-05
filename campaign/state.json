@@ -2470,6 +2470,50 @@
         "reports_to": "Not stated in the JD. Department 'Marketing / Growth'; the Head of Growth (reports to CEO) has been advertised since 2026-03-25 and is still open, so the SEO Manager likely reports to the CEO or a growth lead for now (inferred)"
       },
       "priority": 1
+    },
+    {
+      "slug": "venn",
+      "company": "Venn",
+      "domain": "venn.com",
+      "status": "proposed",
+      "b2b": true,
+      "reason": "Fast-growing NYC B2B security SaaS (Blue Border secure enclave for BYOD/contractor laptops; Inc. 5000 #98 in 2026, 114% new-business ARR growth in 2025) opened a senior SEO & AI Search Lead role on 2026-12-01 to own SEO/AEO end to end and 'track how Venn shows up in AI Overviews, ChatGPT'. Its 260-post /learn/ hub and comparison pages are big, and in head terms like 'VDI alternatives' it competes with Zscaler, CrowdStrike, Palo Alto, Island and Menlo, exactly where an AI-visibility audit plus blog audit helps.",
+      "gating_rating": "seo_job_opening",
+      "features": {
+        "remote_hiring": "office",
+        "moment": "hiring_seo",
+        "industry": "security",
+        "stage": "series_a",
+        "situation": "scaling",
+        "size_band": "51_200",
+        "geo": "us",
+        "marketing_gating": "sweet_spot",
+        "trigger": "job_post",
+        "finding_pattern": "unknown",
+        "recipient_role": "cmo_vp_marketing",
+        "ask_track": "job_application",
+        "opener_type": "their_words",
+        "email_variant": "v4_two_images",
+        "subject_style": "how_ai_sees_x",
+        "send_slot": "sun_thu_morning_local",
+        "contact_verified": "no",
+        "buying_journey": "committee",
+        "seo_need": "high"
+      },
+      "source": "scout",
+      "track": "seo_job",
+      "job": {
+        "title": "SEO & AI Search Lead",
+        "url": "https://ats.rippling.com/venncareers/jobs/5ce5400a-cdbf-4ff2-b56f-19d8161a4b4d",
+        "linkedin_url": "https://www.linkedin.com/jobs/view/seo-ai-search-lead-at-venn%C2%AE-4496666901",
+        "posted": "2026-12-01",
+        "location": "New York, NY (Hybrid, per Rippling workplaceType HYBRID)",
+        "open_checked": "2026-12-05T14:35:12+00:00",
+        "open_check_method": "Confirmed live on Venn's own Rippling board (listing API https://ats.rippling.com/api/v2/board/venncareers/jobs?page=0&pageSize=50 and the job page, createdOn 2026-12-01T06:50:35-08:00). jobs.py check-open was NOT re-run here: it fetches the LinkedIn post (avoided today, another process is on LinkedIn's guest API), and the earlier run returned 'likely_filled' only because it matched an unrelated Ashby board named 'venn', not Venn's Rippling board.",
+        "seniority": "senior, largely self-directed lead (4-5+ yrs hands-on SEO; owns SEO/AEO end to end; builds strategy from scratch); full-time exempt; no pay range published",
+        "reports_to": "marketing (JD: 'You'll report into marketing'); marketing is led by Scott Lavery, SVP Marketing (inferred manager)"
+      },
+      "priority": 1
     }
   ],
   "rules": {
