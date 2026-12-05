@@ -73,7 +73,11 @@
               "message_id": "1a2261afae87938f"
             }
           ],
-          "status": "active"
+          "status": "active",
+          "pending": {
+            "session_id": "session_01FkmvpR1BVrRHT2Sw6RinDZ",
+            "started_at": "2026-12-05T08:42:27+00:00"
+          }
         }
       ],
       "email1_sent_at": "2026-11-22T21:55:07+00:00"
@@ -120,7 +124,11 @@
               "message_id": "1a22d14ce514c892"
             }
           ],
-          "status": "active"
+          "status": "active",
+          "pending": {
+            "session_id": "session_01FkmvpR971KKzavUx9JeVHH",
+            "started_at": "2026-12-05T08:42:27+00:00"
+          }
         }
       ],
       "email1_sent_at": "2026-11-20T17:06:38+00:00"
@@ -224,7 +232,11 @@
             }
           ],
           "status": "active",
-          "email_note": "Sent to joel.minnick@upwind.io on 2026-11-23 (sponsor screenshot of Gmail, 2026-11-26). The Gmail connector reports it without the dot; it drops dots from recipient addresses, so never correct an address from its toRecipients."
+          "email_note": "Sent to joel.minnick@upwind.io on 2026-11-23 (sponsor screenshot of Gmail, 2026-11-26). The Gmail connector reports it without the dot; it drops dots from recipient addresses, so never correct an address from its toRecipients.",
+          "pending": {
+            "session_id": "session_01FkmvpLgw3SWJ4rbJ8fYDLS",
+            "started_at": "2026-12-05T08:42:27+00:00"
+          }
         }
       ]
     },
@@ -1259,7 +1271,11 @@
             6
           ],
           "steps": [],
-          "status": "active"
+          "status": "active",
+          "pending": {
+            "session_id": "session_01FkmvpQnEPkgNefn2yGgmPP",
+            "started_at": "2026-12-05T08:42:27+00:00"
+          }
         }
       ],
       "email1_sent_at": "2026-11-27T12:22:00+00:00"

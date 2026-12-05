@@ -164,6 +164,10 @@ The manager appends one line per tick. Cohort learning notes go under "## Cohort
 - 2026-12-01T14:33:38+00:00 followup: strategist started for glow-io/1 (session_01FkmvpNfQKSEbQWZdahikry)
 - 2026-12-01T15:31:14+00:00 followup: gambit-security/1 step 1 (V) sent
 - 2026-12-01T16:06:03+00:00 followup: glow-io/1 decision send T (Glow's Shadow AI definition vs ChatGPT picking Harmonic via Harmonic's own comparison page (C-039, C-064, C-081))
+- 2026-12-05T08:42:27+00:00 followup: strategist started for paddle/1 (session_01FkmvpQnEPkgNefn2yGgmPP)
+- 2026-12-05T08:42:27+00:00 followup: strategist started for bay/1 (session_01FkmvpR1BVrRHT2Sw6RinDZ)
+- 2026-12-05T08:42:27+00:00 followup: strategist started for vega-security/1 (session_01FkmvpR971KKzavUx9JeVHH)
+- 2026-12-05T08:42:27+00:00 followup: strategist started for upwind/1 (session_01FkmvpLgw3SWJ4rbJ8fYDLS)
 
 ## Cohorts
 
@@ -340,3 +344,4 @@ Queue: 400 longlist + 36 hand leads added or merged.
 - 2026-12-01T16:06:03Z glow strategist done: send T (Shadow AI post + Harmonic comparison, C-039/064/081), reviewer APPROVE_WITH_PATCH (applied by hand), narrative_check clean; scorecard REJECT round 1 (missing accuracy census, inconsistent cautioned labels) - not used, fix before follow-up 2. Draft r-7662481705543686487 reply in thread; sends Sun 6 Dec 09:00 Israel (trig_01RdEHvAPT4nbytFA9N7BaTa). CI red on campaign/glow-io: master merge kept the branch's test for retrieved_urls (bba18c02, never on master) without the code; test aligned with master, pushed. Open: retrieved_urls (ChatGPT search_sources) lives only on glow-io/gambit history - PR candidate.
 - 2026-12-01T19:19:22Z sponsor: run the GC AI blog rerun now, at the new Focused depth (#48/#49). Started session_01FkmvpP99RvdWR6oEoUxQ3p on Fable (Opus weekly at 99%); Monday trigger trig_017jvbgz8a2mTn9Ux9bqW3pG deleted. Email 1 still sends Wed 09:00 PT without blog lines unless the rerun is approved first and the sponsor wants them back in.
 - 2026-12-05T08:41:12Z usage reset (weekly limit hit ~1 Dec evening; manager and GC AI rerun stopped 1-5 Dec). 8 missed email 1s rescheduled: Tue 8 Dec Cosuno/Kraken/Chainguard/GC AI, Wed 9 Dec Synthesia/Cognism/YipitData/Reducto. GC AI blog rerun session nudged to resume. glow.io FU stays Sun 6 Dec.
+- 2026-12-05T08:42:27Z no replies or bounces in any thread. Overdue strategists started: paddle/1, bay/1, vega/1, upwind/1 (send days Tue 8 Dec+, Bay Sun 6+).

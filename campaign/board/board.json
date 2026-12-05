@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T08:41:12+00:00",
+ "updated_at": "2026-12-05T08:42:27+00:00",
  "rows": [
   {
    "company": "glow.io",
@@ -33,8 +33,8 @@
    "max_followups": 2,
    "last_touch": "2026-11-29",
    "next_due": "2026-12-03",
-   "state": "due",
-   "action": "Next step due now",
+   "state": "drafting",
+   "action": "Strategist is writing the next step",
    "draft_id": null,
    "links": {},
    "job_url": null
@@ -50,8 +50,8 @@
    "max_followups": 2,
    "last_touch": "2026-11-27",
    "next_due": "2026-12-03",
-   "state": "due",
-   "action": "Next step due now",
+   "state": "drafting",
+   "action": "Strategist is writing the next step",
    "draft_id": null,
    "links": {
     "report": "https://claude.ai/artifact/UHFKrSuP7Ygw1HtDDwrqDH",
@@ -72,8 +72,8 @@
    "max_followups": 2,
    "last_touch": "2026-11-30",
    "next_due": "2026-12-04",
-   "state": "due",
-   "action": "Next step due now",
+   "state": "drafting",
+   "action": "Strategist is writing the next step",
    "draft_id": null,
    "links": {
     "report": "https://claude.ai/artifact/A4EWcr9DzJYcu7kfhk5SqB",
@@ -92,8 +92,8 @@
    "max_followups": 2,
    "last_touch": "2026-11-30",
    "next_due": "2026-12-04",
-   "state": "due",
-   "action": "Next step due now",
+   "state": "drafting",
+   "action": "Strategist is writing the next step",
    "draft_id": null,
    "links": {
     "report": "https://claude.ai/artifact/WnaB4ARiioYVbGQxyeeaEA",
