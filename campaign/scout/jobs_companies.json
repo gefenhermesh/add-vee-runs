@@ -13551,7 +13551,7 @@
   "class": "startup",
   "last_seen": "2026-12-05",
   "offered": "2026-11-24",
-  "why": "fonio.ai, Austrian VC-backed AI phone-assistant SaaS for SMBs (B2B); SEO Manager, Barcelona",
+  "why": "proposed 2026-12-05: B2B AI phone agents for SMBs (20VC seed), first in-house SEO Manager, on-site Vienna/Munich/Barcelona; open on Ashby 2026-12-05",
   "classified_at": "2026-12-05",
   "open_check": {
    "url": "https://es.linkedin.com/jobs/view/seo-manager-at-fonio-ai-4496764692",
@@ -13563,7 +13563,9 @@
    ],
    "careers_page_mentions_seo": false,
    "checked": "2026-12-05T14:34:32+00:00"
-  }
+  },
+  "proposed": "2026-12-05",
+  "slug": "fonio-ai"
  },
  "planeco-building": {
   "name": "Planeco Building",

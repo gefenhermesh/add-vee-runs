@@ -2424,6 +2424,52 @@
         "seo_share_of_jd": "~100%: all 7 responsibilities are AEO/SEO/measurement work."
       },
       "priority": 1
+    },
+    {
+      "slug": "fonio-ai",
+      "company": "fonio.ai",
+      "domain": "fonio.ai",
+      "status": "proposed",
+      "b2b": true,
+      "reason": "Vienna AI-agents-for-SMBs startup (founded 2024, EUR ~14.7M seed led by 20VC June 2026, claims $20M ARR and 10,000+ customers) is hiring its first in-house SEO Manager to win Google and AI search in DACH and 7 more language markets. Competitors (Zeeg with an '18 best fonio alternatives' page, CloudTalk, Retell) own the category listicles; fonio didn't show in the category searches checked.",
+      "gating_rating": "seo_job_opening",
+      "features": {
+        "remote_hiring": "office",
+        "moment": "hiring_seo",
+        "industry": "vertical_saas",
+        "stage": "seed",
+        "situation": "scaling",
+        "size_band": "51_200",
+        "geo": "eu",
+        "marketing_gating": "sweet_spot",
+        "trigger": "job_post",
+        "finding_pattern": "absent",
+        "recipient_role": "ceo",
+        "ask_track": "job_application",
+        "opener_type": "their_words",
+        "email_variant": "v4_two_images",
+        "subject_style": "how_ai_sees_x",
+        "send_slot": "sun_thu_morning_local",
+        "contact_verified": "no",
+        "buying_journey": "considered",
+        "seo_need": "high"
+      },
+      "source": "scout",
+      "track": "seo_job",
+      "job": {
+        "title": "SEO Manager",
+        "url": "https://jobs.ashbyhq.com/fonio/fd152dac-fac9-48b1-a594-a9530342a4a6",
+        "linkedin_url": "https://es.linkedin.com/jobs/view/seo-manager-at-fonio-ai-4496764692",
+        "posted": "2026-10-06",
+        "linkedin_posted": "2026-11-21 (re-posted 2026-12-01; not re-fetched today)",
+        "location": "On-site: Vienna (primary on Ashby), also Munich or Barcelona (Ashby secondary locations); LinkedIn lists Barcelona. Relocation bonus offered.",
+        "open_checked": "2026-12-05T14:35:23+00:00",
+        "seniority": "manager / senior IC: in-house SEO owner for all markets, strategy and execution, EUR 20-30k/month SEO budget, works with agencies, builds own team 'over the medium term'; EUR 65-85k + equity. Not junior.",
+        "languages": "Only 'Fluent English' is a must-have; no German or Spanish requirement in the JD",
+        "market": "All markets: 'rank #1 ... in DACH and in every other market we enter' (site runs in DE, EN, FR, ES, IT, NL, PL, PT-BR)",
+        "reports_to": "Not stated in the JD. Department 'Marketing / Growth'; the Head of Growth (reports to CEO) has been advertised since 2026-03-25 and is still open, so the SEO Manager likely reports to the CEO or a growth lead for now (inferred)"
+      },
+      "priority": 1
     }
   ],
   "rules": {

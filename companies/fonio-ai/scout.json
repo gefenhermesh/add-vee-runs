@@ -1,0 +1,171 @@
+{
+  "scout_version": 6,
+  "company": "fonio.ai",
+  "domain": "fonio.ai",
+  "slug": "fonio-ai",
+  "scouted": "2026-12-05",
+  "b2b": true,
+  "track": "seo_job",
+  "job": {
+    "title": "SEO Manager",
+    "url": "https://jobs.ashbyhq.com/fonio/fd152dac-fac9-48b1-a594-a9530342a4a6",
+    "linkedin_url": "https://es.linkedin.com/jobs/view/seo-manager-at-fonio-ai-4496764692",
+    "posted": "2026-10-06",
+    "linkedin_posted": "2026-11-21 (re-posted 2026-12-01; not re-fetched today)",
+    "location": "On-site: Vienna (primary on Ashby), also Munich or Barcelona (Ashby secondary locations); LinkedIn lists Barcelona. Relocation bonus offered.",
+    "open_checked": "2026-12-05T14:35:23+00:00",
+    "seniority": "manager / senior IC: in-house SEO owner for all markets, strategy and execution, EUR 20-30k/month SEO budget, works with agencies, builds own team 'over the medium term'; EUR 65-85k + equity. Not junior.",
+    "languages": "Only 'Fluent English' is a must-have; no German or Spanish requirement in the JD",
+    "market": "All markets: 'rank #1 ... in DACH and in every other market we enter' (site runs in DE, EN, FR, ES, IT, NL, PL, PT-BR)",
+    "reports_to": "Not stated in the JD. Department 'Marketing / Growth'; the Head of Growth (reports to CEO) has been advertised since 2026-03-25 and is still open, so the SEO Manager likely reports to the CEO or a growth lead for now (inferred)"
+  },
+  "source_of_lead": "Daily SEO-jobs route: LinkedIn Spain post 4496764692 (2026-11-21, re-posted 2026-12-01); confirmed on fonio's own Ashby board (published 2026-10-06)",
+  "reason": "Vienna AI-agents-for-SMBs startup (founded 2024, EUR ~14.7M seed led by 20VC June 2026, claims $20M ARR and 10,000+ customers) is hiring its first in-house SEO Manager to win Google and AI search in DACH and 7 more language markets. Competitors (Zeeg with an '18 best fonio alternatives' page, CloudTalk, Retell) own the category listicles; fonio didn't show in the category searches checked.",
+  "gating_rating": "seo_job_opening",
+  "gating_note": "No SEO team found: the JD calls this 'fonio's in-house SEO Manager' who will build a team later and use agencies where it makes sense. Marketing is a large on-site team (content creators per country, content marketing managers, performance marketer, creative, web designer, marketing engineer) but the Head of Growth seat (owns SEO, reports to CEO) has been open since March 2026.",
+  "marketing_leadership": {
+    "status": "couldn't verify",
+    "who": [
+      {"name": "(Head of Growth, open since 2026-03-25)", "role": "Would own SEO among all growth; reports to CEO", "kind": "direct (Ashby board, still listed 2026-12-05)"},
+      {"name": "Daniel Keinrath", "role": "Co-founder and CEO (press)", "kind": "unverified (WebSearch snippets of press; vienna.at names founders without titles)"},
+      {"name": "Matthias Gruber", "role": "Co-founder", "kind": "direct (vienna.at 2026-06-09)"}
+    ],
+    "evidence": [
+      "Ashby Head of Growth JD: 'Drive all growth initiatives across performance marketing, SEO, ... Report directly to the CEO', still open 2026-12-05",
+      "A 'Head of Marketing' (Vienna, 90-150k) appears on builtin.com aggregator but not on the Ashby board today (unverified, possibly an older title of the same role)"
+    ]
+  },
+  "seo_team": {
+    "status": "not found",
+    "evidence": ["SEO Manager JD: 'You'll be fonio's in-house SEO Manager ... build your own team over the medium term' (Ashby, 2026-12-05)"]
+  },
+  "situation": {
+    "estimate": "Founded autumn 2024 in Vienna. EUR 3M angel round (Dec 2025), then a ~$17M / EUR 14.7M seed led by 20VC at ~EUR 120M valuation (June 2026), 40+ staff and 7,500+ customers at that time. Its own JDs now claim $1M to $10M ARR in under 12 months, then $20M, 10,000+ customers; expanding from phone agents into WhatsApp, web chat, email and a full AI phone system, across Europe, UK, US and Brazil. ~75 open roles on Ashby across Vienna, Barcelona, Warsaw, Munich, New York, Campinas: hypergrowth, very marketing-heavy (90% of revenue from the growth engine per the Head of Growth JD).",
+    "confidence": "medium",
+    "kind": "direct for press/JDs, ARR figures are company claims"
+  },
+  "trigger": {
+    "type": "seo_job_post",
+    "detail": "SEO Manager (in-house, all markets), on-site Vienna/Munich/Barcelona",
+    "date": "2026-10-06",
+    "source": "https://jobs.ashbyhq.com/fonio/fd152dac-fac9-48b1-a594-a9530342a4a6"
+  },
+  "fit_evidence": [
+    {"claim": "JD: 'The goal is to rank #1 for every relevant query on Google and in AI search tools like ChatGPT and Perplexity, in DACH and in every other market we enter.'", "kind": "direct", "url": "https://api.ashbyhq.com/posting-api/job-board/Fonio", "date": "2026-12-05"},
+    {"claim": "B2B: sells AI phone/omnichannel agents to SMBs (subscription EUR 99-299/month per Zeeg; named clients Volkswagen, BRITA, Hagebau per vienna.at). Not consumer.", "kind": "direct", "url": "https://www.vienna.at/this-viennese-startup-is-set-to-handle-millions-of-phone-calls/10239446", "date": "2026-06-09"},
+    {"claim": "Buying journey considered: SMB owners compare AI phone assistants online (many vendor 'best of' lists, OMR Reviews category), self-serve plus demo.", "kind": "inferred", "url": "https://omr.com/de/reviews/category/ai-call-assistant", "date": "accessed 2026-12-05"}
+  ],
+  "site_and_content": {
+    "sitemap": "673 URLs in 8 locales (de 214, en 79, fr 69, es 65, it 65, nl 64, pl 63, pt-br 54); no lastmod dates",
+    "blog": "Blog lives at /<lang>/news-cool-stuff/ (163 URLs: ~107 DE, 19 EN, 17 FR, a few others) plus 11 /it/blog/; blog_sample.py looked only for /blog/ and found 0, so cadence and internal linking are couldn't verify",
+    "programmatic_pages": "Industry landing pages per locale (e.g. /de/ki-telefonassistenten/ 28, ~21 per other locale), use-cases (8 per locale), customer stories, webinars",
+    "comparison_pages": "7 German 'fonio vs X' / alternative posts (Retell, Vapi, Aaron, CGM One, Fluently, HalloPetra, VITAS) and 'beste ...' listicles, almost only in German",
+    "cms_tools": "Webflow-style /blog-tags/ path and JD names Webflow (inferred); HubSpot referenced in homepage HTML; DNS TXT: Google Search Console, MailerLite, OpenAI and Anthropic domain verification",
+    "sources_date": "2026-12-05"
+  },
+  "jobs": {
+    "board": "https://api.ashbyhq.com/posting-api/job-board/Fonio (~75 roles, 2026-12-05)",
+    "marketing_roles": ["SEO Manager", "Head of Growth (open since 2026-03-25)", "Performance Marketer", "Marketing Engineer", "GTM Engineer", "Content Marketing Managers (DE, NL, PL, US senior)", "Content Creators (DACH, FR, IT, NL, US)", "Influencer roles", "Web Designer", "Video/motion/graphic design"],
+    "remote": "Almost all on-site (Vienna, Barcelona, Warsaw, Munich, New York, Campinas); remote only Forward Deployed Engineers (EU) and two hybrid content roles"
+  },
+  "blog_signal": {
+    "impression": "couldn't verify (blog not under /blog/)",
+    "reading": ["blog_sample.py fonio.ai: 0 posts under /blog/; manual sitemap count: 163 posts under /<lang>/news-cool-stuff/, mostly German, no lastmod"],
+    "tool": "blog_sample.py fonio.ai + manual sitemap read, 2026-12-05"
+  },
+  "seo_need": {
+    "rating": "high",
+    "buyer_research": "SMB owners (practices, trades, salons, Hausverwaltungen) search 'KI Telefonassistent' / 'AI receptionist' and read vendor 'best of' lists; OMR Reviews has an AI call assistant category; Dr. Web compares 33 vendors. Self-serve subscription plus demo, many buyers.",
+    "competitors": [
+      {"name": "Zeeg", "seo_investment": "high: content hub with 'Die 18 besten Fonio-Alternativen', 'beste KI-Sprachassistenten', 'DSGVO-konforme KI-Telefonassistenten', ranking itself #1", "evidence_url": "https://zeeg.me/content/besten-fonio-alternativen"},
+      {"name": "CloudTalk", "seo_investment": "high: frequent DE and EN listicles (updated Aug-Oct 2026) on AI receptionists and voice agents", "evidence_url": "https://www.cloudtalk.io/de/blog/ai-sprachagenten/"},
+      {"name": "Retell AI", "seo_investment": "high: localized German 'best AI voice assistants / phone agents' posts", "evidence_url": "https://www.retellai.com/de/blog/best-ai-voice-assistants"},
+      {"name": "Smith.ai / Goodcall / Rosie (US market)", "seo_investment": "present in US 'best AI receptionist' listicles (inferred from SERP)", "evidence_url": "https://fitsmallbusiness.com/best-ai-virtual-receptionists/"}
+    ],
+    "serp_checks": [
+      {"query": "bester KI Telefonassistent 2026 (WebSearch, US index)", "top_results": ["zeeg.me beste-ki-sprachassistenten", "omr.com welche-ki-telefonassistenten-kaufen", "drweb.de ki-telefonassistenten-vergleich", "retellai.com/de best-ai-voice-assistants", "cloudtalk.io/de", "zeeg.me besten-fonio-alternativen"], "date": "2026-12-05"},
+      {"query": "best AI receptionist for small business 2026 (WebSearch)", "top_results": ["ringcentral.com", "cloudtalk.io", "callrail.com", "getvoip.com", "nextiva.com", "murf.ai", "fitsmallbusiness.com"], "date": "2026-12-05"}
+    ],
+    "cost_of_absence": "In its home market the category listicles are written by rivals (Zeeg ranks a 'best fonio alternatives' page describing fonio as lacking booking/CRM, which fonio now sells), and in the US/UK/Brazil markets it is entering, fonio doesn't appear in 'best AI receptionist' results at all. With 90% of revenue from paid growth, every organic and AI answer it misses is bought instead.",
+    "why_not_yet": "never_prioritized: an 18-month-old, paid-led company (7-figure monthly budget) that is only now hiring its first SEO owner; German content exists but other locales are thin.",
+    "evidence": ["Ashby JDs 2026-12-05 (direct)", "sitemap 2026-12-05 (direct)", "WebSearch results 2026-12-05 (direct, WebSearch not Google via BD)"]
+  },
+  "moment_read": {
+    "stage": "hiring_seo",
+    "why_now": "They just put real money behind SEO (a first in-house owner with EUR 20-30k a month) while rivals' 'best of' and 'fonio alternatives' pages define them in German search and they're absent in the new markets they're opening.",
+    "help_kind": "the in-house SEO Manager role (on-site Europe), or an international SEO/AI-search audit and agency-style support the JD explicitly allows",
+    "confidence": "high",
+    "signals": [
+      {"signal": "SEO Manager posted: in-house, all markets, EUR 20-30k/month budget, agencies allowed", "source": "https://jobs.ashbyhq.com/fonio/fd152dac-fac9-48b1-a594-a9530342a4a6", "date": "2026-10-06"},
+      {"signal": "Competitor Zeeg's 'Die 18 besten Fonio-Alternativen' page, updated 2026-11-06", "source": "https://zeeg.me/content/besten-fonio-alternativen", "date": "2026-11-06"},
+      {"signal": "Seed $17M led by 20VC, expansion to 7 new offices/markets", "source": "https://www.vienna.at/this-viennese-startup-is-set-to-handle-millions-of-phone-calls/10239446", "date": "2026-06-09"}
+    ]
+  },
+  "work_fit": {
+    "hq": "Vienna, Austria",
+    "offices": ["Vienna", "Barcelona", "Munich", "Warsaw", "New York", "Campinas (Brazil)", "London (on Head of Growth post)"],
+    "remote_policy": "On-site culture: SEO Manager 'lunch and dinner at our office', relocation bonus; Performance Marketer 'On-site in Vienna, working directly with the core-team'",
+    "open_roles_remote": "Few: Forward Deployed Engineers (EU remote), 2 hybrid content roles; SEO Manager is on-site (Vienna/Munich/Barcelona)",
+    "marketing_team": "Large and on-site, organised as Marketing Growth / Content & Community / Creative; Head of Growth seat open",
+    "contractor_signals": "SEO JD: 'Work with agencies where it makes sense, while keeping the strategy and know-how in-house'",
+    "employee_rating": "low",
+    "consultant_rating": "medium",
+    "one_line": "On-site in Vienna/Munich/Barcelona with relocation; a LatAm-based employee is unlikely unless he relocates, but the SEO budget explicitly includes agencies.",
+    "sources": ["https://api.ashbyhq.com/posting-api/job-board/Fonio"],
+    "checked": "2026-12-05"
+  },
+  "reply_odds": {
+    "rating": "medium",
+    "why": "High SEO need, fast-growing and can pay (EUR 65-85k role, EUR 20-30k/month SEO budget), and the role is open. Against: on-site in Europe with relocation (the sponsor is in Latin America), the hiring manager isn't named and the Head of Growth seat is empty, so the note goes to the CEO or via the Ashby application. Multilingual (8 locales) fits an international-SEO pitch."
+  },
+  "brightdata_requests": 0,
+  "features": {
+    "industry": "vertical_saas",
+    "stage": "seed",
+    "situation": "scaling",
+    "size_band": "51_200",
+    "geo": "eu",
+    "marketing_gating": "sweet_spot",
+    "trigger": "job_post",
+    "finding_pattern": "absent",
+    "recipient_role": "ceo",
+    "ask_track": "job_application",
+    "opener_type": "their_words",
+    "email_variant": "v4_two_images",
+    "subject_style": "how_ai_sees_x",
+    "send_slot": "sun_thu_morning_local",
+    "contact_verified": "no",
+    "buying_journey": "considered",
+    "seo_need": "high",
+    "remote_hiring": "office",
+    "moment": "hiring_seo"
+  },
+  "contacts": [
+    {"name": "Daniel Keinrath", "role": "Co-founder and CEO (press snippets); Head of Growth seat open, so CEO likely owns growth today", "email": null, "email_verified": false, "source": "WebSearch press snippets 2026-12-05; vienna.at 2026-06-09 (founder)", "recipient_rank": 1},
+    {"name": "Matthias Gruber", "role": "Co-founder", "email": null, "email_verified": false, "source": "https://www.vienna.at/this-viennese-startup-is-set-to-handle-millions-of-phone-calls/10239446", "recipient_rank": 2}
+  ],
+  "outreach_angle": {
+    "hook": "Their words: 'rank #1 for every relevant query on Google and in AI search tools like ChatGPT and Perplexity, in DACH and in every other market we enter.' Today Zeeg's 'Die 18 besten Fonio-Alternativen' and CloudTalk/Retell listicles answer those queries in German, and fonio is absent from 'best AI receptionist' results in the markets it is entering: the role's first 30 days.",
+    "source": "https://jobs.ashbyhq.com/fonio/fd152dac-fac9-48b1-a594-a9530342a4a6",
+    "date": "2026-10-06"
+  },
+  "sources": [
+    {"url": "https://api.ashbyhq.com/posting-api/job-board/Fonio", "date": "2026-12-05", "kind": "direct", "result": "~75 roles; SEO Manager JD (Vienna primary, Munich/Barcelona, on-site, EUR 65-85k, published 2026-10-06); Head of Growth open since 2026-03-25"},
+    {"url": "jobs.py check-open (Ashby fonio, SEO Manager)", "date": "2026-12-05", "kind": "direct", "result": "state open, post open, company_board ashby:Fonio, checked 2026-12-05T14:35:23Z"},
+    {"url": "https://es.linkedin.com/jobs/view/seo-manager-at-fonio-ai-4496764692", "date": "2026-11-21", "kind": "direct", "result": "lead post (Barcelona), from the route's fetch; not re-opened today"},
+    {"url": "https://www.fonio.ai/sitemap.xml", "date": "2026-12-05", "kind": "direct", "result": "673 URLs, 8 locales, 163 news-cool-stuff posts, 7 DE vs/alternative pages"},
+    {"url": "blog_sample.py fonio.ai", "date": "2026-12-05", "kind": "direct", "result": "0 posts under /blog/ (blog lives elsewhere)"},
+    {"url": "https://www.vienna.at/this-viennese-startup-is-set-to-handle-millions-of-phone-calls/10239446", "date": "2026-06-09", "kind": "direct", "result": "$17M+/EUR 14.7M led by 20VC, ~EUR 120M valuation, 40+ staff, 7,500+ customers, founders Gruber and Keinrath"},
+    {"url": "https://www.fonio.ai/en/news-cool-stuff/fonio-ai-sichert-sich-3-millionen-euro-in-einer-der-grossten-angel-runden-europas/", "date": "2025-12", "kind": "unverified", "result": "EUR 3M angel round (seen in WebSearch result only)"},
+    {"url": "https://zeeg.me/content/besten-fonio-alternativen", "date": "2026-11-06", "kind": "direct", "result": "competitor page '18 best fonio alternatives', Zeeg ranks itself #1"},
+    {"url": "https://builtin.com/job/head-growth/9103989", "date": "accessed 2026-12-05", "kind": "unverified", "result": "Head of Marketing/Growth listing snippet (aggregator)"},
+    {"url": "https://dns.google/resolve?name=fonio.ai&type=TXT", "date": "2026-12-05", "kind": "direct", "result": "Google, MailerLite, OpenAI, Anthropic, Notion verification"}
+  ],
+  "sources_tried_failed": ["blog_sample.py: no /blog/ posts (blog is /news-cool-stuff/); linkedin.com not fetched by instruction (another process using it)"],
+  "linkedin_checks_for_sponsor": ["Who is fonio's marketing/growth lead now (Head of Growth seat open since March 2026)?", "Company headcount on LinkedIn"],
+  "open_questions": [
+    "Who would the SEO Manager report to while the Head of Growth seat is open?",
+    "Would fonio consider a remote/contractor arrangement given the on-site policy? The JD's agency budget is the likelier door.",
+    "Is Daniel Keinrath's CEO title current (seen only in search snippets)?"
+  ]
+}
