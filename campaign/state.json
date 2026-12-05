@@ -995,8 +995,6 @@
         "done": "2026-11-25T10:33:18+00:00"
       },
       "gmail_draft_id": "r-1668776791143731610",
-      "draft_id": "r-6582441126314334397",
-      "draft_note": "Redrafted 2026-12-01 without blog-audit figures (sponsor). Sends Wed 2 Dec 09:00 PT.",
       "email1_to": "julien@getgc.ai",
       "email_verified": {
         "address": "julien@getgc.ai",
@@ -1011,7 +1009,25 @@
         "status": "waiting: blog audit rerun running now (session_01FkmvpP99RvdWR6oEoUxQ3p, Fable, Focused depth); summary in output/gc-ai/blog_rerun_summary.json",
         "set": "2026-12-01"
       },
-      "blog_rerun_session": "session_01FkmvpP99RvdWR6oEoUxQ3p"
+      "blog_rerun_session": "session_01FkmvpP99RvdWR6oEoUxQ3p",
+      "threads": [
+        {
+          "id": "gc-ai/1",
+          "kind": "email1",
+          "contact": "Julien Sauvage",
+          "email": "julien@getgc.ai",
+          "role": "CMO",
+          "gmail_thread_id": "1a230a501f94df37",
+          "last_message_id": "1a23cf774ef3dc95",
+          "sent_at": "2026-12-03T17:33:00+00:00",
+          "weekend": [
+            5,
+            6
+          ],
+          "steps": [],
+          "status": "active"
+        }
+      ]
     },
     {
       "slug": "reducto",
@@ -1068,9 +1084,25 @@
         "done": "2026-11-25T10:37:05+00:00"
       },
       "gmail_draft_id": "r-2248767421010273917",
-      "draft_id": "r4001545942437964485",
-      "draft_note": "Redrafted 2026-12-01 to v5 (3d system sentence + buying-role bullet), to adit@reducto.ai (Hunter verified 2026-12-01, 100). Sends Thu 3 Dec 09:00 PT.",
-      "email_variant": "v5_conversation_core"
+      "email_variant": "v5_conversation_core",
+      "threads": [
+        {
+          "id": "reducto/1",
+          "kind": "email1",
+          "contact": "Adit Abraham",
+          "email": "adit@reducto.ai",
+          "role": "CEO",
+          "gmail_thread_id": "1a230a8958dafe74",
+          "last_message_id": "1a23cbdc738edbf3",
+          "sent_at": "2026-12-03T16:30:00+00:00",
+          "weekend": [
+            5,
+            6
+          ],
+          "steps": [],
+          "status": "active"
+        }
+      ]
     },
     {
       "slug": "pump-co",
@@ -1339,9 +1371,25 @@
       },
       "released_at": "2026-12-01T04:33:18+00:00",
       "gmail_draft_id": "r5458329722104495381",
-      "draft_id": "r5458329722104495381",
       "email_variant": "v5_conversation_core",
-      "draft_note": "Email 1 to liz.egan@chainguard.dev (Liz Egan, CMO; Hunter verified 2026-12-01, 100). Sends Wed 2 Dec 09:15 ET unless the sponsor says hold."
+      "threads": [
+        {
+          "id": "chainguard/1",
+          "kind": "email1",
+          "contact": "Liz Egan",
+          "email": "liz.egan@chainguard.dev",
+          "role": "CMO",
+          "gmail_thread_id": "1a230bd4c4c02561",
+          "last_message_id": "1a237d6e3549aac5",
+          "sent_at": "2026-12-02T17:39:15+00:00",
+          "weekend": [
+            5,
+            6
+          ],
+          "steps": [],
+          "status": "active"
+        }
+      ]
     },
     {
       "slug": "amenitiz",
@@ -1741,8 +1789,6 @@
         "sponsor_words": "Approve (Outreach Board)"
       },
       "gmail_draft_id": "r-4893037651457426245",
-      "draft_id": "r-4893037651457426245",
-      "draft_note": "Email 1 drafted to bmartins@yipitdata.com (Becky Martins, VP Marketing; Hunter verified). Sends Thu 3 Dec 09:00 ET.",
       "email_verified": {
         "address": "bmartins@yipitdata.com",
         "by": "Hunter email-verifier",
@@ -1750,7 +1796,25 @@
         "score": 100,
         "accept_all": false,
         "at": "2026-11-30"
-      }
+      },
+      "threads": [
+        {
+          "id": "yipitdata/1",
+          "kind": "email1",
+          "contact": "Becky Martins",
+          "email": "bmartins@yipitdata.com",
+          "role": "VP Marketing",
+          "gmail_thread_id": "1a22e279b1687ae6",
+          "last_message_id": "1a23c93f1279b2ca",
+          "sent_at": "2026-12-03T15:44:12+00:00",
+          "weekend": [
+            5,
+            6
+          ],
+          "steps": [],
+          "status": "active"
+        }
+      ]
     },
     {
       "slug": "evertune-ai",
@@ -1947,8 +2011,6 @@
         "ts": "2026-11-28T19:11:40Z",
         "sponsor_words": "approve (both, Kraken first)"
       },
-      "draft_id": "r-6805008488516778808",
-      "draft_note": "Email 1 drafted to darius.tabatabai@kraken.com (Hunter verified). Review it in Gmail; say when to send.",
       "email_verified": {
         "address": "darius.tabatabai@kraken.com",
         "by": "Hunter email-verifier",
@@ -1958,7 +2020,25 @@
         "at": "2026-11-29",
         "note": "darius@kraken.com tested undeliverable"
       },
-      "gmail_draft_id": "r-4487268593617178408"
+      "gmail_draft_id": "r-4487268593617178408",
+      "threads": [
+        {
+          "id": "kraken/1",
+          "kind": "email1",
+          "contact": "Darius Tabatabai",
+          "email": "darius.tabatabai@kraken.com",
+          "role": "Head of Kraken Pro",
+          "gmail_thread_id": "1a225911115939da",
+          "last_message_id": "1a237d4ef6270011",
+          "sent_at": "2026-12-02T17:37:07+00:00",
+          "weekend": [
+            5,
+            6
+          ],
+          "steps": [],
+          "status": "active"
+        }
+      ]
     },
     {
       "slug": "telnyx",
@@ -2604,35 +2684,6 @@
       "rescheduled": "missed during the weekly usage stop (2-4 Dec)"
     },
     {
-      "slug": "kraken",
-      "kind": "email1",
-      "send_at": "2026-12-08T14:00:00Z",
-      "local": "Tue 8 Dec 09:00 ET",
-      "trigger_id": "trig_015fZW2yxm3Q2qh7Lcf8pufb",
-      "to": "darius.tabatabai@kraken.com",
-      "rescheduled": "missed during the weekly usage stop (2-4 Dec)"
-    },
-    {
-      "slug": "chainguard",
-      "kind": "email1",
-      "send_at": "2026-12-08T14:15:00Z",
-      "local": "Tue 8 Dec 09:15 ET",
-      "trigger_id": "trig_01U1F8LWT7vkSE4XVv9bT1zg",
-      "condition": "met: address verified by Hunter 2026-12-01",
-      "to": "liz.egan@chainguard.dev",
-      "rescheduled": "missed during the weekly usage stop (2-4 Dec)"
-    },
-    {
-      "slug": "gc-ai",
-      "kind": "email1",
-      "send_at": "2026-12-08T17:00:00Z",
-      "local": "Tue 8 Dec 09:00 PT",
-      "trigger_id": "trig_01GHTuPLo5fEsYQh7Fmv5dzd",
-      "condition": "met: address verified by Hunter 2026-11-26",
-      "to": "julien@getgc.ai",
-      "rescheduled": "missed during the weekly usage stop (2-4 Dec)"
-    },
-    {
       "slug": "synthesia",
       "kind": "email1",
       "send_at": "2026-12-09T09:00:00Z",
@@ -2650,25 +2701,6 @@
       "trigger_id": "trig_01HdngS3Hd96BcaFxsh2uDLk",
       "condition": "met: address verified by Hunter 2026-12-01",
       "to": "james.bradbury@cognism.com",
-      "rescheduled": "missed during the weekly usage stop (2-4 Dec)"
-    },
-    {
-      "slug": "yipitdata",
-      "kind": "email1",
-      "send_at": "2026-12-09T14:00:00Z",
-      "local": "Wed 9 Dec 09:00 ET",
-      "trigger_id": "trig_01JZxzHZiRAigkuxKX58tW83",
-      "to": "bmartins@yipitdata.com",
-      "rescheduled": "missed during the weekly usage stop (2-4 Dec)"
-    },
-    {
-      "slug": "reducto",
-      "kind": "email1",
-      "send_at": "2026-12-09T17:00:00Z",
-      "local": "Wed 9 Dec 09:00 PT",
-      "trigger_id": "trig_01MGv6gJwZdix9GuhxRkL3mS",
-      "condition": "met: address verified by Hunter 2026-12-01",
-      "to": "adit@reducto.ai",
       "rescheduled": "missed during the weekly usage stop (2-4 Dec)"
     }
   ],

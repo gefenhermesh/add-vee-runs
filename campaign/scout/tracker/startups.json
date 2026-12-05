@@ -1,29 +1,7 @@
 {
- "updated_at": "2026-12-05T08:41:15+00:00",
+ "updated_at": "2026-12-05T08:43:20+00:00",
  "hold_until": "2026-12-07T05:00:00Z",
  "rows": [
-  {
-   "slug": "chainguard",
-   "company": "Chainguard",
-   "domain": "chainguard.dev",
-   "role": "Sr. Growth Marketing Manager, AI Discovery",
-   "job_url": "https://job-boards.greenhouse.io/chainguard/jobs/4726046006",
-   "location": "United States - Remote",
-   "posted": "2026-11-24",
-   "group": "email_ready",
-   "stage": "Audit done, email 1 drafted in Gmail",
-   "queue_position": null,
-   "next": "Email 1 to liz.egan@chainguard.dev (Liz Egan, CMO; Hunter verified 2026-12-01, 100). Sends Wed 2 Dec 09:15 ET unless the sponsor says hold.",
-   "owner": "you",
-   "links": {
-    "report": "https://claude.ai/artifact/XpyTBedDY5Woh7hr2PWkgf",
-    "action_plan": "https://claude.ai/artifact/X22bCLxMf9dEqYqCs6psJy",
-    "scope": "https://claude.ai/artifact/3JftX8Hzm26Za6JahCswGH",
-    "story": "https://claude.ai/artifact/NEGsDDE9m2fTPCUNtQ6moV"
-   },
-   "apply_note": "Apply after email 1 goes out",
-   "reason": "Chainguard ($3.5B, Series D Apr 2025, ARR 7x in FY25) is hiring a Sr. Growth Marketing Manager to 'run Chainguard's SEO program end to end' and get ChatGPT, Claude, Perplexity, Gemini and coding agents to recommend Chainguard. Hardened images is suddenly contested (Docker Hardene"
-  },
   {
    "slug": "cognism",
    "company": "Cognism",
@@ -66,72 +44,6 @@
    },
    "apply_note": "Apply after email 1 goes out",
    "reason": "Berlin construction-tendering platform (Series B, ~$23M ARR est.) hires its first organic owner to 'make Cosuno impossible to overlook ... from Google and AI assistants', timed with a website relaunch whose SEO migration the hire owns. The 72-post German blog isn't in the sitemap"
-  },
-  {
-   "slug": "gc-ai",
-   "company": "GC AI",
-   "domain": "gc.ai",
-   "role": "Organic Growth Lead (SEO/GEO)",
-   "job_url": "https://jobs.ashbyhq.com/gc-ai/c1bd9b19-7f1e-4368-9145-3d1b0c39075b",
-   "location": "San Mateo, California (hub: in office Tue-Thu if within 50 miles; company hires across US and Canada)",
-   "posted": "2026-11-16",
-   "group": "email_ready",
-   "stage": "Audit done, email 1 drafted in Gmail",
-   "queue_position": null,
-   "next": "Redrafted 2026-12-01 without blog-audit figures (sponsor). Sends Wed 2 Dec 09:00 PT.",
-   "owner": "you",
-   "links": {
-    "report": "https://claude.ai/artifact/P4WMQJxAsUWX7NpSNxUr4W",
-    "action_plan": "https://claude.ai/artifact/Y8nnwP363E8SE1aFU26A29",
-    "scope": "https://claude.ai/artifact/4hTKyzFjZPBoAfQc3AiW8N",
-    "story": "https://claude.ai/artifact/P982RtxGJFYy1ctRwNLME8"
-   },
-   "apply_note": "Apply after email 1 goes out",
-   "reason": "Legal-AI for in-house counsel (Series B $60M Nov 2025, ~2,100 customers, 'doubled ARR in six months') opened a senior Organic Growth Lead (SEO/GEO) to make GC AI 'the obvious answer when in-house counsel search for legal AI'. Heavily contested category (Harvey, Legora, LegalOn, S"
-  },
-  {
-   "slug": "kraken",
-   "company": "Kraken",
-   "domain": "kraken.com",
-   "role": "Marketing Operations Specialist, SEO/AEO",
-   "job_url": "https://jobs.ashbyhq.com/kraken.com/fe8ccd40-5fcb-4bd1-bc40-3d145d35121c",
-   "location": "Remote (Ashby: United Kingdom posting, Next Play lists LATAM incl. Brazil, Mexico, Colombia, Argentina, Chile, Peru, plus Europe, Canada, UAE, South Africa); separate US-remote posting",
-   "posted": "2026-11-24",
-   "group": "email_ready",
-   "stage": "Audit done, email 1 drafted in Gmail",
-   "queue_position": null,
-   "next": "Email 1 drafted to darius.tabatabai@kraken.com (Hunter verified). Review it in Gmail; say when to send.",
-   "owner": "you",
-   "links": {
-    "report": "https://claude.ai/artifact/HBuS49pLLfvTstrMbt8Gg7",
-    "action_plan": "https://claude.ai/artifact/XsKyhheBwzuV4aURecsri4",
-    "scope": "https://claude.ai/artifact/4nGf4STZrRMrykZL4VfB6f",
-    "story": "https://claude.ai/artifact/HQbGH2yV1Ndx2GRQrpvk6K"
-   },
-   "apply_note": "Apply after email 1 goes out",
-   "reason": "Kraken (Payward), one of the oldest and largest crypto exchanges (10M+ clients), is hiring a remote SEO/AEO operations specialist into its Consumer SEO & AEO team, open to LATAM and Europe. The sponsor wants to apply and asked for the audit first, as how he'd start."
-  },
-  {
-   "slug": "reducto",
-   "company": "Reducto",
-   "domain": "reducto.ai",
-   "role": "SEO/GEO Manager",
-   "job_url": "https://jobs.ashbyhq.com/reducto/d8b56657-c660-4619-b918-a65e695b801e",
-   "location": "San Francisco HQ, on-site (in person)",
-   "posted": "2026-08-12",
-   "group": "email_ready",
-   "stage": "Audit done, email 1 drafted in Gmail",
-   "queue_position": null,
-   "next": "Redrafted 2026-12-01 to v5 (3d system sentence + buying-role bullet), to adit@reducto.ai (Hunter verified 2026-12-01, 100). Sends Thu 3 Dec 09:00 PT.",
-   "owner": "you",
-   "links": {
-    "report": "https://claude.ai/artifact/VakJr1a1xRjZSgV4TLQL1A",
-    "action_plan": "https://claude.ai/artifact/F9SdvN8vkTWoWyu93uaBWE",
-    "scope": "https://claude.ai/artifact/XwLunhABoERaV1zcpusw1y",
-    "story": "https://claude.ai/artifact/W7cyYtwxSVotYbe5JfgHTu"
-   },
-   "apply_note": "Apply after email 1 goes out",
-   "reason": "Document-AI infrastructure (a16z-led $75M Series B Oct 2025, $108M total, revenue '8x YoY') needs an SEO/GEO owner because 'developers and technical buyers increasingly discover products through ChatGPT, Claude, Google AI and coding agents'. Their 53-post blog looks unplanned (0."
   },
   {
    "slug": "supabase",
@@ -197,28 +109,6 @@
    },
    "apply_note": "Apply after email 1 goes out",
    "reason": "Profitable private CPaaS / voice-AI API company selling to developers, who (its own JD says) ask ChatGPT, Perplexity and Google which voice, messaging, IoT or inference provider to use. It has an AEO team under a Director of AEO and is hiring two AEO/SEO roles now, so an add-vee "
-  },
-  {
-   "slug": "yipitdata",
-   "company": "YipitData",
-   "domain": "yipitdata.com",
-   "role": "Organic Growth Manager, SEO & AEO",
-   "job_url": "https://job-boards.greenhouse.io/yipitdata/jobs/8269009",
-   "location": "US remote (NYC HQ; Greenhouse 'US Remote'; Wellfound says 'Remote (Everywhere)', no visa sponsorship, no relocation)",
-   "posted": "2026-10-22",
-   "group": "email_ready",
-   "stage": "Audit done, email 1 drafted in Gmail",
-   "queue_position": null,
-   "next": "Email 1 drafted to bmartins@yipitdata.com (Becky Martins, VP Marketing; Hunter verified). Sends Thu 3 Dec 09:00 ET.",
-   "owner": "you",
-   "links": {
-    "report": "https://claude.ai/artifact/1nodiGJHRxFBVJKyeMVZjm",
-    "action_plan": "https://claude.ai/artifact/MnnhedrpgTNweszwnMyKk4",
-    "scope": "https://claude.ai/artifact/6KzKFgPtrF3NKNovSyFWQ7",
-    "story": "https://claude.ai/artifact/SpD5w64USkudeovY5aPJhL"
-   },
-   "apply_note": "Apply after email 1 goes out",
-   "reason": "Alt-data / market-research company ($1B+ valuation, Carlyle Series E up to $475M, Dec 2021) is hiring its first SEO & AEO owner to build organic and AI-answer discovery 'from the ground up', with AI citation share as a success metric. A developed but unlinked /resources/ library "
   },
   {
    "slug": "colossyan",
@@ -408,6 +298,50 @@
    "reason": "\u20ac100M+ (Aspirity Partners majority + EIFO, 2026-09-30) Danish IoT connectivity scaleup, ~80 people, hiring its first SEO & AI Search Lead because 'by the time they fill in a form, the shortlist is mostly decided'. In AI/Google answers for its own category (IoT SIM, SGP.32 eIM) ri"
   },
   {
+   "slug": "chainguard",
+   "company": "Chainguard",
+   "domain": "chainguard.dev",
+   "role": "Sr. Growth Marketing Manager, AI Discovery",
+   "job_url": "https://job-boards.greenhouse.io/chainguard/jobs/4726046006",
+   "location": "United States - Remote",
+   "posted": "2026-11-24",
+   "group": "outreach",
+   "stage": "Email 1 sent 2026-12-02",
+   "queue_position": null,
+   "next": "Next step due 2026-12-08",
+   "owner": "campaign",
+   "links": {
+    "report": "https://claude.ai/artifact/XpyTBedDY5Woh7hr2PWkgf",
+    "action_plan": "https://claude.ai/artifact/X22bCLxMf9dEqYqCs6psJy",
+    "scope": "https://claude.ai/artifact/3JftX8Hzm26Za6JahCswGH",
+    "story": "https://claude.ai/artifact/NEGsDDE9m2fTPCUNtQ6moV"
+   },
+   "apply_note": "Email 1 is out: apply now if you haven't",
+   "reason": "Chainguard ($3.5B, Series D Apr 2025, ARR 7x in FY25) is hiring a Sr. Growth Marketing Manager to 'run Chainguard's SEO program end to end' and get ChatGPT, Claude, Perplexity, Gemini and coding agents to recommend Chainguard. Hardened images is suddenly contested (Docker Hardene"
+  },
+  {
+   "slug": "gc-ai",
+   "company": "GC AI",
+   "domain": "gc.ai",
+   "role": "Organic Growth Lead (SEO/GEO)",
+   "job_url": "https://jobs.ashbyhq.com/gc-ai/c1bd9b19-7f1e-4368-9145-3d1b0c39075b",
+   "location": "San Mateo, California (hub: in office Tue-Thu if within 50 miles; company hires across US and Canada)",
+   "posted": "2026-11-16",
+   "group": "outreach",
+   "stage": "Email 1 sent 2026-12-03",
+   "queue_position": null,
+   "next": "Next step due 2026-12-09",
+   "owner": "campaign",
+   "links": {
+    "report": "https://claude.ai/artifact/P4WMQJxAsUWX7NpSNxUr4W",
+    "action_plan": "https://claude.ai/artifact/Y8nnwP363E8SE1aFU26A29",
+    "scope": "https://claude.ai/artifact/4hTKyzFjZPBoAfQc3AiW8N",
+    "story": "https://claude.ai/artifact/P982RtxGJFYy1ctRwNLME8"
+   },
+   "apply_note": "Email 1 is out: apply now if you haven't",
+   "reason": "Legal-AI for in-house counsel (Series B $60M Nov 2025, ~2,100 customers, 'doubled ARR in six months') opened a senior Organic Growth Lead (SEO/GEO) to make GC AI 'the obvious answer when in-house counsel search for legal AI'. Heavily contested category (Harvey, Legora, LegalOn, S"
+  },
+  {
    "slug": "help-scout",
    "company": "Help Scout",
    "domain": "helpscout.com",
@@ -430,6 +364,28 @@
    "reason": "Remote B2B help-desk SaaS (~120 people, VC-backed, $35M+ ARR per podcast) posted a senior SEO / AEO Lead today, reporting to the Director of Demand Generation. The JD says they've been 'far more visible in search than a company our size usually is' and are now repositioning upmar"
   },
   {
+   "slug": "kraken",
+   "company": "Kraken",
+   "domain": "kraken.com",
+   "role": "Marketing Operations Specialist, SEO/AEO",
+   "job_url": "https://jobs.ashbyhq.com/kraken.com/fe8ccd40-5fcb-4bd1-bc40-3d145d35121c",
+   "location": "Remote (Ashby: United Kingdom posting, Next Play lists LATAM incl. Brazil, Mexico, Colombia, Argentina, Chile, Peru, plus Europe, Canada, UAE, South Africa); separate US-remote posting",
+   "posted": "2026-11-24",
+   "group": "outreach",
+   "stage": "Email 1 sent 2026-12-02",
+   "queue_position": null,
+   "next": "Next step due 2026-12-08",
+   "owner": "campaign",
+   "links": {
+    "report": "https://claude.ai/artifact/HBuS49pLLfvTstrMbt8Gg7",
+    "action_plan": "https://claude.ai/artifact/XsKyhheBwzuV4aURecsri4",
+    "scope": "https://claude.ai/artifact/4nGf4STZrRMrykZL4VfB6f",
+    "story": "https://claude.ai/artifact/HQbGH2yV1Ndx2GRQrpvk6K"
+   },
+   "apply_note": "Email 1 is out: apply now if you haven't",
+   "reason": "Kraken (Payward), one of the oldest and largest crypto exchanges (10M+ clients), is hiring a remote SEO/AEO operations specialist into its Consumer SEO & AEO team, open to LATAM and Europe. The sponsor wants to apply and asked for the audit first, as how he'd start."
+  },
+  {
    "slug": "paddle",
    "company": "Paddle",
    "domain": "paddle.com",
@@ -440,7 +396,7 @@
    "group": "outreach",
    "stage": "Email 1 sent 2026-11-27",
    "queue_position": null,
-   "next": "Next step due now",
+   "next": "Strategist is writing the next step",
    "owner": "campaign",
    "links": {
     "report": "https://claude.ai/artifact/UHFKrSuP7Ygw1HtDDwrqDH",
@@ -450,6 +406,50 @@
    },
    "apply_note": "Email 1 is out: apply now if you haven't",
    "reason": "London merchant-of-record payments company (10,000+ software sellers, KKR/FTV-backed) is hiring an Organic & AI Search Manager whose first task in the JD is to 'audit our presence across traditional search, AI-generated responses, and LLM citation patterns' and build a roadmap: l"
+  },
+  {
+   "slug": "reducto",
+   "company": "Reducto",
+   "domain": "reducto.ai",
+   "role": "SEO/GEO Manager",
+   "job_url": "https://jobs.ashbyhq.com/reducto/d8b56657-c660-4619-b918-a65e695b801e",
+   "location": "San Francisco HQ, on-site (in person)",
+   "posted": "2026-08-12",
+   "group": "outreach",
+   "stage": "Email 1 sent 2026-12-03",
+   "queue_position": null,
+   "next": "Next step due 2026-12-09",
+   "owner": "campaign",
+   "links": {
+    "report": "https://claude.ai/artifact/VakJr1a1xRjZSgV4TLQL1A",
+    "action_plan": "https://claude.ai/artifact/F9SdvN8vkTWoWyu93uaBWE",
+    "scope": "https://claude.ai/artifact/XwLunhABoERaV1zcpusw1y",
+    "story": "https://claude.ai/artifact/W7cyYtwxSVotYbe5JfgHTu"
+   },
+   "apply_note": "Email 1 is out: apply now if you haven't",
+   "reason": "Document-AI infrastructure (a16z-led $75M Series B Oct 2025, $108M total, revenue '8x YoY') needs an SEO/GEO owner because 'developers and technical buyers increasingly discover products through ChatGPT, Claude, Google AI and coding agents'. Their 53-post blog looks unplanned (0."
+  },
+  {
+   "slug": "yipitdata",
+   "company": "YipitData",
+   "domain": "yipitdata.com",
+   "role": "Organic Growth Manager, SEO & AEO",
+   "job_url": "https://job-boards.greenhouse.io/yipitdata/jobs/8269009",
+   "location": "US remote (NYC HQ; Greenhouse 'US Remote'; Wellfound says 'Remote (Everywhere)', no visa sponsorship, no relocation)",
+   "posted": "2026-10-22",
+   "group": "outreach",
+   "stage": "Email 1 sent 2026-12-03",
+   "queue_position": null,
+   "next": "Next step due 2026-12-09",
+   "owner": "campaign",
+   "links": {
+    "report": "https://claude.ai/artifact/1nodiGJHRxFBVJKyeMVZjm",
+    "action_plan": "https://claude.ai/artifact/MnnhedrpgTNweszwnMyKk4",
+    "scope": "https://claude.ai/artifact/6KzKFgPtrF3NKNovSyFWQ7",
+    "story": "https://claude.ai/artifact/SpD5w64USkudeovY5aPJhL"
+   },
+   "apply_note": "Email 1 is out: apply now if you haven't",
+   "reason": "Alt-data / market-research company ($1B+ valuation, Carlyle Series E up to $475M, Dec 2021) is hiring its first SEO & AEO owner to build organic and AI-answer discovery 'from the ground up', with AI citation share as a success metric. A developed but unlinked /resources/ library "
   }
  ],
  "startup_companies": {
@@ -543,13 +543,13 @@
   "aiven": "In the add-vee pipeline",
   "enmacc": "VC-backed Munich B2B energy-trading platform (~100 people); growth role where GEO is one of four pillars next to paid/ABM/community, not mostly SEO, so not proposed",
   "flosleepsolutions": "D2C sleep brand, India: consumer and out of region",
-  "gc": "In the add-vee pipeline",
-  "kraken": "In the add-vee pipeline",
-  "payward": "In the add-vee pipeline",
-  "paywardinc": "In the add-vee pipeline",
   "supabase": "In the add-vee pipeline",
   "pump": "In the add-vee pipeline",
   "aikido": "In the add-vee pipeline",
-  "enspiredtrading": "In the add-vee pipeline"
+  "enspiredtrading": "In the add-vee pipeline",
+  "gc": "In the add-vee pipeline",
+  "kraken": "In the add-vee pipeline",
+  "payward": "In the add-vee pipeline",
+  "paywardinc": "In the add-vee pipeline"
  }
 }

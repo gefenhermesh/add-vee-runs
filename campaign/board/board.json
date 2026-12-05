@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T08:42:27+00:00",
+ "updated_at": "2026-12-05T08:43:20+00:00",
  "rows": [
   {
    "company": "glow.io",
@@ -143,14 +143,65 @@
     "story": "https://claude.ai/artifact/JRZVhXrhDG658eeN9eDhJL"
    },
    "job_url": "https://jobs.ashbyhq.com/helpscout/124fc642-1462-413e-9999-526ccf717752"
-  }
- ],
- "email1_waiting": [
+  },
+  {
+   "company": "Chainguard",
+   "slug": "chainguard",
+   "contact": "Liz Egan",
+   "role": "CMO",
+   "email": "liz.egan@chainguard.dev",
+   "sent_at": "2026-12-02",
+   "followups_sent": 0,
+   "max_followups": 2,
+   "last_touch": "2026-12-02",
+   "next_due": "2026-12-08",
+   "state": "scheduled",
+   "action": "Next step due 2026-12-08",
+   "draft_id": null,
+   "links": {
+    "report": "https://claude.ai/artifact/XpyTBedDY5Woh7hr2PWkgf",
+    "action_plan": "https://claude.ai/artifact/X22bCLxMf9dEqYqCs6psJy",
+    "scope": "https://claude.ai/artifact/3JftX8Hzm26Za6JahCswGH",
+    "story": "https://claude.ai/artifact/NEGsDDE9m2fTPCUNtQ6moV"
+   },
+   "job_url": "https://job-boards.greenhouse.io/chainguard/jobs/4726046006"
+  },
+  {
+   "company": "Kraken",
+   "slug": "kraken",
+   "contact": "Darius Tabatabai",
+   "role": "Head of Kraken Pro",
+   "email": "darius.tabatabai@kraken.com",
+   "sent_at": "2026-12-02",
+   "followups_sent": 0,
+   "max_followups": 2,
+   "last_touch": "2026-12-02",
+   "next_due": "2026-12-08",
+   "state": "scheduled",
+   "action": "Next step due 2026-12-08",
+   "draft_id": null,
+   "links": {
+    "report": "https://claude.ai/artifact/HBuS49pLLfvTstrMbt8Gg7",
+    "action_plan": "https://claude.ai/artifact/XsKyhheBwzuV4aURecsri4",
+    "scope": "https://claude.ai/artifact/4nGf4STZrRMrykZL4VfB6f",
+    "story": "https://claude.ai/artifact/HQbGH2yV1Ndx2GRQrpvk6K"
+   },
+   "job_url": "https://jobs.ashbyhq.com/kraken.com/fe8ccd40-5fcb-4bd1-bc40-3d145d35121c"
+  },
   {
    "company": "GC AI",
    "slug": "gc-ai",
-   "draft_id": "r-6582441126314334397",
-   "note": "Redrafted 2026-12-01 without blog-audit figures (sponsor). Sends Wed 2 Dec 09:00 PT.. Scheduled Tue 8 Dec 09:00 PT once you confirm the address",
+   "contact": "Julien Sauvage",
+   "role": "CMO",
+   "email": "julien@getgc.ai",
+   "sent_at": "2026-12-03",
+   "followups_sent": 0,
+   "max_followups": 2,
+   "last_touch": "2026-12-03",
+   "next_due": "2026-12-09",
+   "state": "scheduled",
+   "action": "Next step due 2026-12-09",
+   "draft_id": null,
    "links": {
     "report": "https://claude.ai/artifact/P4WMQJxAsUWX7NpSNxUr4W",
     "action_plan": "https://claude.ai/artifact/Y8nnwP363E8SE1aFU26A29",
@@ -162,8 +213,17 @@
   {
    "company": "Reducto",
    "slug": "reducto",
-   "draft_id": "r4001545942437964485",
-   "note": "Redrafted 2026-12-01 to v5 (3d system sentence + buying-role bullet), to adit@reducto.ai (Hunter verified 2026-12-01, 100). Sends Thu 3 Dec 09:00 PT.. Scheduled Wed 9 Dec 09:00 PT once you confirm the address",
+   "contact": "Adit Abraham",
+   "role": "CEO",
+   "email": "adit@reducto.ai",
+   "sent_at": "2026-12-03",
+   "followups_sent": 0,
+   "max_followups": 2,
+   "last_touch": "2026-12-03",
+   "next_due": "2026-12-09",
+   "state": "scheduled",
+   "action": "Next step due 2026-12-09",
+   "draft_id": null,
    "links": {
     "report": "https://claude.ai/artifact/VakJr1a1xRjZSgV4TLQL1A",
     "action_plan": "https://claude.ai/artifact/F9SdvN8vkTWoWyu93uaBWE",
@@ -172,6 +232,30 @@
    },
    "job_url": "https://jobs.ashbyhq.com/reducto/d8b56657-c660-4619-b918-a65e695b801e"
   },
+  {
+   "company": "YipitData",
+   "slug": "yipitdata",
+   "contact": "Becky Martins",
+   "role": "VP Marketing",
+   "email": "bmartins@yipitdata.com",
+   "sent_at": "2026-12-03",
+   "followups_sent": 0,
+   "max_followups": 2,
+   "last_touch": "2026-12-03",
+   "next_due": "2026-12-09",
+   "state": "scheduled",
+   "action": "Next step due 2026-12-09",
+   "draft_id": null,
+   "links": {
+    "report": "https://claude.ai/artifact/1nodiGJHRxFBVJKyeMVZjm",
+    "action_plan": "https://claude.ai/artifact/MnnhedrpgTNweszwnMyKk4",
+    "scope": "https://claude.ai/artifact/6KzKFgPtrF3NKNovSyFWQ7",
+    "story": "https://claude.ai/artifact/SpD5w64USkudeovY5aPJhL"
+   },
+   "job_url": "https://job-boards.greenhouse.io/yipitdata/jobs/8269009"
+  }
+ ],
+ "email1_waiting": [
   {
    "company": "Cosuno",
    "slug": "cosuno",
@@ -183,19 +267,6 @@
     "story": "https://claude.ai/artifact/PbLvyoVTkDeYSA4KgNLoTU"
    },
    "job_url": "https://jobs.ashbyhq.com/cosuno/cef58f9d-3b4c-49b4-a343-83c17adee058"
-  },
-  {
-   "company": "Chainguard",
-   "slug": "chainguard",
-   "draft_id": "r5458329722104495381",
-   "note": "Email 1 to liz.egan@chainguard.dev (Liz Egan, CMO; Hunter verified 2026-12-01, 100). Sends Wed 2 Dec 09:15 ET unless the sponsor says hold.. Scheduled Tue 8 Dec 09:15 ET once you confirm the address",
-   "links": {
-    "report": "https://claude.ai/artifact/XpyTBedDY5Woh7hr2PWkgf",
-    "action_plan": "https://claude.ai/artifact/X22bCLxMf9dEqYqCs6psJy",
-    "scope": "https://claude.ai/artifact/3JftX8Hzm26Za6JahCswGH",
-    "story": "https://claude.ai/artifact/NEGsDDE9m2fTPCUNtQ6moV"
-   },
-   "job_url": "https://job-boards.greenhouse.io/chainguard/jobs/4726046006"
   },
   {
    "company": "Synthesia",
@@ -222,32 +293,6 @@
     "story": "https://claude.ai/artifact/PuifSoPD82qHrbeFyaddDV"
    },
    "job_url": "https://www.cognism.com/careers?gh_jid=5030844101"
-  },
-  {
-   "company": "YipitData",
-   "slug": "yipitdata",
-   "draft_id": "r-4893037651457426245",
-   "note": "Email 1 drafted to bmartins@yipitdata.com (Becky Martins, VP Marketing; Hunter verified). Sends Thu 3 Dec 09:00 ET.. Scheduled Wed 9 Dec 09:00 ET once you confirm the address",
-   "links": {
-    "report": "https://claude.ai/artifact/1nodiGJHRxFBVJKyeMVZjm",
-    "action_plan": "https://claude.ai/artifact/MnnhedrpgTNweszwnMyKk4",
-    "scope": "https://claude.ai/artifact/6KzKFgPtrF3NKNovSyFWQ7",
-    "story": "https://claude.ai/artifact/SpD5w64USkudeovY5aPJhL"
-   },
-   "job_url": "https://job-boards.greenhouse.io/yipitdata/jobs/8269009"
-  },
-  {
-   "company": "Kraken",
-   "slug": "kraken",
-   "draft_id": "r-6805008488516778808",
-   "note": "Email 1 drafted to darius.tabatabai@kraken.com (Hunter verified). Review it in Gmail; say when to send.. Scheduled Tue 8 Dec 09:00 ET once you confirm the address",
-   "links": {
-    "report": "https://claude.ai/artifact/HBuS49pLLfvTstrMbt8Gg7",
-    "action_plan": "https://claude.ai/artifact/XsKyhheBwzuV4aURecsri4",
-    "scope": "https://claude.ai/artifact/4nGf4STZrRMrykZL4VfB6f",
-    "story": "https://claude.ai/artifact/HQbGH2yV1Ndx2GRQrpvk6K"
-   },
-   "job_url": "https://jobs.ashbyhq.com/kraken.com/fe8ccd40-5fcb-4bd1-bc40-3d145d35121c"
   },
   {
    "company": "Telnyx",

@@ -168,6 +168,11 @@ The manager appends one line per tick. Cohort learning notes go under "## Cohort
 - 2026-12-05T08:42:27+00:00 followup: strategist started for bay/1 (session_01FkmvpR1BVrRHT2Sw6RinDZ)
 - 2026-12-05T08:42:27+00:00 followup: strategist started for vega-security/1 (session_01FkmvpR971KKzavUx9JeVHH)
 - 2026-12-05T08:42:27+00:00 followup: strategist started for upwind/1 (session_01FkmvpLgw3SWJ4rbJ8fYDLS)
+- 2026-12-05T08:43:19+00:00 followup: kraken/1 email1 sent to Head of Kraken Pro
+- 2026-12-05T08:43:19+00:00 followup: chainguard/1 email1 sent to CMO
+- 2026-12-05T08:43:19+00:00 followup: yipitdata/1 email1 sent to VP Marketing
+- 2026-12-05T08:43:19+00:00 followup: reducto/1 email1 sent to CEO
+- 2026-12-05T08:43:19+00:00 followup: gc-ai/1 email1 sent to CMO
 
 ## Cohorts
 
@@ -345,3 +350,4 @@ Queue: 400 longlist + 36 hand leads added or merged.
 - 2026-12-01T19:19:22Z sponsor: run the GC AI blog rerun now, at the new Focused depth (#48/#49). Started session_01FkmvpP99RvdWR6oEoUxQ3p on Fable (Opus weekly at 99%); Monday trigger trig_017jvbgz8a2mTn9Ux9bqW3pG deleted. Email 1 still sends Wed 09:00 PT without blog lines unless the rerun is approved first and the sponsor wants them back in.
 - 2026-12-05T08:41:12Z usage reset (weekly limit hit ~1 Dec evening; manager and GC AI rerun stopped 1-5 Dec). 8 missed email 1s rescheduled: Tue 8 Dec Cosuno/Kraken/Chainguard/GC AI, Wed 9 Dec Synthesia/Cognism/YipitData/Reducto. GC AI blog rerun session nudged to resume. glow.io FU stays Sun 6 Dec.
 - 2026-12-05T08:42:27Z no replies or bounces in any thread. Overdue strategists started: paddle/1, bay/1, vega/1, upwind/1 (send days Tue 8 Dec+, Bay Sun 6+).
+- 2026-12-05T08:43:19Z sponsor sent manually during the usage stop: Kraken + Chainguard (2 Dec), YipitData, Reducto, GC AI (3 Dec). Recorded (followup.py sent, learn.py add); their reschedule reminders deleted. Still scheduled: Cosuno Tue 8 Dec 09:00 Berlin; Synthesia 09:00 + Cognism 09:30 London Wed 9 Dec; glow FU Sun 6 Dec.
