@@ -145,7 +145,7 @@ def next_runs(state):
                 "links": links_for(p["slug"]),
                 "fit": {k: (wf.get(p["slug"]) or {}).get(k) for k in ("employee_rating", "consultant_rating", "one_line", "checked")}
                        if p["slug"] in wf else None,
-                "why": (lambda w: w if len(w) <= 240 else w[:237].rsplit(" ", 1)[0] + "…")(p.get("reason") or ""), "stage": p.get("stage")}
+                "why": p.get("reason") or "", "stage": p.get("stage")}  # full text; the page folds long ones behind "Show more"
     wf_p = os.path.join(HERE, "scout", "work_fit.json")
     wf = json.load(open(wf_p)) if os.path.exists(wf_p) else {}
     # New scout picks carry their own work_fit in companies/<slug>/scout.json (RECON_BRIEF 9b); it wins when newer.

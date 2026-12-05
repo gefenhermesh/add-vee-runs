@@ -49,6 +49,8 @@ td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
 .qname{font-weight:600}
 .qmeta{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px;font-size:13px;color:var(--muted)}
 .qwhy{font-size:13px;color:var(--muted);margin-top:6px;overflow-wrap:anywhere}
+.more{background:none;border:0;padding:0;margin-left:4px;color:var(--accent,#2563eb);font:inherit;font-size:13px;cursor:pointer;text-decoration:underline}
+.pool{font-size:15px;margin:18px 0 6px;color:var(--muted);font-weight:600}
 .t-job{background:var(--busy-bg);color:var(--busy)} .t-prospect{background:var(--ok-bg);color:var(--ok)}
 .qctl{display:flex;flex-wrap:wrap;gap:4px;justify-content:flex-end}
 .qb{font:500 13px var(--body);border:1px solid var(--line);background:var(--surface);color:var(--fg);border-radius:6px;padding:4px 9px;cursor:pointer;min-width:34px}
@@ -110,11 +112,11 @@ a{color:var(--accent)}
 <h2>Running now</h2>
 <div class="qlist" id="q-now"></div>
 <h2>In line</h2>
-<p class="note">One audit runs at a time, in this order. Move companies up or down, hold one (back to "not released"), or release one from the list below, then save. The campaign manager applies your order at its next hourly check; a running audit is never stopped.</p>
+<p class="note">One audit runs at a time, in one shared order (the numbers); it is shown in two pools. ↑/↓ move a company within its pool, Top moves it to the front of the whole line. Move companies up or down, hold one (back to "not released"), or release one from the list below, then save. The campaign manager applies your order at its next hourly check; a running audit is never stopped.</p>
 <div id="q-banner"></div>
 <div class="qlist" id="q-line"></div>
 <h2>Found, not released</h2>
-<p class="note">Job openings (blue) and scout picks (green) waiting for your decision. Release adds one to the end of the line.</p>
+<p class="note">Startups hiring for SEO and scout picks waiting for your decision, in two pools. Release adds one to the end of the line.</p>
 <div class="qlist" id="q-prop"></div>
 <div class="savebar" id="savebar" hidden><span id="savemsg">Unsaved changes.</span><button class="save" id="save">Save order</button><button class="save ghost" id="undo">Undo changes</button></div>
 </section>
@@ -156,6 +158,16 @@ fetch("board.json").then(r=>r.json()).then(b=>{
   const by={};
   const E=(tag,cls,txt)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e};
   const safe=u=>typeof u==="string"&&u.startsWith("https://")?u:null;
+  function why(text){const d=E("div","qwhy");const LIM=240;
+    if(text.length<=LIM){d.textContent=text;return d}
+    const short=text.slice(0,LIM-3).replace(/\s+\S*$/,"")+"…";const t=E("span",null,short);
+    const m=E("button","more","Show more");m.type="button";m.setAttribute("aria-expanded","false");
+    m.addEventListener("click",()=>{const open=m.getAttribute("aria-expanded")!=="true";t.textContent=open?text:short;m.textContent=open?"Show less":"Show more";m.setAttribute("aria-expanded",String(open))});
+    d.append(t,m);return d}
+  const POOLS=[["job","Startup SEO pool","Startups hiring for SEO, audited as part of the application."],["prospect","Regular add-vee runs","Scout picks for outreach."]];
+  const pool=s=>by[s]&&by[s].track==="job"?"job":"prospect";
+  function pooled(el,slugs,fn){POOLS.forEach(([k,title,sub])=>{const xs=slugs.filter(s=>pool(s)===k);const h=E("h3","pool",title+" ("+xs.length+")");h.title=sub;el.append(h);
+    if(!xs.length)el.append(E("p","empty","None."));xs.forEach(s=>el.append(fn(s)))})}
   function card(r,pos,ctl){
     const row=E("div","qrow"+(ctl&&ctl.changed?" changed":""));
     row.append(E("div","qpos",pos==null?"•":String(pos)));
@@ -170,7 +182,7 @@ fetch("board.json").then(r=>r.json()).then(b=>{
     if(r.fit){const f=E("div","qmeta");
       [["Hire as employee",r.fit.employee_rating],["Hire as consultant",r.fit.consultant_rating]].forEach(([l,v])=>{if(v)f.append(E("span","pill f-"+v,l+": "+v))});
       b.append(f);if(r.fit.one_line)b.append(E("div","qwhy",r.fit.one_line));}
-    if(r.why)b.append(E("div","qwhy",r.why));
+    if(r.why)b.append(why(r.why));
     const lw=E("div","qmeta");[["Job post",r.job_url],["Report",(r.links||{}).report],["Action Plan",(r.links||{}).action_plan],["Scope",(r.links||{}).scope]].forEach(([l,u])=>{const su=safe(u);if(su){const a=E("a",null,l+" ↗");a.href=su;a.target="_blank";a.rel="noopener";lw.append(a)}});if(lw.children.length)b.append(lw);
     row.append(b);
     const c=E("div","qctl"); (ctl&&ctl.buttons||[]).forEach(x=>c.append(x)); row.append(c);
@@ -185,17 +197,18 @@ fetch("board.json").then(r=>r.json()).then(b=>{
     nr.running.forEach(r=>now.append(card(r,null,{label:r.label+(r.stage?" ("+r.stage.replace("_"," ")+")":"")})));
     const L=document.getElementById("q-line");L.replaceChildren();
     if(!line.length)L.append(E("p","empty","Nobody in line."));
-    line.forEach((s,i)=>{const r=by[s];const was=base.indexOf(s);
-      L.append(card(r,i+1,{changed:was!==i,label:released.includes(s)?"Released by you (not saved yet)":r.label,buttons:[
-        btn("↑","Move "+r.company+" up",()=>{[line[i-1],line[i]]=[line[i],line[i-1]];render()},i===0),
-        btn("↓","Move "+r.company+" down",()=>{[line[i+1],line[i]]=[line[i],line[i+1]];render()},i===line.length-1),
-        btn("Top","Move "+r.company+" to the top",()=>{line.splice(i,1);line.unshift(s);render()},i===0),
-        btn("Hold","Take "+r.company+" out of the line",()=>{line.splice(i,1);if(released.includes(s))released=released.filter(x=>x!==s);else held.push(s);render()})]}))});
+    const near=(i,dir)=>{for(let j=i+dir;j>=0&&j<line.length;j+=dir)if(pool(line[j])===pool(line[i]))return j;return -1};
+    if(line.length)pooled(L,line.slice(),s=>{const i=line.indexOf(s);const r=by[s];const was=base.indexOf(s);const up=near(i,-1),dn=near(i,1);
+      return card(r,i+1,{changed:was!==i,label:released.includes(s)?"Released by you (not saved yet)":r.label,buttons:[
+        btn("↑","Move "+r.company+" up within its pool",()=>{[line[up],line[i]]=[line[i],line[up]];render()},up<0),
+        btn("↓","Move "+r.company+" down within its pool",()=>{[line[dn],line[i]]=[line[i],line[dn]];render()},dn<0),
+        btn("Top","Move "+r.company+" to the top of the whole line",()=>{line.splice(i,1);line.unshift(s);render()},i===0),
+        btn("Hold","Take "+r.company+" out of the line",()=>{line.splice(i,1);if(released.includes(s))released=released.filter(x=>x!==s);else held.push(s);render()})]})});
     const P=document.getElementById("q-prop");P.replaceChildren();
     const props=nr.proposed.map(r=>r.slug).filter(s=>!line.includes(s)).concat(held);
     if(!props.length)P.append(E("p","empty","Nothing waiting for a decision."));
-    props.forEach(s=>{const r=by[s];const h=held.includes(s);
-      P.append(card(r,null,{label:h?"Held by you (not saved yet)":r.label,buttons:[btn(h?"Put back":"Release","Add "+r.company+" to the end of the line",()=>{if(h){held=held.filter(x=>x!==s);line.splice(Math.min(base.indexOf(s),line.length),0,s)}else{released.push(s);line.push(s)}render()},false,"rel")]}))});
+    if(props.length)pooled(P,props,s=>{const r=by[s];const h=held.includes(s);
+      return card(r,null,{label:h?"Held by you (not saved yet)":r.label,buttons:[btn(h?"Put back":"Release","Add "+r.company+" to the end of the line",()=>{if(h){held=held.filter(x=>x!==s);line.splice(Math.min(base.indexOf(s),line.length),0,s)}else{released.push(s);line.push(s)}render()},false,"rel")]})});
     const bar=document.getElementById("savebar");bar.hidden=!dirty();
     document.getElementById("save").disabled=!db||busy;
     const bn=document.getElementById("q-banner");bn.replaceChildren();
