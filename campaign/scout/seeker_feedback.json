@@ -40,6 +40,10 @@
     {
       "company": "Keeper Security",
       "why": "needs work authorization (sponsor's mark in the tracker, 2026-11-28: Senior SEO/GEO Specialist)"
+    },
+    {
+      "company": "Somewhere",
+      "why": "needs work authorization (sponsor's mark in the tracker, 2026-12-01: Growth Marketer - 68792505629)"
     }
   ],
   "sponsor_marks": {
@@ -75,6 +79,20 @@
         "marked": "2026-11-28",
         "why": "GBP 32-36k and must be located in the UK",
         "marked_by": "scout"
+      },
+      {
+        "role": "AEO Specialist",
+        "company": "Virtustant",
+        "terms": "remote, listed for Latin America, no residence limit stated",
+        "note": null,
+        "marked": "2026-12-01"
+      },
+      {
+        "role": "Technical SEO team member LATAM",
+        "company": "Pithy Marketing",
+        "terms": "Post says \"100% remote\" in LATAM; technical SEO, team-member level (overturned script skip)",
+        "note": null,
+        "marked": "2026-12-01"
       }
     ],
     "not_for_me": [
@@ -325,6 +343,38 @@
         "note": null,
         "marked": "2026-12-01",
         "why": "just not for me, not reason"
+      },
+      {
+        "role": "Marketing Strategist",
+        "company": "Globaltize",
+        "terms": "Marketing Strategist for a home-services company via Globaltize, LATAM, EST hours; multi-channel with SEO",
+        "note": null,
+        "marked": "2026-12-01",
+        "why": "too much paid focus"
+      },
+      {
+        "role": "SEO & Content Automation Engineer",
+        "company": "JD Marketing Partners",
+        "terms": "US agency, SEO + Python automation role; form may ask for US authorization",
+        "note": null,
+        "marked": "2026-12-01",
+        "why": "too much dev"
+      },
+      {
+        "role": "Growth Marketing Manager",
+        "company": "Jobsity",
+        "terms": "Jobsity B2B Growth Marketing Manager, LATAM only, US hours; growth generalist with SEO",
+        "note": null,
+        "marked": "2026-12-01",
+        "why": "too growth"
+      },
+      {
+        "role": "Senior Director, SEO, AEO & AI Search",
+        "company": "Manifold Digital",
+        "terms": "US agency: the form may ask for US work authorization, but worth trying",
+        "note": null,
+        "marked": "2026-12-01",
+        "why": "too high end"
       }
     ],
     "not_remote": [
@@ -546,6 +596,13 @@
         "marked": "2026-11-28",
         "why": "London-based Ralph Lauren role; EMEA & LATAM is the scope, not where you can live",
         "marked_by": "scout"
+      },
+      {
+        "role": "SEO Manager",
+        "company": "Empresa Confidencial",
+        "terms": "Agency SEO Manager, LATAM; no residence limit stated (no remote statement either: check on apply)",
+        "note": null,
+        "marked": "2026-12-01"
       }
     ],
     "applied": [
@@ -784,6 +841,34 @@
         "role": "Senior SEO Strategist",
         "company": "Freelance Latin America",
         "terms": "Fully remote for a US agency team, hiring in LATAM; senior SEO/GEO strategist, English + Spanish, Eastern Time hours (overturned script skip: \"U.S.-based team\" is not a work-auth limit)",
+        "note": null,
+        "marked": "2026-12-01"
+      },
+      {
+        "role": "Digital Marketing Manager (Remote)",
+        "company": "Viva Talent",
+        "terms": "Viva Talent pool for US companies, remote LATAM; generalist growth with an SEO/AEO pillar",
+        "note": null,
+        "marked": "2026-12-01"
+      },
+      {
+        "role": "SEO & GEO Account Manager",
+        "company": "GTM 8020",
+        "terms": "organic growth agency (Loudspeaker Marketing) with US clients; remote, listed for Argentina",
+        "note": null,
+        "marked": "2026-12-01"
+      },
+      {
+        "role": "Remote Growth Marketing Specialist",
+        "company": "Scopic",
+        "terms": "growth/marketing title; SEO/GEO/AEO is the core of the description (6 mentions); open to LATAM, the Americas, anywhere, or contractors",
+        "note": null,
+        "marked": "2026-12-01"
+      },
+      {
+        "role": "AEO/SEO Specialist (remote, contract)",
+        "company": "RedBalloon",
+        "terms": "1Alexander (AEO/GEO agency) via RedBalloon; full-time contract, remote worldwide with some US overlap",
         "note": null,
         "marked": "2026-12-01"
       }
