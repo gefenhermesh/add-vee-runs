@@ -40,6 +40,7 @@ UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.3
       "Accept-Language": "en-US,en;q=0.9"}
 QUERY = "search engine optimization"
 REGIONS = {"latam": "Latin America", "us": "United States", "europe": "Europe"}
+PAUSED_REGIONS = {"us"}  # sponsor, 2026-12-05: pause the US LinkedIn job search for now; remove "us" to resume
 SEOJOBS = False   # sponsor, 2026-11-25: seojobs.com dropped from the daily run (paid pages; its posts reach LinkedIn,
 #                    where his own LinkedIn posts search finds them). Set True to read it again.
 # Every page, newest first (sponsor, 2026-12-01: "sorting by date first, going over every page while filtering").
@@ -409,6 +410,9 @@ def fetch(now=None, fetcher=get, detail_fetcher=get, paid=None):
     known, keyset = seen()
     coverage, posts, all_ids = [], [], []
     for region in REGIONS:
+        if region in PAUSED_REGIONS:
+            coverage.append(f"linkedin_{region}_remote: paused (sponsor, 2026-12-05)")
+            continue
         got, pages, last = search_all(region, fetcher)
         if not got and last is not None:
             coverage.append(f"linkedin_{region}_remote: FAILED ({type(last).__name__}: {last})")
