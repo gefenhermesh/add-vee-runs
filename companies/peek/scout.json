@@ -1,0 +1,208 @@
+{
+  "scout_version": 6,
+  "company": "Peek",
+  "domain": "peek.com",
+  "slug": "peek",
+  "scouted": "2026-12-05",
+  "b2b": true,
+  "track": "seo_job",
+  "job": {
+    "title": "Organic Growth Manager (JD: Manager, Organic Growth)",
+    "url": "https://jobs.ashbyhq.com/peek/6b319ae4-36de-4c87-9b4f-ab67a02380c4",
+    "linkedin_url": "https://mx.linkedin.com/jobs/view/organic-growth-manager-at-peek-4496128994",
+    "posted": "2026-12-02",
+    "board_published": "2026-12-02",
+    "location": "Remote, Mexico only (Ashby: Mexico City primary; Cabo San Lucas, Monterrey, Hermosillo, Guadalajara, Cancún); MX$70K-75K per month + equity",
+    "open_checked": "2026-12-05T16:34:18+00:00",
+    "open_check_note": "jobs.py check-open (no --key) on the Ashby URL: state 'open', post 'open', company_board ashby:peek, matching_roles ['Organic Growth Manager'], careers_page_mentions_seo false. LinkedIn not fetched (lead came from seeker/2026-12-05.json).",
+    "seniority": "manager, senior IC owner of the channel (4-7 years SEO/organic; 'builder's role'; carries the organic pipeline number across three brands)",
+    "reports_to": "not named in the JD; it partners with Growth, Content, PMM and Engineering. Most likely the VP of Growth (a VP Growth role advertised Apr-Jun 2026 oversees 'organic SEO, LLM optimization ... across multiple brands'); whether that role is filled couldn't verify (inferred)"
+  },
+  "source_of_lead": "Daily SEO-jobs route: LinkedIn LATAM post (campaign/scout/seeker/2026-12-05.json, region latam), confirmed on Peek's own Ashby board (published 2026-12-02)",
+  "reason": "Series D experiences-industry OS ($70M + two acquisitions, Nov 2025) just opened a Manager, Organic Growth to own SEO/AEO/GEO across three brands with 'no unified organic strategy', measured on pipeline. Open to Mexico remote; all three blogs sample as unplanned (peekpro 396 posts, 0.8 internal links/post; ACME 179 posts, stalled since 2025-11).",
+  "gating_rating": "seo_job_opening",
+  "gating_note": "Hiring the SEO/AEO/GEO owner itself. JD: 'three distinct brands ... and no unified organic strategy connecting them'; partners with a Content team (a Content Marketing Specialist role is also open, UK/remote). A VP of Growth posting (Apr-Jun 2026, aggregators) put organic SEO and LLM optimization under that VP. No in-house SEO team found (couldn't verify fully, no LinkedIn checks).",
+  "marketing_leadership": {
+    "status": "couldn't verify",
+    "who": [
+      {"name": "(not identified)", "role": "VP of Growth (role advertised Apr-Jun 2026; owns paid, organic SEO, LLM optimization across brands; filled or not couldn't verify)", "kind": "unverified"},
+      {"name": "(not identified)", "role": "CMO (VP Growth posting mentions 'an interview with our CMO'; no name found)", "kind": "unverified"},
+      {"name": "Ruzwana Bashir", "role": "Co-founder and CEO", "kind": "direct"}
+    ],
+    "evidence": [
+      "Ashby JD 2026-12-02: no manager named; partners with Growth, Content, PMM, Engineering",
+      "builtin.com VP of Growth posting (Apr 2026, aggregator): multi-brand growth incl. organic SEO and LLM optimization; interview with the CMO",
+      "peekpro.com press post 2025-11-20 names Ruzwana Bashir as CEO; no marketing leader named"
+    ]
+  },
+  "seo_team": {
+    "status": "not found",
+    "evidence": [
+      "JD: no unified organic strategy across three brands; this hire defines and runs it",
+      "No SEO-titled people searched on LinkedIn (no Bright Data in this route), so closer to couldn't verify"
+    ]
+  },
+  "situation": {
+    "estimate": "Peek (founded 2012, NYC origin, remote-first) is the operating system for the experiences industry: $7B+ bookings, $150M+ raised. In Nov 2025 it raised a $70M Series D led by Springcoast and bought ACME Ticketing (museum/cultural ticketing, San Jose) and Connect&GO (RFID/park ops, Montreal), making it a three-brand portfolio (PeekPro for SMB tour operators, ACME for cultural institutions, Connect&GO for attractions). A year on, it is hiring growth roles (VP Growth earlier in 2026, now Organic Growth and Content) to unify go-to-market across brands, including domain consolidation and migrations.",
+    "confidence": "medium"
+  },
+  "trigger": {
+    "type": "job_post",
+    "detail": "Manager, Organic Growth: SEO/AEO/GEO across PeekPro, ACME Ticketing and Connect&GO, measured on organic pipeline",
+    "date": "2026-12-02",
+    "source": "https://jobs.ashbyhq.com/peek/6b319ae4-36de-4c87-9b4f-ab67a02380c4"
+  },
+  "fit_evidence": [
+    {"claim": "B2B software for experience operators (tours, museums, attractions); committee/considered purchase: JD says operators 'compare, they read, they research, and they come back weeks later'", "kind": "direct", "url": "https://jobs.ashbyhq.com/peek/6b319ae4-36de-4c87-9b4f-ab67a02380c4", "date": "2026-12-02"},
+    {"claim": "$70M Series D led by Springcoast; acquired ACME Ticketing and Connect&GO", "kind": "direct", "url": "https://www.peekpro.com/blog/peek-acquires-acme-connect-go-raises-70m", "date": "2025-11-20"},
+    {"claim": "Remote-first company; 5 of 6 Ashby postings remote", "kind": "direct", "url": "https://api.ashbyhq.com/posting-api/job-board/peek?includeCompensation=true", "date": "accessed 2026-12-05"},
+    {"claim": "Category is heavily listed on G2/Capterra (tour operator software, museum software) with FareHarbor, Xola, Bokun, Rezdy as rivals", "kind": "direct", "url": "https://capterra.com/tour-operator-software/", "date": "accessed 2026-12-05 (WebSearch)"}
+  ],
+  "site_and_content": {
+    "domains": "peek.com (consumer marketplace; /blog redirects to blogpeekcom.wordpress.com; peek.com/sitemap.xml 404); peekpro.com (B2B PeekPro site, peek.com/pro redirects there); acmeticketing.com; connectngo.com",
+    "peekpro_blog": "396 posts under /blog/ (2023-03 to 2026-11-29), 224 with lastmod in last 12 months, median 1,546 words, 0.8 in-body links to other posts, 60% none, no hubs or taxonomy pages: looks unplanned (blog_sample 2026-12-05)",
+    "acme_blog": "179 posts (2019-04 to 2025-11-01), none updated in last 12 months, 0.1 links/post, 90% none: looks unplanned, stalled since acquisition",
+    "connectngo_resources": "194 posts under /resources/ (2026-01 to 2026-10 dates seen); sample pages couldn't be read directly",
+    "comparison_pages": "peekpro.com sitemap (472 URLs) has no vs/alternatives pages; only generic 'tour operator vs DMC vs OTA' posts. Competitor Bokun runs bokun.io/peek-pro-alternatives and fareharbor-vs-peek-pro-vs-bokun",
+    "tools": "peekpro.com homepage HTML: HubSpot, GTM-KS8FQMX"
+  },
+  "blog_signal": {
+    "impression": "looks unplanned",
+    "reading": [
+      "peekpro.com: developed blog, 396 posts under /blog/ (2023-03-07 to 2026-11-29)",
+      "internal linking looks weak: 0.8 in-body links to other posts on average, 60% of sampled posts link to none",
+      "48% of posts in 6 main topics (scattered), no taxonomy pages, no hub-like posts",
+      "acmeticketing.com: 179 posts (2019-04 to 2025-11), 0.1 links/post, 90% with none, 0 updated in last 12 months: looks unplanned",
+      "connectngo.com: 194 posts under /resources/, sample unreadable"
+    ],
+    "tool": "blog_sample.py peekpro.com / acmeticketing.com / connectngo.com, 2026-12-05 (peek.com itself: sitemap 404)"
+  },
+  "jobs": {
+    "board": "ashby:peek (6 postings, accessed 2026-12-05)",
+    "open_roles": [
+      "Organic Growth Manager (Marketing, remote Mexico, 2026-12-02)",
+      "Content Marketing Specialist (Marketing, remote + UK, 2026-12-01)",
+      "Mid Market BDR (remote, 2026-11-11)",
+      "Mid Market Account Executive (remote, 2026-09-15)",
+      "VP Customer Experience (remote, 2026-10-06)",
+      "Skills Lab / Open Application"
+    ],
+    "jd_notes": "MX$70K-75K/month + equity; tools: Ahrefs/Semrush, GSC, Screaming Frog, GA4, Looker Studio; AI-visibility tracker (Profound, Peec) a plus; owns G2/Capterra presence, migrations, programmatic pages, content pruning across three brands"
+  },
+  "contacts": [
+    {"name": "VP of Growth (name not found)", "role": "Likely hiring manager (role advertised Apr-Jun 2026 owning organic SEO and LLM optimization across brands; filled or not couldn't verify)", "email": null, "email_verified": false, "source": "https://builtin.com/job/vice-president-growth/9519719 (aggregator, Apr 2026)", "recipient_rank": 1},
+    {"name": "CMO (name not found)", "role": "Chief Marketing Officer (mentioned in VP Growth posting)", "email": null, "email_verified": false, "source": "https://builtin.com/job/vice-president-growth/9519719 (aggregator)", "recipient_rank": 2},
+    {"name": "Ruzwana Bashir", "role": "Co-founder and CEO", "email": null, "email_verified": false, "source": "https://www.peekpro.com/blog/peek-acquires-acme-connect-go-raises-70m (2025-11-20)", "recipient_rank": 3}
+  ],
+  "outreach_angle": {
+    "hook": "Their own words: 'three distinct brands ... overlapping topical territory, and no unified organic strategy connecting them.' Show how AI answers name PeekPro vs FareHarbor/Bokun/Xola (Bokun already runs a peek-pro-alternatives page) and a sampled audit of the three blogs (peekpro 396 posts, 60% with no internal links; ACME stalled since 2025-11) as 'how I'd start in the role'.",
+    "source": "https://jobs.ashbyhq.com/peek/6b319ae4-36de-4c87-9b4f-ab67a02380c4",
+    "date": "2026-12-02"
+  },
+  "moment_read": {
+    "stage": "hiring_seo",
+    "why_now": "A year after a Series D and two acquisitions, Peek is hiring the person to unify organic search and AI visibility across three brands, with domain consolidation and migrations on the table. The new owner inherits three unplanned blogs and no comparison content while rivals target PeekPro directly.",
+    "signals": [
+      {"signal": "Manager, Organic Growth JD: own SEO/AEO/GEO across three brands, no unified organic strategy, migrations and consolidation", "source": "https://jobs.ashbyhq.com/peek/6b319ae4-36de-4c87-9b4f-ab67a02380c4", "date": "2026-12-02"},
+      {"signal": "$70M Series D and acquisitions of ACME Ticketing and Connect&GO", "source": "https://www.peekpro.com/blog/peek-acquires-acme-connect-go-raises-70m", "date": "2025-11-20"},
+      {"signal": "Content Marketing Specialist opened the day before (content capacity being added)", "source": "https://api.ashbyhq.com/posting-api/job-board/peek?includeCompensation=true", "date": "2026-12-01"},
+      {"signal": "Competitor Bokun runs peek-pro-alternatives and fareharbor-vs-peek-pro-vs-bokun pages; peekpro.com has no vs/alternatives pages", "source": "https://www.bokun.io/post-sitemap.xml", "date": "accessed 2026-12-05"}
+    ],
+    "help_kind": "the in-house multi-brand SEO/AEO owner (the role); as an outside offer, an AI-search visibility audit per brand plus a structure/internal-linking audit of the 396-post PeekPro blog and a consolidation plan",
+    "confidence": "high"
+  },
+  "work_fit": {
+    "hq": "unknown (remote-first; historically New York; Peek Travel Inc.)",
+    "offices": ["unknown; acquired companies based in San Jose (ACME) and Montreal (Connect&GO)"],
+    "remote_policy": "'As a remote-first company ... we are a global team of Peeksters' (JD)",
+    "open_roles_remote": "5 of 5 real roles flagged remote on Ashby; this role is remote but limited to Mexico locations; Content Marketing Specialist lists UK; others plain 'Remote'",
+    "marketing_team": "Growth, Content, Product Marketing and Web/Lifecycle functions named in the JD; a CMO and a VP Growth role referenced in 2026 postings; sizes unknown",
+    "contractor_signals": "none found for SEO/content agencies",
+    "employee_rating": "high",
+    "consultant_rating": "medium",
+    "one_line": "Remote-first and hiring this exact SEO/AEO role in Mexico at MX$70-75K/month: workable as an employee for a Mexico-based sponsor (Mexico-only listing); consultant angle plausible but no outside-help signals.",
+    "sources": [
+      "https://api.ashbyhq.com/posting-api/job-board/peek?includeCompensation=true",
+      "https://jobs.ashbyhq.com/peek/6b319ae4-36de-4c87-9b4f-ab67a02380c4"
+    ],
+    "checked": "2026-12-05"
+  },
+  "seo_need": {
+    "rating": "high",
+    "buyer_research": "Operators research software online: G2 and Capterra 'tour operator software' and 'museum software' categories, many 'best X software 2026' listicles, and comparison pages (FareHarbor vs Peek Pro on G2/Capterra/TrustRadius/SourceForge). The JD itself says operators compare and research over weeks. Large, fragmented SMB buyer set (tours, activities) plus committee-led museums/attractions.",
+    "competitors": [
+      {"name": "FareHarbor", "seo_investment": "high (featured leader on Capterra listings; blog at fareharbor.com/blog with 40+ linked posts on index)", "evidence_url": "https://fareharbor.com/blog/"},
+      {"name": "Bokun (Tripadvisor)", "seo_investment": "high: 268 posts incl. ~19 alternatives/vs pages, among them peek-pro-alternatives and fareharbor-vs-peek-pro-vs-bokun aimed at Peek", "evidence_url": "https://www.bokun.io/peek-pro-alternatives"},
+      {"name": "Xola", "seo_investment": "high: 645-URL sitemap with a large /articles/ library (OTAs vs direct booking guides etc.)", "evidence_url": "https://www.xola.com/sitemap.xml"},
+      {"name": "Rezdy", "seo_investment": "unclear (appears in G2 comparisons; not checked directly)", "evidence_url": "https://www.g2.com/compare/fareharbor-vs-rezdy-vs-peek-pro"},
+      {"name": "Tessitura / Blackbaud Altru (vs ACME)", "seo_investment": "unclear; museum listicles name them first for large institutions", "evidence_url": "https://www.vbotickets.com/vs/best-museum-ticketing-software"}
+    ],
+    "serp_checks": [
+      {"query": "best tour operator booking software (WebSearch, not Google)", "top_results": ["G2 Best Tour Operator Software (category/alternatives pages)", "Software Advice tour operator", "Capterra Best Tour Operator Software 2026"], "date": "2026-12-05"},
+      {"query": "museum ticketing software best 2026 (WebSearch)", "top_results": ["Capterra museum software", "vbotickets.com best museum ticketing software guide (vendor)", "koronapos.com museum ticketing systems (vendor)", "zipdo.co best museum ticket software (listicle)"], "date": "2026-12-05"},
+      {"query": "peekpro.com \"vs FareHarbor\" OR \"FareHarbor alternatives\" (WebSearch)", "top_results": ["Capterra FareHarbor vs Peek Pro", "SourceForge FareHarbor vs Peek Pro", "G2 FareHarbor vs Peek Pro", "TrustRadius", "bokun.io/peek-pro-alternatives"], "date": "2026-12-05"}
+    ],
+    "cost_of_absence": "Comparison queries about PeekPro are answered by review sites and a competitor (Bokun's peek-pro-alternatives page), not by Peek; ACME's blog has stalled since the acquisition while museum listicles are written by rival vendors; and three domains with overlapping topics risk cannibalization and losses in any consolidation or migration the JD foresees.",
+    "why_not_yet": "never_prioritized (inferred): content is published steadily but without structure or a search owner, and the acquired brands kept separate sites; the JD says there is 'no unified organic strategy', which this hire fixes.",
+    "evidence": [
+      "Ashby JD 2026-12-02 (direct)",
+      "blog_sample peekpro/acme/connectngo 2026-12-05 (direct)",
+      "bokun.io and xola.com sitemaps 2026-12-05 (direct)",
+      "WebSearch results 2026-12-05 (direct, search engine not Google)"
+    ]
+  },
+  "reply_odds": {
+    "rating": "medium",
+    "why": "High SEO need, growing (Series D, two acquisitions, growth hires) and can pay, and the role is open in Mexico, remote, for exactly this work. Against: the hiring manager (likely VP of Growth) and CMO couldn't be named, so the route is applying on Ashby with the audit, plus a note to the CEO only if no growth leader is found."
+  },
+  "brightdata_requests": 0,
+  "features": {
+    "industry": "vertical_saas",
+    "stage": "series_c_plus",
+    "situation": "scaling",
+    "size_band": "201_1000",
+    "geo": "us",
+    "marketing_gating": "sweet_spot",
+    "trigger": "job_post",
+    "finding_pattern": "losing_to_named_competitors",
+    "recipient_role": "head_of_growth",
+    "ask_track": "job_application",
+    "opener_type": "their_words",
+    "email_variant": "v4_two_images",
+    "subject_style": "how_ai_sees_x",
+    "send_slot": "sun_thu_morning_local",
+    "contact_verified": "no",
+    "buying_journey": "committee",
+    "seo_need": "high",
+    "remote_hiring": "remote_americas",
+    "moment": "hiring_seo"
+  },
+  "sources": [
+    {"url": "https://jobs.ashbyhq.com/peek/6b319ae4-36de-4c87-9b4f-ab67a02380c4", "date": "2026-12-02", "kind": "direct", "result": "Manager, Organic Growth JD; jobs.py check-open 'open' 2026-12-05T16:34:18Z"},
+    {"url": "https://api.ashbyhq.com/posting-api/job-board/peek?includeCompensation=true", "date": "accessed 2026-12-05", "kind": "direct", "result": "6 postings, full JD, MX$70K-75K/month + equity, Mexico locations"},
+    {"url": "https://mx.linkedin.com/jobs/view/organic-growth-manager-at-peek-4496128994", "date": "2026-12-05", "kind": "direct", "result": "lead from seeker/2026-12-05.json (not fetched in this recon)"},
+    {"url": "https://www.peekpro.com/blog/peek-acquires-acme-connect-go-raises-70m", "date": "2025-11-20", "kind": "direct", "result": "$70M Series D led by Springcoast; ACME + Connect&GO acquired; CEO Ruzwana Bashir"},
+    {"url": "https://skift.com/2025/11/20/peek-acquisitions-experiences-growth/", "date": "2025-11-20", "kind": "unverified", "result": "press coverage of acquisitions (WebSearch snippet only)"},
+    {"url": "https://www.peekpro.com/sitemap.xml", "date": "accessed 2026-12-05", "kind": "direct", "result": "472 URLs, blog_sample: 396 posts, looks unplanned; no vs/alternatives pages"},
+    {"url": "https://www.acmeticketing.com/", "date": "accessed 2026-12-05", "kind": "direct", "result": "blog_sample: 179 posts, last 2025-11-01, looks unplanned"},
+    {"url": "https://www.connectngo.com/sitemap.xml", "date": "accessed 2026-12-05", "kind": "direct", "result": "245 URLs, 194 resources posts; sample pages unreadable"},
+    {"url": "https://www.bokun.io/post-sitemap.xml", "date": "accessed 2026-12-05", "kind": "direct", "result": "peek-pro-alternatives and fareharbor-vs-peek-pro-vs-bokun pages"},
+    {"url": "https://www.xola.com/sitemap.xml", "date": "accessed 2026-12-05", "kind": "direct", "result": "645 URLs, large articles library"},
+    {"url": "https://builtin.com/job/vice-president-growth/9519719", "date": "2026-04", "kind": "unverified", "result": "VP of Growth posting (multi-brand, organic SEO + LLM optimization; CMO interview) via WebSearch snippet"},
+    {"url": "https://capterra.com/tour-operator-software/", "date": "accessed 2026-12-05", "kind": "unverified", "result": "category listing via WebSearch"}
+  ],
+  "sources_tried_failed": [
+    "https://peek.com/sitemap.xml and sitemap_index.xml: HTTP 404 (blog_sample on peek.com found no blog; peek.com/blog redirects to a wordpress.com blog)",
+    "https://fareharbor.com/sitemap.xml: 0 URLs parsed",
+    "connectngo.com resources: 20 of 20 sampled posts couldn't be read by blog_sample",
+    "Name of VP of Growth / CMO: WebSearch found only job postings, no named person (couldn't verify)"
+  ],
+  "linkedin_checks_for_sponsor": [
+    "Who holds VP of Growth / CMO at Peek now (People tab), and whether the Organic Growth role reports to them"
+  ],
+  "open_questions": [
+    "Who is the hiring manager (VP of Growth filled? CMO name?)",
+    "Listing is Mexico-only: confirm the sponsor can be hired in Mexico",
+    "Company headcount after acquisitions (size_band 201_1000 inferred)"
+  ]
+}

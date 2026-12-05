@@ -27228,5 +27228,33 @@
   "offered": "2026-12-05",
   "why": "365Scores, Israeli consumer sports app; PPC account role for Entain, not SEO",
   "classified_at": "2026-12-05"
+ },
+ "peek": {
+  "name": "Peek",
+  "company_url": null,
+  "first_seen": "2026-12-05",
+  "last_seen": "2026-12-05",
+  "class": "startup",
+  "classified_at": "2026-12-05",
+  "why": "proposed 2026-12-05: B2B OS for the experiences industry (PeekPro, ACME Ticketing, Connect&GO; $150M+ raised), Manager Organic Growth remote Mexico; open on Ashby 2026-12-05",
+  "posts": [
+   {
+    "job_id": "4496128994",
+    "title": "Organic Growth Manager",
+    "location": "Mexico (remote)",
+    "posted": "2026-12-02",
+    "url": "https://jobs.ashbyhq.com/peek/6b319ae4-36de-4c87-9b4f-ab67a02380c4",
+    "region": "latam",
+    "fresh": true
+   }
+  ],
+  "open_check": {
+   "url": "https://jobs.ashbyhq.com/peek/6b319ae4-36de-4c87-9b4f-ab67a02380c4",
+   "state": "open",
+   "company_board": "ashby:peek",
+   "checked": "2026-12-05T16:34:18+00:00"
+  },
+  "proposed": "2026-12-05",
+  "slug": "peek"
  }
 }

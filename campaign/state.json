@@ -2514,6 +2514,51 @@
         "reports_to": "marketing (JD: 'You'll report into marketing'); marketing is led by Scott Lavery, SVP Marketing (inferred manager)"
       },
       "priority": 1
+    },
+    {
+      "slug": "peek",
+      "company": "Peek",
+      "domain": "peek.com",
+      "status": "proposed",
+      "b2b": true,
+      "reason": "Series D experiences-industry OS ($70M + two acquisitions, Nov 2025) just opened a Manager, Organic Growth to own SEO/AEO/GEO across three brands with 'no unified organic strategy', measured on pipeline. Open to Mexico remote; all three blogs sample as unplanned (peekpro 396 posts, 0.8 internal links/post; ACME 179 posts, stalled since 2025-11).",
+      "gating_rating": "seo_job_opening",
+      "features": {
+        "remote_hiring": "remote_americas",
+        "moment": "hiring_seo",
+        "industry": "vertical_saas",
+        "stage": "series_c_plus",
+        "situation": "scaling",
+        "size_band": "201_1000",
+        "geo": "us",
+        "marketing_gating": "sweet_spot",
+        "trigger": "job_post",
+        "finding_pattern": "losing_to_named_competitors",
+        "recipient_role": "head_of_growth",
+        "ask_track": "job_application",
+        "opener_type": "their_words",
+        "email_variant": "v4_two_images",
+        "subject_style": "how_ai_sees_x",
+        "send_slot": "sun_thu_morning_local",
+        "contact_verified": "no",
+        "buying_journey": "committee",
+        "seo_need": "high"
+      },
+      "source": "scout",
+      "track": "seo_job",
+      "job": {
+        "title": "Organic Growth Manager (JD: Manager, Organic Growth)",
+        "url": "https://jobs.ashbyhq.com/peek/6b319ae4-36de-4c87-9b4f-ab67a02380c4",
+        "linkedin_url": "https://mx.linkedin.com/jobs/view/organic-growth-manager-at-peek-4496128994",
+        "posted": "2026-12-02",
+        "board_published": "2026-12-02",
+        "location": "Remote, Mexico only (Ashby: Mexico City primary; Cabo San Lucas, Monterrey, Hermosillo, Guadalajara, Cancún); MX$70K-75K per month + equity",
+        "open_checked": "2026-12-05T16:34:18+00:00",
+        "open_check_note": "jobs.py check-open (no --key) on the Ashby URL: state 'open', post 'open', company_board ashby:peek, matching_roles ['Organic Growth Manager'], careers_page_mentions_seo false. LinkedIn not fetched (lead came from seeker/2026-12-05.json).",
+        "seniority": "manager, senior IC owner of the channel (4-7 years SEO/organic; 'builder's role'; carries the organic pipeline number across three brands)",
+        "reports_to": "not named in the JD; it partners with Growth, Content, PMM and Engineering. Most likely the VP of Growth (a VP Growth role advertised Apr-Jun 2026 oversees 'organic SEO, LLM optimization ... across multiple brands'); whether that role is filled couldn't verify (inferred)"
+      },
+      "priority": 1
     }
   ],
   "rules": {
